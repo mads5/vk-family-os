@@ -111,8 +111,9 @@ remote() { "${SSH[@]}" "$@"; }
   remote 'command -v firefox; command -v dolphin; command -v konsole; firefox --version; dolphin --version 2>&1 | head -2; konsole --version 2>&1 | head -2'
   echo "=== DISPLAY apps ==="
   remote 'export DISPLAY=:0; timeout 25 firefox --screenshot /tmp/ff.png https://example.org 2>&1 | tail -25; ls -la /tmp/ff.png 2>&1 || echo NO_SCREENSHOT'
-  remote 'export DISPLAY=:0; timeout 10 dolphin --help >/dev/null 2>&1 && echo DOLPHIN_OK || echo DOLPHIN_FAIL'
-  remote 'export DISPLAY=:0; timeout 10 konsole -e true >/dev/null 2>&1 && echo KONSOLE_OK || echo KONSOLE_FAIL'
+  # Prefer Wayland socket (Plasma 6); X11 DISPLAY-only probes often abort headless
+  remote 'export WAYLAND_DISPLAY=wayland-1; timeout 10 dolphin --version >/dev/null 2>&1 && echo DOLPHIN_OK || echo DOLPHIN_FAIL'
+  remote 'export WAYLAND_DISPLAY=wayland-1; timeout 10 konsole --version >/dev/null 2>&1 && echo KONSOLE_OK || echo KONSOLE_FAIL'
   echo "=== journal display-manager ==="
   remote 'journalctl -u display-manager -b --no-pager 2>/dev/null | tail -50 || true'
 } | tee "$RESULTS"
