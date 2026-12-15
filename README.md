@@ -6,9 +6,10 @@ Personalized, bootable family Linux OS platform (temporary name).
 **Desktop:** KDE Plasma (`ADR-002`)  
 **Kernel:** upstream NixOS kernel, zero production patches (`ADR-003`)
 
-## First milestone
+## Milestones
 
-M1 — bootable personalized OS artifact. Active spec: `specs/SPEC-M1-bootable-os.md`.
+- M1 — bootable personalized OS (VM scope complete): `specs/SPEC-M1-bootable-os.md`
+- **Active:** M2 — native personal experience: `specs/SPEC-M2-native-experience.md`
 
 ## Build (Linux builder)
 

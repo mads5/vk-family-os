@@ -23,6 +23,8 @@ See `docs/adr/ADR-001-base-os.md`. NixOS flake monorepo; same foundation for des
 Composable NixOS modules under `modules/` and `modules/profiles/`:
 `personal`, `family`, `developer`, `ai`, `astronomy`, `server`, `experimental` (populated progressively).
 
+M2 experience helpers live under `modules/experience/` (workspace dirs + desktop entries). Prefer XDG/Plasma upstream mechanisms; no custom desktop shell.
+
 ## Kernel
 
 Production: distribution kernel, **zero** patches (`ADR-003`).

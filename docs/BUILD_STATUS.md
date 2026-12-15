@@ -19,6 +19,15 @@ Updated: 2026-12-15
 Bootable personalized OS on aarch64 with desktop apps + installed-disk persistence: **complete** for VM scope.  
 Physical HW + x86 boot remain open.
 
+## M2 gate
+
+| Component | Status | Evidence |
+|-----------|--------|----------|
+| Active spec | SPEC-M2-native-experience | `specs/SPEC-M2-native-experience.md` |
+| Owner workspace dirs + desktop entries | IMPLEMENTED | `modules/experience/workspaces.nix` |
+| Family profile stub | IMPLEMENTED | `modules/profiles/family.nix` (not enabled on vm-dev) |
+| Guest workspace smoke | NOT STARTED | Needs rebuild or `nixos-rebuild` on installed qcow2 |
+
 ## Do not start yet
 
 Home cloud (Nextcloud/Immich/Jellyfin) — still deferred per SPEC exclusions until you explicitly unlock M6/M7.

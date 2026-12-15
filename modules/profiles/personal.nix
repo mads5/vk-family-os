@@ -1,6 +1,8 @@
 { pkgs, ... }:
 {
-  # Personal (owner) profile — M1 minimal useful set
+  # Personal (owner) profile — M2 workspace layout + daily tools
+  imports = [ ../experience/workspaces.nix ];
+
   environment.systemPackages = with pkgs; [
     firefox
     git
