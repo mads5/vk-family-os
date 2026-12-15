@@ -14,7 +14,7 @@ Owner can experiment with upstream Linux kernels in an **isolated** lab VM witho
 
 ## Current verified state
 
-IN PROGRESS — `vm-klab` + `docs/KERNEL_LAB.md` scaffolding; eval smoke pending; production patches remain zero
+VERIFIED (eval) — `vm-klab-toplevel` builds with stock kernel + build tools; `docs/KERNEL_LAB.md`; evidence `tests/evidence/M4-M5-lab-smoke.md`. Production patch count still zero.
 
 ## Scope
 

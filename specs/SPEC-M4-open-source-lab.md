@@ -14,7 +14,7 @@ Owner can **discover → isolate → try → promote or remove** third-party ope
 
 ## Current verified state
 
-IN PROGRESS — `vm-oslab` + `docs/LAB.md` scaffolding; eval smoke pending
+VERIFIED (eval) — `vm-oslab-toplevel` builds; workflow in `docs/LAB.md`; evidence `tests/evidence/M4-M5-lab-smoke.md`
 
 ## Scope
 

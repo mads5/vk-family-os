@@ -10,13 +10,14 @@ Updated: 2026-12-15
 | M7 lab runtime | PARTIAL | `tests/evidence/M7-lab-runtime.md` (Nextcloud live; Immich disk-blocked) |
 | x86_64 boot | NOT VERIFIED | — |
 
-## Active
+## M4 / M5
 
-| Work | Spec |
-|------|------|
-| Open Source Lab | `specs/SPEC-M4-open-source-lab.md` |
-| Kernel Lab | `specs/SPEC-M5-kernel-lab.md` |
+| Component | Status | Evidence |
+|-----------|--------|----------|
+| SPEC-M4 Open Source Lab | VERIFIED (eval) | `tests/evidence/M4-M5-lab-smoke.md` |
+| SPEC-M5 Kernel Lab | VERIFIED (eval) | same |
+| Production kernel patches | **0** | ADR-003 |
 
 ## Roadmap
 
-M4/M5 lab isolation → then M8 AI / M10 family-ready as prioritized. Immich/Jellyfin full live VERIFIED needs disk-backed lab VM (not live ISO tmpfs).
+Optional: disk-backed lab for Immich/Jellyfin live VERIFIED. Next major: **M8 AI** or M10 family-ready as prioritized.
