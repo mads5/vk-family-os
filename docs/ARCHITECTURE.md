@@ -1,0 +1,33 @@
+# Architecture
+
+## Planes (logical)
+
+1. **Experience** — native desktop (Plasma), workspaces, launchers. Native DE remains usable if custom UI fails.
+2. **Capability** — Nextcloud, Immich, Jellyfin, Tailscale, AI, Lab, Kernel Lab (independent providers).
+3. **Foundation** — NixOS, upstream kernel, storage, networking, updates, recovery.
+
+## Independence rules
+
+- Desktop works without home server.
+- Home server works without desktop.
+- Clients may talk to providers directly.
+- AI/custom UI failure must not block ordinary computing.
+- Experiments must not destabilize production by default.
+
+## Foundation
+
+See `docs/adr/ADR-001-base-os.md`. NixOS flake monorepo; same foundation for desktop and server unless evidence forces a split.
+
+## Profiles
+
+Composable NixOS modules under `modules/` and `modules/profiles/`:
+`personal`, `family`, `developer`, `ai`, `astronomy`, `server`, `experimental` (populated progressively).
+
+## Kernel
+
+Production: distribution kernel, **zero** patches (`ADR-003`).
+Experiments: Kernel Lab (M5) in isolated VMs.
+
+## Home services (later)
+
+Podman/NixOS containers; data outside containers; fail-closed on missing mounts. No Kubernetes unless demonstrated need.

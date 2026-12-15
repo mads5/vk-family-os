@@ -1,0 +1,25 @@
+# Evidence: M1 ISO build + QEMU serial boot smoke
+
+- Status: **PARTIAL** — artifact + kernel/login VERIFIED for this scope; Plasma GUI NOT VERIFIED; channel bump pending
+- Source revision: working tree `/Users/veerkalantri/src/sovereign-home` (pre-commit; dirty)
+- Dependency versions: nixpkgs `nixos-25.05` lock at build time (`flake.lock` ac62194…); Nix 2.36.1 in `nixos/nix` container
+- Relevant configuration: `machines/vm-dev-iso`, package `.#vm-dev-iso`
+- Hardware / execution environment:
+  - Build: Docker `nixos/nix` on OrbStack aarch64 (macOS M5 host)
+  - Boot: QEMU 11.1.4 `qemu-system-aarch64` HVF, virt machine, 4G RAM, serial nographic
+- Test identifier: `TEST-M1-ISO-BUILD`, `TEST-M1-QEMU-SERIAL-BOOT`
+- Actual result:
+  - ISO produced: `releases/sovereign-home-m1-aarch64.iso` (≈3.3 GiB), ISO 9660 label `SOVEREIGN_HOME`, bootable
+  - SHA256: `2a285fdb513834f23b0d834169362f239c88ff1ebca82cb7bacccdbd70319142`
+  - GRUB entry: `NixOS sovereign-home-m1-iso Installer`
+  - Kernel EFI stub → NixOS Stage 1/2 → systemd
+  - Hostname `sovereign-live`; NetworkManager + sshd started
+  - Autologin to shell as `nixos` (`nixos@sovereign-live:~]$`)
+  - Display manager **not** started under `-nographic` (installer message: start `display-manager` manually)
+- Date (UTC): 2026-12-15
+- Known limitations:
+  - Plasma/Firefox/Dolphin GUI session **NOT VERIFIED**
+  - Persistence/reboot cycle **NOT VERIFIED**
+  - Physical hardware **NOT APPLICABLE**
+  - Built on **NixOS 25.05** which logged past end-of-support (2025-12-31); flake moved to `nixos-25.11` after this evidence → this ISO evidence becomes **STALE** after rebuild
+  - Hyper-V module probe errors on QEMU are expected noise

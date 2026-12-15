@@ -1,0 +1,14 @@
+---
+description: Sovereign Home OS engineering constraints
+alwaysApply: true
+---
+
+# Sovereign Home
+
+- Preserve all requirement IDs in `docs/REQUIREMENTS.md`. Defer explicitly; never silent-drop.
+- Produce a real bootable Linux OS; do not substitute a web portal or Compose stack for the product.
+- Upstream-first. Production kernel patches: zero unless demonstrated need + ADR.
+- One active `specs/SPEC-*.md` per task wave. Update `docs/BUILD_STATUS.md` with honest evidence statuses.
+- GREEN means VERIFIED with revision, deps, env, test id, result, date, limitations.
+- No secrets in git. Synthetic data only. Destructive host ops require explicit approval.
+- Prefer NixOS modules/profiles over custom frameworks until real integrations justify abstraction.

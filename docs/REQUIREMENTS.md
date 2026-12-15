@@ -1,0 +1,37 @@
+# Requirements Traceability Register
+
+Statuses follow the evidence model (UNKNOWN, NOT STARTED, DESIGN ADDRESSED, IMPLEMENTED, VERIFIED, STALE, BLOCKED, FAILED, DEFERRED, NOT APPLICABLE).
+
+Changes to requirement text or removal require owner approval.
+
+| ID | Requirement | Status | Milestone | Notes |
+|----|-------------|--------|-----------|-------|
+| REQ-OS-BOOT | Personalized bootable Linux OS with reproducible install artifact | VERIFIED* | M1 | *Serial boot+login on aarch64 QEMU; GUI not verified |
+| REQ-DESKTOP | Native Linux desktop experience | IMPLEMENTED | M1–M2 | Plasma in ISO; GUI session NOT VERIFIED |
+| REQ-PROFILES | Composable user/device profiles | IMPLEMENTED | M1–M2 | `personal` module exists; others deferred |
+| REQ-UPDATES | Controlled updates + recovery/rollback path | DESIGN ADDRESSED | M1/M10 | NixOS generations |
+| REQ-KERNEL-PROD | Upstream-supported production kernel, zero mystery patches | DESIGN ADDRESSED | M1 | ADR-003 |
+| REQ-KERNEL-LAB | Isolated kernel engineering lab | DEFERRED | M5 | |
+| REQ-NEXTCLOUD | Nextcloud private family cloud | DEFERRED | M7 | |
+| REQ-IMMICH | Immich family photos/videos; never sole copy | DEFERRED | M7 | |
+| REQ-JELLYFIN | Jellyfin private media | DEFERRED | M7 | |
+| REQ-TAILSCALE | Tailscale private networking | DEFERRED | M6 | Compatibility preserved |
+| REQ-AI-LOCAL | Local LLMs / private assistants | DEFERRED | M8 | Not required for desktop |
+| REQ-SPACE | Astronomy/space exploration tools | DEFERRED | M9 | |
+| REQ-SCIENCE | Scientific apps/simulations | DEFERRED | M9 | |
+| REQ-DEV | Software development + side projects | DEFERRED | M9 | |
+| REQ-SELFHOST | Self-hosted applications platform | DEFERRED | M6–M7 | |
+| REQ-PKM | Personal knowledge management | DEFERRED | M9 | |
+| REQ-DOCS-ARCHIVE | Family documents and archives | DEFERRED | M7 | |
+| REQ-LEARNING | Learning applications | DEFERRED | M9 | |
+| REQ-HOME-AUTO | Home automation readiness | DEFERRED | post-M10 | Open architecture; not MVP |
+| REQ-PRIVACY | Privacy and digital ownership | DESIGN ADDRESSED | ongoing | |
+| REQ-BACKUP | Backup and disaster recovery | DEFERRED | M6 | |
+| REQ-LAB | Open Source Lab (discover→isolate→promote/remove) | DEFERRED | M4 | |
+| REQ-FAMILY-UX | Simple non-technical family experience | DEFERRED | M2/M10 | |
+| REQ-OWNER-UX | Advanced owner experience | DEFERRED | M2 | |
+| REQ-EXTENSIBLE | Long-term extensibility / replaceable providers | DESIGN ADDRESSED | ongoing | |
+| REQ-INDEPENDENCE | Desktop↔server independence; AI/UI non-mandatory | DESIGN ADDRESSED | M1+ | |
+| REQ-OSS | Open-source preference + documented exceptions | DESIGN ADDRESSED | M0 | see OPEN_SOURCE.md |
+| REQ-REPRO | Rebuildable config; pinned inputs; artifact provenance | VERIFIED* | M1 | *flake.lock + ISO sha256; not bit-reproducible claim |
+| REQ-OWNER-AWAY | Family usable 30 days without owner; recoverable by trusted tech | DEFERRED | M10 | |
