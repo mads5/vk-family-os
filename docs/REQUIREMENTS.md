@@ -11,7 +11,7 @@ Changes to requirement text or removal require owner approval.
 | REQ-PROFILES | Composable user/device profiles | IMPLEMENTED | M1–M2 | `personal` + `family` (`vm-family`); others deferred |
 | REQ-UPDATES | Controlled updates + recovery/rollback path | DESIGN ADDRESSED | M1/M10 | NixOS generations |
 | REQ-KERNEL-PROD | Upstream-supported production kernel, zero mystery patches | DESIGN ADDRESSED | M1 | ADR-003 |
-| REQ-KERNEL-LAB | Isolated kernel engineering lab | DEFERRED | M5 | |
+| REQ-KERNEL-LAB | Isolated kernel engineering lab | IMPLEMENTED* | M5 | *vm-klab + docs; no production patches |
 | REQ-NEXTCLOUD | Nextcloud private family cloud | IMPLEMENTED* | M7 | *lab Podman on `vm-lab`; gated; eval VERIFIED |
 | REQ-IMMICH | Immich family photos/videos; never sole copy | IMPLEMENTED* | M7 | *lab stack from official compose images; synthetic only |
 | REQ-JELLYFIN | Jellyfin private media | IMPLEMENTED* | M7 | *lab Podman; localhost; gated |
@@ -27,7 +27,7 @@ Changes to requirement text or removal require owner approval.
 | REQ-HOME-AUTO | Home automation readiness | DEFERRED | post-M10 | Open architecture; not MVP |
 | REQ-PRIVACY | Privacy and digital ownership | DESIGN ADDRESSED | ongoing | |
 | REQ-BACKUP | Backup and disaster recovery | IMPLEMENTED* | M6 | *lab backup staging layout + recovery notes; no family restore yet |
-| REQ-LAB | Open Source Lab (discover→isolate→promote/remove) | DEFERRED | M4 | |
+| REQ-LAB | Open Source Lab (discover→isolate→promote/remove) | IMPLEMENTED* | M4 | *vm-oslab + LAB.md workflow; promote path is manual SPEC |
 | REQ-FAMILY-UX | Simple non-technical family experience | IMPLEMENTED | M2/M10 | Family dirs/menu on `vm-family`; adoption gate remains M10 |
 | REQ-OWNER-UX | Advanced owner experience | VERIFIED* | M2 | *dirs + desktop entries on live ISO; Kickoff click not automated |
 | REQ-EXTENSIBLE | Long-term extensibility / replaceable providers | DESIGN ADDRESSED | ongoing | |

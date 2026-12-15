@@ -12,7 +12,8 @@ Personalized, bootable family Linux OS platform (temporary name).
 - M2 — native personal + family experience: `specs/SPEC-M2-native-experience.md`
 - M3 — capability registry: `specs/SPEC-M3-capability-registry.md`
 - M6 — private infra: `specs/SPEC-M6-private-infra.md`
-- **Active:** M7 — family services: `specs/SPEC-M7-family-services.md`
+- M7 — family services: `specs/SPEC-M7-family-services.md` (Nextcloud lab live; Immich needs disk)
+- **Active:** M4 Open Source Lab + M5 Kernel Lab: `specs/SPEC-M4-open-source-lab.md`, `specs/SPEC-M5-kernel-lab.md`
 
 ## Build (Linux builder)
 
