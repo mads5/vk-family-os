@@ -30,6 +30,10 @@ M2 experience helpers live under `modules/experience/` (workspace dirs + desktop
 Production: distribution kernel, **zero** patches (`ADR-003`).
 Experiments: Kernel Lab (M5) in isolated VMs.
 
-## Home services (later)
+## Capability registry (M3)
 
-Podman/NixOS containers; data outside containers; fail-closed on missing mounts. No Kubernetes unless demonstrated need.
+Lightweight JSON manifests + `sovereign-cap` CLI (`modules/capabilities/`). Integration level 0 = direct desktop/exec launch. No provider framework until real shared requirements appear. Manifests cannot embed shell.
+
+## Home services (M6–M7)
+
+Podman/NixOS containers; data outside containers; fail-closed on missing mounts. No Kubernetes unless demonstrated need. Register providers in the capability registry when they exist.

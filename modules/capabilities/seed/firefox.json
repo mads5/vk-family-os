@@ -1,0 +1,10 @@
+{
+  "id": "firefox",
+  "name": "Firefox",
+  "provider": "mozilla",
+  "integrationLevel": 0,
+  "launch": { "kind": "desktop", "desktopId": "firefox.desktop" },
+  "availability": { "kind": "desktop", "desktopId": "firefox.desktop" },
+  "dataOwner": "user",
+  "lifecycle": "system"
+}

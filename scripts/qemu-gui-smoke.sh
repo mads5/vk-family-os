@@ -14,6 +14,19 @@ EVIDENCE="$ROOT/tests/evidence/M1-2026-12-15-gui-smoke.md"
 
 mkdir -p "$WORKDIR"
 cp "$FW/edk2-arm-vars.fd" "$WORKDIR/vars-gui.fd"
+# Stale QEMU from a prior smoke can keep :2222 and poison SSH probes.
+if [[ -f "$WORKDIR/qemu-gui.pid" ]]; then
+  kill "$(cat "$WORKDIR/qemu-gui.pid")" 2>/dev/null || true
+  sleep 1
+  kill -KILL "$(cat "$WORKDIR/qemu-gui.pid")" 2>/dev/null || true
+fi
+pkill -f 'sovereign-m1-gui-smoke' 2>/dev/null || true
+if command -v lsof >/dev/null; then
+  for pid in $(lsof -nP -iTCP:"$SSH_PORT" -sTCP:LISTEN -t 2>/dev/null || true); do
+    kill "$pid" 2>/dev/null || true
+  done
+  sleep 1
+fi
 rm -f "$LOG" "$SOCK" "$WORKDIR/qemu-gui.pid" "$RESULTS"
 
 if [[ ! -f "$KEY" ]]; then
@@ -22,6 +35,10 @@ fi
 PUB="$(cat "${KEY}.pub")"
 
 cleanup() {
+  # Set KEEP_QEMU=1 so a follow-on smoke (e.g. m3-capability-smoke.sh ssh) can reuse the guest.
+  if [[ "${KEEP_QEMU:-0}" == "1" ]]; then
+    return 0
+  fi
   if [[ -f "$WORKDIR/qemu-gui.pid" ]]; then
     kill "$(cat "$WORKDIR/qemu-gui.pid")" 2>/dev/null || true
     sleep 1

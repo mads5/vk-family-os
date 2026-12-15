@@ -4,11 +4,11 @@
 
 | Field | Value |
 |-------|-------|
-| SHA256 | `d200f277cad2b82dd7fdb0deb523b160fd85afb48ffd4ba6458f0e1ef31cb832` |
+| SHA256 | `cf6d84ee631d9233095ecf81b48e02b30dd2b66b1390d415c8a45d6bb5b5155d` |
 | Arch | aarch64-linux |
 | nixpkgs | nixos-26.11 |
-| Built | 2026-12-15 (M2 Places/family; `releases/build-iso-m2b.log`) |
-| Boot | GUI + M2 re-smoke in progress |
+| Built | 2026-12-15 (M3 capability registry; `releases/build-iso-m3.log`) |
+| Boot | GUI VERIFIED + M3 guest smoke VERIFIED |
 
 ## sovereign-home-m1-x86_64.iso
 

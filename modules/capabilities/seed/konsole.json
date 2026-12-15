@@ -1,0 +1,10 @@
+{
+  "id": "konsole",
+  "name": "Konsole",
+  "provider": "kde",
+  "integrationLevel": 0,
+  "launch": { "kind": "desktop", "desktopId": "org.kde.konsole.desktop" },
+  "availability": { "kind": "desktop", "desktopId": "org.kde.konsole.desktop" },
+  "dataOwner": "user",
+  "lifecycle": "system"
+}

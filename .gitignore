@@ -40,4 +40,6 @@ secrets/
 *.key
 .env
 .DS_Store
+__pycache__/
+*.py[cod]
 tests/evidence/local/

@@ -1,7 +1,10 @@
 { pkgs, ... }:
 {
-  # Personal (owner) profile — M2 workspace layout + daily tools
-  imports = [ ../experience/workspaces.nix ];
+  # Personal (owner) profile — M2 workspace layout + M3 capability registry
+  imports = [
+    ../experience/workspaces.nix
+    ../capabilities/registry.nix
+  ];
 
   environment.systemPackages = with pkgs; [
     firefox
