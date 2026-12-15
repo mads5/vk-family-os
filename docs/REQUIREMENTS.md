@@ -8,13 +8,13 @@ Changes to requirement text or removal require owner approval.
 |----|-------------|--------|-----------|-------|
 | REQ-OS-BOOT | Personalized bootable Linux OS with reproducible install artifact | VERIFIED* | M1 | *aarch64 QEMU; physical HW unverified |
 | REQ-DESKTOP | Native Linux desktop experience | VERIFIED* | M1–M2 | *Plasma Wayland session in headless QEMU |
-| REQ-PROFILES | Composable user/device profiles | IMPLEMENTED | M1–M2 | `personal` + workspaces; `family` stub; others deferred |
+| REQ-PROFILES | Composable user/device profiles | IMPLEMENTED | M1–M2 | `personal` + `family` (`vm-family`); others deferred |
 | REQ-UPDATES | Controlled updates + recovery/rollback path | DESIGN ADDRESSED | M1/M10 | NixOS generations |
 | REQ-KERNEL-PROD | Upstream-supported production kernel, zero mystery patches | DESIGN ADDRESSED | M1 | ADR-003 |
 | REQ-KERNEL-LAB | Isolated kernel engineering lab | DEFERRED | M5 | |
-| REQ-NEXTCLOUD | Nextcloud private family cloud | DEFERRED | M7 | |
-| REQ-IMMICH | Immich family photos/videos; never sole copy | DEFERRED | M7 | |
-| REQ-JELLYFIN | Jellyfin private media | DEFERRED | M7 | |
+| REQ-NEXTCLOUD | Nextcloud private family cloud | DEFERRED→UNLOCKED | M7 | Via SPEC-M6 then M7; owner requested after M2 |
+| REQ-IMMICH | Immich family photos/videos; never sole copy | DEFERRED→UNLOCKED | M7 | Via SPEC-M6 then M7 |
+| REQ-JELLYFIN | Jellyfin private media | DEFERRED→UNLOCKED | M7 | Via SPEC-M6 then M7 |
 | REQ-TAILSCALE | Tailscale private networking | DEFERRED | M6 | Compatibility preserved |
 | REQ-AI-LOCAL | Local LLMs / private assistants | DEFERRED | M8 | Not required for desktop |
 | REQ-SPACE | Astronomy/space exploration tools | DEFERRED | M9 | |
@@ -28,7 +28,7 @@ Changes to requirement text or removal require owner approval.
 | REQ-PRIVACY | Privacy and digital ownership | DESIGN ADDRESSED | ongoing | |
 | REQ-BACKUP | Backup and disaster recovery | DEFERRED | M6 | |
 | REQ-LAB | Open Source Lab (discover→isolate→promote/remove) | DEFERRED | M4 | |
-| REQ-FAMILY-UX | Simple non-technical family experience | DEFERRED | M2/M10 | |
+| REQ-FAMILY-UX | Simple non-technical family experience | IMPLEMENTED | M2/M10 | Family dirs/menu on `vm-family`; adoption gate remains M10 |
 | REQ-OWNER-UX | Advanced owner experience | VERIFIED* | M2 | *dirs + desktop entries on live ISO; Kickoff click not automated |
 | REQ-EXTENSIBLE | Long-term extensibility / replaceable providers | DESIGN ADDRESSED | ongoing | |
 | REQ-INDEPENDENCE | Desktop↔server independence; AI/UI non-mandatory | DESIGN ADDRESSED | M1+ | |

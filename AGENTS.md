@@ -13,7 +13,7 @@ First major milestone: bootable OS artifact (M1).
 - Constitution: user-provided Engineering Constitution v15 (do not duplicate here).
 - Requirements: `docs/REQUIREMENTS.md` (stable IDs; never silently drop).
 - Architecture: `docs/ARCHITECTURE.md` + `docs/adr/`.
-- Active work: one primary file under `specs/`.
+- Active work: one primary file under `specs/` (currently handoff M2 → `SPEC-M6-private-infra.md`).
 - Evidence: `docs/BUILD_STATUS.md` + `tests/evidence/`. GREEN = VERIFIED with full evidence fields.
 
 ## Priority

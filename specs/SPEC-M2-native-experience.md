@@ -14,23 +14,27 @@ Owner boots into Plasma and finds a recognizable personal workspace layout with 
 
 ## Current verified state
 
-PARTIAL→VERIFIED for workspace dirs + desktop entries on live aarch64 ISO (`TEST-M2-WORKSPACE-SMOKE`). Kickoff click-through not automated.
+- Workspace dirs + desktop entries: VERIFIED on live ISO (`TEST-M2-WORKSPACE-SMOKE`)
+- Family profile + `vm-family` machine: IMPLEMENTED (guest smoke pending rebuild)
+- Dolphin Places + Kickoff favorites seed: IMPLEMENTED (guest smoke pending rebuild)
+- Wayland Dolphin/Konsole GUI probe fix: IMPLEMENTED (`70bd0cf`); re-smoke pending
 
 ## Scope
 
 - Declarative owner workspace directories under `~/SovereignHome/`
-- Desktop menu entries (Kickoff-discoverable) for those workspaces + core apps
-- Expand `personal` profile; add stub `family` profile module (not enabled on vm-dev yet)
+- Desktop menu entries for workspaces + core apps
+- `family` profile on separate `vm-family` (no Lab/Kernel paths; no wheel)
+- Dolphin Places + Kickoff favorites seed (upstream config files; no custom shell)
 - One demonstrated workflow: open workspace root / Daily from a desktop entry
-- Smoke checks via SSH on installed qcow2 or next ISO rebuild
+- Smoke checks via SSH on live ISO / installed guest
 
 ## Exclusions
 
 - Custom Plasma shell / dashboard portal
-- Home cloud (Nextcloud/Immich/Jellyfin)
-- Full family UX polish (REQ-FAMILY-UX remains later)
-- Plasma Activity automation beyond upstream defaults
+- Full family UX polish (REQ-FAMILY-UX continues in M10)
+- Plasma Activity automation beyond seeded favorites
 - Branding / visual theme overhaul
+- Home cloud implementation belongs in SPEC-M6/M7 (unlocked after this SPEC)
 
 ## Dependencies
 

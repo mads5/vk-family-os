@@ -1,10 +1,19 @@
-{ lib, ... }:
+{ pkgs, lib, ... }:
 {
-  # Family profile stub — M2 scaffolding only. Not imported by vm-dev yet.
-  # Future: simplified favorites, help entry, no Lab/Kernel paths by default.
-  environment.etc."sovereign-home/profile-family".text = lib.mkDefault ''
+  # Family profile — simple daily paths; no Lab/Kernel/Infrastructure.
+  imports = [ ../experience/family-workspaces.nix ];
+
+  environment.etc."sovereign-home/profile-family".text = ''
     sovereign-home-profile=family
-    status=stub
+    status=active
     milestone=M2
   '';
+
+  environment.systemPackages = with pkgs; [
+    firefox
+    kdePackages.dolphin
+    kdePackages.konsole
+  ];
+
+  programs.zsh.enable = true;
 }

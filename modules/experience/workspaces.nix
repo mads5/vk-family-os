@@ -30,8 +30,26 @@ let
     };
 in
 {
+  imports = [ ./dolphin-places.nix ];
+
   # Ensure home exists; activation also creates workspaces (tmpfiles may race before home).
   users.users.owner.createHome = true;
+
+  sovereignHome.experience = {
+    user = "owner";
+    places = map (name: {
+      title = "Sovereign · ${name}";
+      path = "/home/owner/SovereignHome/${name}";
+    }) workspaceNames;
+    kickoffFavorites = [
+      "sovereign-home-root.desktop"
+      "firefox.desktop"
+      "org.kde.dolphin.desktop"
+      "org.kde.konsole.desktop"
+      "sovereign-workspace-daily.desktop"
+      "sovereign-workspace-lab.desktop"
+    ];
+  };
 
   systemd.tmpfiles.rules = [
     "d /home/owner 0755 owner users -"

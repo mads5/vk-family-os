@@ -40,5 +40,5 @@
   services.openssh.settings.PasswordAuthentication = false;
   services.openssh.settings.PermitRootLogin = "no";
 
-  system.nixos.label = "sovereign-home-m1";
+  system.nixos.label = "sovereign-home-m2";
 }

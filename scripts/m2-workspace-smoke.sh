@@ -46,6 +46,17 @@ echo "DESKTOP_OK"
 command -v plasmashell >/dev/null
 command -v dolphin >/dev/null
 echo "NATIVE_OK"
+echo "=== places / favorites (if activated) ==="
+if sudo test -f /home/owner/.local/share/user-places.xbel 2>/dev/null; then
+  sudo grep -q 'SovereignHome/Daily' /home/owner/.local/share/user-places.xbel && echo PLACES_OK || echo PLACES_PARTIAL
+else
+  echo PLACES_PENDING
+fi
+if sudo test -f /home/owner/.config/kactivitymanagerd-statsrc 2>/dev/null; then
+  sudo grep -q 'sovereign-home-root.desktop\|firefox.desktop' /home/owner/.config/kactivitymanagerd-statsrc && echo KICKOFF_SEED_OK || echo KICKOFF_SEED_PARTIAL
+else
+  echo KICKOFF_SEED_PENDING
+fi
 EOS
 } | tee "$RESULTS"
 
