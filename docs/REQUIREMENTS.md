@@ -15,18 +15,18 @@ Changes to requirement text or removal require owner approval.
 | REQ-NEXTCLOUD | Nextcloud private family cloud | DEFERRED→UNLOCKED | M7 | Via SPEC-M6 then M7; owner requested after M2 |
 | REQ-IMMICH | Immich family photos/videos; never sole copy | DEFERRED→UNLOCKED | M7 | Via SPEC-M6 then M7 |
 | REQ-JELLYFIN | Jellyfin private media | DEFERRED→UNLOCKED | M7 | Via SPEC-M6 then M7 |
-| REQ-TAILSCALE | Tailscale private networking | DEFERRED | M6 | Compatibility preserved |
+| REQ-TAILSCALE | Tailscale private networking | IMPLEMENTED* | M6 | *client on `vm-lab`; auth out-of-band (no secrets in git) |
 | REQ-AI-LOCAL | Local LLMs / private assistants | DEFERRED | M8 | Not required for desktop |
 | REQ-SPACE | Astronomy/space exploration tools | DEFERRED | M9 | |
 | REQ-SCIENCE | Scientific apps/simulations | DEFERRED | M9 | |
 | REQ-DEV | Software development + side projects | DEFERRED | M9 | |
-| REQ-SELFHOST | Self-hosted applications platform | DEFERRED | M6–M7 | |
+| REQ-SELFHOST | Self-hosted applications platform | IMPLEMENTED* | M6–M7 | *Podman runtime + lab host; providers are M7 |
 | REQ-PKM | Personal knowledge management | DEFERRED | M9 | |
 | REQ-DOCS-ARCHIVE | Family documents and archives | DEFERRED | M7 | |
 | REQ-LEARNING | Learning applications | DEFERRED | M9 | |
 | REQ-HOME-AUTO | Home automation readiness | DEFERRED | post-M10 | Open architecture; not MVP |
 | REQ-PRIVACY | Privacy and digital ownership | DESIGN ADDRESSED | ongoing | |
-| REQ-BACKUP | Backup and disaster recovery | DEFERRED | M6 | |
+| REQ-BACKUP | Backup and disaster recovery | IMPLEMENTED* | M6 | *lab backup staging layout + recovery notes; no family restore yet |
 | REQ-LAB | Open Source Lab (discover→isolate→promote/remove) | DEFERRED | M4 | |
 | REQ-FAMILY-UX | Simple non-technical family experience | IMPLEMENTED | M2/M10 | Family dirs/menu on `vm-family`; adoption gate remains M10 |
 | REQ-OWNER-UX | Advanced owner experience | VERIFIED* | M2 | *dirs + desktop entries on live ISO; Kickoff click not automated |

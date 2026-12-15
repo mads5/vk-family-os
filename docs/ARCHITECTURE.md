@@ -36,4 +36,4 @@ Lightweight JSON manifests + `sovereign-cap` CLI (`modules/capabilities/`). Inte
 
 ## Home services (M6–M7)
 
-Podman/NixOS containers; data outside containers; fail-closed on missing mounts. No Kubernetes unless demonstrated need. Register providers in the capability registry when they exist.
+Podman on disposable **`vm-lab`** (ADR-006). Data under `/var/lib/sovereign-home/lab/`; fail-closed via systemd conditions. Health: `sovereign-svc-health`. No Kubernetes. Personal desktop profiles do not import lab infra. M7 registers providers in the capability registry when they exist.

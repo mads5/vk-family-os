@@ -27,6 +27,12 @@
         specialArgs = { inherit self; };
       };
 
+      nixosConfigurations.vm-lab = nixpkgs.lib.nixosSystem {
+        system = "aarch64-linux";
+        modules = [ ./machines/vm-lab ];
+        specialArgs = { inherit self; };
+      };
+
       nixosConfigurations.vm-dev-iso = nixpkgs.lib.nixosSystem {
         system = "aarch64-linux";
         modules = [ ./machines/vm-dev-iso ];
@@ -43,6 +49,7 @@
         aarch64-linux = {
           vm-dev-toplevel = self.nixosConfigurations.vm-dev.config.system.build.toplevel;
           vm-family-toplevel = self.nixosConfigurations.vm-family.config.system.build.toplevel;
+          vm-lab-toplevel = self.nixosConfigurations.vm-lab.config.system.build.toplevel;
           vm-dev-iso = self.nixosConfigurations.vm-dev-iso.config.system.build.isoImage;
         };
         x86_64-linux = {
@@ -52,6 +59,7 @@
 
       checks.aarch64-linux.vm-dev-eval = self.packages.aarch64-linux.vm-dev-toplevel;
       checks.aarch64-linux.vm-family-eval = self.packages.aarch64-linux.vm-family-toplevel;
+      checks.aarch64-linux.vm-lab-eval = self.packages.aarch64-linux.vm-lab-toplevel;
 
       formatter = forSystems (
         system:

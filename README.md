@@ -10,8 +10,9 @@ Personalized, bootable family Linux OS platform (temporary name).
 
 - M1 — bootable personalized OS (VM scope complete): `specs/SPEC-M1-bootable-os.md`
 - M2 — native personal + family experience: `specs/SPEC-M2-native-experience.md`
-- **Active:** M3 — capability registry: `specs/SPEC-M3-capability-registry.md`
-- Then: M6 private infra → M7 Nextcloud/Immich/Jellyfin: `specs/SPEC-M6-private-infra.md`
+- M3 — capability registry: `specs/SPEC-M3-capability-registry.md`
+- **Active:** M6 — private infra: `specs/SPEC-M6-private-infra.md`
+- Then: M7 Nextcloud/Immich/Jellyfin (after M6 VERIFIED)
 
 ## Build (Linux builder)
 

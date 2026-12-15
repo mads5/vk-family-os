@@ -14,7 +14,7 @@ A disposable lab host can run private networking, fail-closed storage mounts, an
 
 ## Current verified state
 
-NOT STARTED — unlocked after M2 family + Places land. Owner requested not to skip home-cloud path after M2.
+VERIFIED (eval scope) — Podman ADR, `vm-lab` toplevel builds with Podman + `sovereign-svc-health` + fail-closed demo unit + Tailscale client; evidence `tests/evidence/M6-infra-smoke.md`. Limitations: no live guest boot of fail-closed marker; Tailscale auth not exercised; M7 images not pulled.
 
 ## Scope (this SPEC)
 

@@ -1,17 +1,27 @@
-# Recovery (M0 stub)
+# Recovery
 
 Independently usable offline. Does **not** depend on Cursor, local AI, Nextcloud, or a custom portal.
 
-## Current scope (M0–M1)
+## Development host / images (M0–M1)
 
 1. If the **development host** fails: clone this git repo on another machine; follow `docs/ENVIRONMENT.md` to recreate a Linux builder.
 2. If a **VM image build** fails: keep prior artifact under `releases/` (when present); rebuild from flake lock.
-3. If a **NixOS generation** fails after install: boot previous generation from bootloader menu (documented fully after first real install).
+3. If a **NixOS generation** fails after install: boot previous generation from bootloader menu.
+
+## Lab infra (M6)
+
+Lab host config: `nixosConfigurations.vm-lab` (headless; not the family desktop).
+
+1. **Discard lab:** rebuild `.#vm-lab-toplevel` / reinstall; wipe `/var/lib/sovereign-home/lab/` on disposable disks only.
+2. **Fail-closed demo:** without `/var/lib/sovereign-home/lab/data/.ready`, `sovereign-lab-demo.service` does not start — expected.
+3. **Containers:** Podman; stopping containers must not affect Plasma on desktop machines (lab has no Plasma by design; personal profile does not import `lab-infra`).
+4. **Tailscale:** client may be enabled; recovery of access requires owner re-auth (no keys in git). If Tailscale is unavailable, use SSH on the private lab network as documented in `docs/ENVIRONMENT.md`.
+5. **Backup staging:** `/var/lib/sovereign-home/lab/backup/` is layout only in M6 — no family restore runbook yet (M7+).
 
 ## Not yet available
 
 - Family machine LUKS recovery keys
-- Home-server restore runbooks
-- Backup restore procedures
+- Production Nextcloud/Immich/Jellyfin restore
+- Family data migration
 
-These appear at M6–M10. Until then, do not store irreplaceable family data on experimental systems.
+Until M7–M10 restore is VERIFIED, do not store irreplaceable family data on experimental systems.
