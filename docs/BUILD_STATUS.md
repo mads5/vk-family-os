@@ -4,25 +4,20 @@ Updated: 2026-12-15
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
-| Git foundation | VERIFIED | commits on `main` |
-| aarch64 ISO | VERIFIED | `cf6d84ee…` (M3) |
-| aarch64 Plasma stack | VERIFIED | GUI evidence |
-| Installed-disk persistence | VERIFIED | persist smoke |
-| M3 capability registry | VERIFIED | `tests/evidence/M3-capability-smoke.md` |
+| M1–M3 | VERIFIED | prior evidence |
+| M6 private infra | VERIFIED | `tests/evidence/M6-infra-smoke.md` |
+| M7 family services | VERIFIED* | `tests/evidence/M7-family-cloud-smoke.md` (*eval; no live image pull) |
 | x86_64 boot | NOT VERIFIED | — |
-| Physical family HW | NOT APPLICABLE | Unknown |
 
-## M6 gate
+## M7 gate
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
-| Active spec | SPEC-M6-private-infra | `specs/SPEC-M6-private-infra.md` |
-| Runtime ADR (Podman) | VERIFIED | `docs/adr/ADR-006-container-runtime.md` |
-| `vm-lab` + lab-infra | VERIFIED | `.#vm-lab-toplevel` builds |
-| Fail-closed + health | VERIFIED | pattern in module + eval |
-| Tailscale client | VERIFIED* | *auth still out-of-band |
-| Eval smoke | VERIFIED | `tests/evidence/M6-infra-smoke.md` |
+| Active spec | SPEC-M7-family-services | `specs/SPEC-M7-family-services.md` |
+| Nextcloud / Immich / Jellyfin | VERIFIED (eval) | official images in `family-cloud.nix` |
+| Fail-closed + localhost | VERIFIED | ready markers + 127.0.0.1 binds |
+| Desktop independence | VERIFIED | personal profile unchanged |
 
 ## Roadmap
 
-M6 eval VERIFIED → **M7** Nextcloud/Immich/Jellyfin as independent providers on `vm-lab` (optional: boot lab guest for runtime fail-closed demo).
+Optional: boot `vm-lab` and exercise `.ready` + container pull. Then M8 AI / M4 Lab / M10 family-ready as prioritized.

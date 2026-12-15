@@ -12,9 +12,9 @@ Changes to requirement text or removal require owner approval.
 | REQ-UPDATES | Controlled updates + recovery/rollback path | DESIGN ADDRESSED | M1/M10 | NixOS generations |
 | REQ-KERNEL-PROD | Upstream-supported production kernel, zero mystery patches | DESIGN ADDRESSED | M1 | ADR-003 |
 | REQ-KERNEL-LAB | Isolated kernel engineering lab | DEFERRED | M5 | |
-| REQ-NEXTCLOUD | Nextcloud private family cloud | DEFERRED→UNLOCKED | M7 | Via SPEC-M6 then M7; owner requested after M2 |
-| REQ-IMMICH | Immich family photos/videos; never sole copy | DEFERRED→UNLOCKED | M7 | Via SPEC-M6 then M7 |
-| REQ-JELLYFIN | Jellyfin private media | DEFERRED→UNLOCKED | M7 | Via SPEC-M6 then M7 |
+| REQ-NEXTCLOUD | Nextcloud private family cloud | IMPLEMENTED* | M7 | *lab Podman on `vm-lab`; gated; eval VERIFIED |
+| REQ-IMMICH | Immich family photos/videos; never sole copy | IMPLEMENTED* | M7 | *lab stack from official compose images; synthetic only |
+| REQ-JELLYFIN | Jellyfin private media | IMPLEMENTED* | M7 | *lab Podman; localhost; gated |
 | REQ-TAILSCALE | Tailscale private networking | IMPLEMENTED* | M6 | *client on `vm-lab`; auth out-of-band (no secrets in git) |
 | REQ-AI-LOCAL | Local LLMs / private assistants | DEFERRED | M8 | Not required for desktop |
 | REQ-SPACE | Astronomy/space exploration tools | DEFERRED | M9 | |

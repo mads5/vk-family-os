@@ -16,12 +16,13 @@ Lab host config: `nixosConfigurations.vm-lab` (headless; not the family desktop)
 2. **Fail-closed demo:** without `/var/lib/sovereign-home/lab/data/.ready`, `sovereign-lab-demo.service` does not start — expected.
 3. **Containers:** Podman; stopping containers must not affect Plasma on desktop machines (lab has no Plasma by design; personal profile does not import `lab-infra`).
 4. **Tailscale:** client may be enabled; recovery of access requires owner re-auth (no keys in git). If Tailscale is unavailable, use SSH on the private lab network as documented in `docs/ENVIRONMENT.md`.
-5. **Backup staging:** `/var/lib/sovereign-home/lab/backup/` is layout only in M6 — no family restore runbook yet (M7+).
+5. **Backup staging:** `/var/lib/sovereign-home/lab/backup/` is layout only — no family restore runbook yet.
+6. **M7 providers:** stop with `systemctl stop podman-nextcloud podman-jellyfin podman-immich-server` (and related Immich units). Wipe lab data dirs only on disposable disks. Secrets under `…/lab/secrets/` are lab-only — never back them up into git.
 
 ## Not yet available
 
 - Family machine LUKS recovery keys
-- Production Nextcloud/Immich/Jellyfin restore
+- Production Nextcloud/Immich/Jellyfin restore of real family data
 - Family data migration
 
-Until M7–M10 restore is VERIFIED, do not store irreplaceable family data on experimental systems.
+Until restore is VERIFIED with real runbooks, do not store irreplaceable family data on experimental systems.

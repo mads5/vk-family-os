@@ -72,13 +72,19 @@ in
           set -euo pipefail
           usage() {
             echo "usage: sovereign-svc-health <unit-or-alias>" >&2
-            echo "aliases: lab-demo -> sovereign-lab-demo.service" >&2
+            echo "aliases: lab-demo nextcloud jellyfin immich immich-server immich-database immich-redis immich-ml" >&2
             exit 2
           }
           [[ $# -eq 1 ]] || usage
           unit="$1"
           case "$unit" in
           lab-demo) unit="sovereign-lab-demo.service" ;;
+          nextcloud) unit="podman-nextcloud.service" ;;
+          jellyfin) unit="podman-jellyfin.service" ;;
+          immich|immich-server) unit="podman-immich-server.service" ;;
+          immich-database) unit="podman-immich-database.service" ;;
+          immich-redis) unit="podman-immich-redis.service" ;;
+          immich-ml) unit="podman-immich-machine-learning.service" ;;
           esac
           if systemctl is-active --quiet "$unit"; then
             echo -e "$unit\tactive"

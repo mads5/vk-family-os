@@ -4,10 +4,12 @@
   imports = [
     ../../modules/base.nix
     ../../modules/services/lab-infra.nix
+    ../../modules/services/family-cloud.nix
     ../../users/owner
   ];
 
   sovereign.lab.enable = true;
+  sovereign.familyCloud.enable = true;
 
   # owner user defaults to zsh — enable the program so PATH/login work
   programs.zsh.enable = true;
@@ -36,5 +38,5 @@
   services.openssh.settings.PasswordAuthentication = false;
   services.openssh.settings.PermitRootLogin = "no";
 
-  system.nixos.label = "sovereign-home-m6-lab";
+  system.nixos.label = "sovereign-home-m7-lab";
 }
