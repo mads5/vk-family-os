@@ -13,7 +13,7 @@ First major milestone: bootable OS artifact (M1).
 - Constitution: user-provided Engineering Constitution v15 (do not duplicate here).
 - Requirements: `docs/REQUIREMENTS.md` (stable IDs; never silently drop).
 - Architecture: `docs/ARCHITECTURE.md` + `docs/adr/`.
-- Active work: **M11A** installable OS (`specs/SPEC-M11A-installable-os.md`; see `docs/DEPLOYMENT_GAP_AUDIT.md`). M0–M10 eval complete but not a shippable install product.
+- Active work: **M11A** closing — aarch64 UEFI `sovereign-install` E3 VERIFIED; Calamares + x86 UEFI + physical still open (`specs/SPEC-M11A-installable-os.md`).
 - Evidence: `docs/BUILD_STATUS.md` + `tests/evidence/`. GREEN = VERIFIED with full evidence fields.
 
 ## Priority

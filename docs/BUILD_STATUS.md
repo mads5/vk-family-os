@@ -1,6 +1,6 @@
 # Build Status
 
-Updated: 2026-12-15
+Updated: 2026-12-15 (M11A UEFI helper E3)
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
@@ -46,12 +46,13 @@ Updated: 2026-12-15
 | Component | Status | Evidence |
 |-----------|--------|----------|
 | Deployment gap audit | DONE | `docs/DEPLOYMENT_GAP_AUDIT.md` |
-| SPEC-M11A Installable OS | IN PROGRESS | `specs/SPEC-M11A-installable-os.md` |
-| Flake install helper on ISO | IMPLEMENTED | `modules/installer/flake-bundle.nix` + `#vm-dev-x86_64` |
+| SPEC-M11A Installable OS | VERIFIED (VM E3 aarch64) | `specs/SPEC-M11A-installable-os.md` |
+| Flake install helper on ISO | VERIFIED | `modules/installer/flake-bundle.nix`; ISO SHA `d4e9e7c7…` |
 | `#vm-dev-x86_64` toplevel eval | VERIFIED | `tests/evidence/M11A-install-smoke.md` (amd64 Docker) |
+| UEFI clean-disk + `sovereign-install` | VERIFIED | `tests/evidence/M11A-uefi-install-smoke.md` (aarch64 HVF; helper path) |
 | Calamares → Sovereign persist | NOT TESTED | gap audit |
-| x86_64 UEFI install smoke | NOT VERIFIED | next (scripted flake path) |
+| x86_64 UEFI install smoke | NOT VERIFIED | script supports `ARCH=x86_64`; TCG deferred |
 
 ## Roadmap
 
-**Active: M11A** — real install persistence (scripted flake path first; Calamares labeled separately). Then M11B physical, M13 server, M14 remote access.
+**Active: M11A closing** — aarch64 scripted E3 VERIFIED; Calamares and x86 UEFI still open. Next: M11B physical (human auth), M13 server, M14 remote access.

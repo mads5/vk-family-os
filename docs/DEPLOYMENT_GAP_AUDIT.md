@@ -43,7 +43,7 @@ Statuses below use: **achieved level → does not establish**.
 | Area | Prior claim | Honest level | Does **not** establish |
 |------|-------------|--------------|-------------------------|
 | M1 aarch64 live ISO + Plasma | VERIFIED | **E2** (QEMU HVF) | Physical install; Calamares path; universal PC support |
-| M1 installed-disk persistence | VERIFIED | **E3** (QEMU) via **CLI** `nixos-install --flake #vm-dev` | Calamares GUI install; x86_64 install; physical disk |
+| M1 / M11A installed-disk persistence | VERIFIED | **E3** (QEMU UEFI aarch64) via **`sovereign-install`** + prior CLI flake path | Calamares GUI install; x86_64 UEFI install; physical disk |
 | M1 x86_64 ISO boot | VERIFIED | **E2** (QEMU TCG BIOS + SSH) | UEFI x86 install; GUI; physical PC; persistence |
 | M2 personal/family UX | VERIFIED / IMPLEMENTED | **E2** live / **E0–E1** family eval | Family installed-disk; Kickoff click automation |
 | M3 capability registry | VERIFIED | **E2** on live ISO | Post-install registry on Calamares-installed system |
@@ -84,11 +84,12 @@ Evidence: `tests/evidence/M1-2026-12-15-persist-smoke.md`.
 | Path | Status |
 |------|--------|
 | CLI flake install → persistent Sovereign Home | E3 on aarch64 QEMU |
+| `sovereign-install` (flake-bundle ISO) → persistent Sovereign Home | E3 on aarch64 QEMU UEFI (`tests/evidence/M11A-uefi-install-smoke.md`) |
 | Calamares GUI → persistent Sovereign Home | **NOT TESTED** |
-| UEFI x86_64 install → persistent Sovereign Home | **NOT TESTED** (x86 evidence is live BIOS boot only) |
+| UEFI x86_64 install → persistent Sovereign Home | **NOT TESTED** (x86 evidence is live BIOS boot + toplevel eval) |
 | Physical USB → install → reboot without USB | **NOT TESTED** |
 
-**Closing action:** M11A — configure/prove installer so installed system retains intended edition (flake or equivalent), with separate evidence for scripted vs graphical paths. Prefer upstream Calamares/NixOS mechanisms; do not assume live imports propagate.
+**Closing action:** M11A scripted path closed on aarch64 VM. Remaining: Calamares GUI evidence (separate), x86_64 UEFI smoke (optional/TCG), M11B physical. Prefer upstream Calamares/NixOS mechanisms; do not assume live imports propagate.
 
 ---
 

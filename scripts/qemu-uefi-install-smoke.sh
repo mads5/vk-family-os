@@ -15,6 +15,7 @@ RESULTS="$WORKDIR/m11a-uefi-install-results.txt"
 EVIDENCE="$ROOT/tests/evidence/M11A-uefi-install-smoke.md"
 MARKER_CONTENT="sovereign-home-m11a-uefi-$(date -u +%Y%m%dT%H%M%SZ)"
 KEEP_QEMU="${KEEP_QEMU:-0}"
+ISO_SHA=""
 
 mkdir -p "$WORKDIR"
 
@@ -228,11 +229,12 @@ inject_ssh_live() {
   sleep 6
 }
 
+ISO_SHA="$(shasum -a 256 "$ISO" | awk '{print $1}')"
 {
   echo "=== M11A UEFI install smoke $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="
   echo "ARCH=$ARCH"
   echo "ISO=$(basename "$ISO")"
-  echo "SHA256=$(shasum -a 256 "$ISO" | awk '{print $1}')"
+  echo "SHA256=$ISO_SHA"
   echo "FLAKE_ATTR=$FLAKE_ATTR"
   echo "DISK=$DISK"
   echo "REV=$(git -C "$ROOT" rev-parse --short HEAD)"
@@ -379,10 +381,14 @@ SMOKE_STATUS=0
   echo
   echo "- Status: **${STATUS}**"
   echo "- Source revision: $(git -C "$ROOT" rev-parse --short HEAD)"
-  echo "- ISO SHA256: $(shasum -a 256 "$ISO" | awk '{print $1}')"
+  echo "- ISO SHA256: ${ISO_SHA}"
   echo "- Date (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
   echo "- Test id: TEST-M11A-UEFI-INSTALL"
-  echo "- Method: QEMU UEFI, clean qcow2, flake install (#${FLAKE_ATTR}), reboot without ISO, marker persist"
+  if grep -q 'USING_SOVEREIGN_INSTALL=1' "$RESULTS"; then
+    echo "- Method: QEMU UEFI, clean qcow2, sovereign-install (#${FLAKE_ATTR}), reboot without ISO, marker persist"
+  else
+    echo "- Method: QEMU UEFI, clean qcow2, nixos-install 9p flake (#${FLAKE_ATTR}), reboot without ISO, marker persist"
+  fi
   echo "- Environment: ARCH=${ARCH}, MEM=${MEM}, SSH :${SSH_PORT}"
   echo "- Known limitations: Calamares GUI not exercised; physical HW not tested; x86 TCG if ARCH=x86_64 is slow"
   echo

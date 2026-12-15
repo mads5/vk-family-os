@@ -13,7 +13,7 @@ Temporary name: `sovereign-home`. Branding deferred.
 | **Kernel** | Upstream NixOS kernel — **zero** production patches ([ADR-003](docs/adr/ADR-003-kernel.md)) |
 | **Services** | Podman lab host for Nextcloud / Immich / Jellyfin |
 | **AI** | Local Ollama lab (runtime up; model inference still coming) |
-| **Status** | M0–M10 eval path complete · **active: M11A** installable OS |
+| **Status** | M0–M10 eval · M11A aarch64 scripted E3 VERIFIED · Calamares/x86 UEFI/physical open |
 
 ---
 
@@ -37,7 +37,7 @@ Verified in declared VM / lab environments. Honest evidence lives in [`docs/BUIL
 
 | Milestone | What you get | Evidence level |
 |-----------|--------------|----------------|
-| **M1** Bootable OS | Live Plasma ISO (aarch64 + x86_64); CLI flake install persistence on aarch64 QEMU | Live boot · installed disk (CLI) |
+| **M1** Bootable OS | Live Plasma ISO (aarch64 + x86_64); installed persistence on aarch64 QEMU | Live boot · installed disk |
 | **M2** Native experience | Personal + family Plasma workspaces, Places, Wayland apps | Live / eval |
 | **M3** Capability registry | Lightweight manifests + `sovereign-cap` CLI | Live ISO |
 | **M4** Open Source Lab | Isolated lab machine for exploring OSS safely | Runtime |
@@ -47,7 +47,7 @@ Verified in declared VM / lab environments. Honest evidence lives in [`docs/BUIL
 | **M8** Local AI | Ollama service up (no model pull yet) | Runtime |
 | **M9** Explore / dev | Astronomy, science, developer, knowledge, learning seeds | Eval |
 | **M10** Family-ready | Non-technical desktop profile + recovery docs | Eval / docs |
-| **M11A** *(in progress)* | Flake install helper on ISO · `#vm-dev-x86_64` Personal target | Scaffolding |
+| **M11A** | `sovereign-install` on ISO · UEFI clean-disk E3 (aarch64) · `#vm-dev-x86_64` eval | Scripted persist VERIFIED; Calamares NOT TESTED |
 
 ### Editions (composable profiles)
 
@@ -67,7 +67,7 @@ The next wave turns the lab prototype into an **installable, multi-device person
 
 | ID | Goal |
 |----|------|
-| **M11A** *(active)* | Real install persistence — Personal edition survives media removal (scripted flake path first; Calamares labeled separately); x86_64 UEFI QEMU smoke |
+| **M11A** *(closing)* | Scripted E3 aarch64 VERIFIED; remaining: Calamares GUI evidence, optional x86_64 UEFI TCG smoke |
 | **M11B** | Physical laptop/PC pilot + honest hardware matrix |
 | **M11C** | Downloadable release artifacts, checksums, USB install docs (macOS / Windows / Linux) |
 
