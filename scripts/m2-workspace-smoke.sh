@@ -66,6 +66,11 @@ if grep -q 'DIR_OK Daily' "$RESULTS" \
   && grep -q 'DESKTOP_OK' "$RESULTS" \
   && grep -q 'NATIVE_OK' "$RESULTS" \
   && ! grep -q 'DIR_MISSING' "$RESULTS"; then
+  STATUS=PARTIAL
+fi
+if [[ "$STATUS" == "PARTIAL" ]] \
+  && grep -q 'PLACES_OK' "$RESULTS" \
+  && grep -q 'KICKOFF_SEED_OK' "$RESULTS"; then
   STATUS=VERIFIED
 fi
 

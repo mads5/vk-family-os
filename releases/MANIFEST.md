@@ -4,11 +4,11 @@
 
 | Field | Value |
 |-------|-------|
-| SHA256 | `e615fa675ef8c5b446a98dee45af79af507d7aeab279b9670e651c0080e89cbf` |
+| SHA256 | `d200f277cad2b82dd7fdb0deb523b160fd85afb48ffd4ba6458f0e1ef31cb832` |
 | Arch | aarch64-linux |
 | nixpkgs | nixos-26.11 |
-| Built | 2026-12-15 (M2 workspace modules included; `releases/build-iso-m2.log`) |
-| Boot | Prior M1 smoke VERIFIED on previous hash; re-smoke pending for M2 |
+| Built | 2026-12-15 (M2 Places/family; `releases/build-iso-m2b.log`) |
+| Boot | GUI + M2 re-smoke in progress |
 
 ## sovereign-home-m1-x86_64.iso
 

@@ -1,12 +1,8 @@
-=== M2 live checks 2026-12-15T15:20:47Z ===
+=== M2 workspace smoke 2026-12-15T15:41:44Z ===
+REV=c4ee730
+=== identity ===
 sovereign-live
-Linux sovereign-live 6.18.67 #1-NixOS SMP PREEMPT @1796515771 aarch64 GNU/Linux
-=== owner home ===
-total 0
-drwx------ 3 owner users  60 Dec 15 15:17 .
-drwxr-xr-x 4 root  root   80 Dec 15 15:17 ..
-drwxr-xr-x 9 owner users 180 Dec 15 15:17 SovereignHome
-=== ensure workspaces ===
+uid=1000(nixos) gid=100(users) groups=100(users),1(wheel),26(video),57(networkmanageruiHOME=/home/nixos
 === directories ===
 DIR_OK Daily
 DIR_OK Development
@@ -17,14 +13,21 @@ DIR_OK Lab
 DIR_OK Infrastructure
 === desktop files ===
 /run/current-system/sw/share/applications/sovereign-home-root.desktop
+/run/current-sy/run/current-system/sw/share/applications/sovereign-home-root.desktop
 /run/current-system/sw/share/applications/sovereign-workspace-daily.desktop
 /run/current-system/sw/share/applications/sovereign-workspace-development.desktop
 /run/current-system/sw/share/applications/sovereign-workspace-explore.desktop
 /run/current-system/sw/share/applications/sovereign-workspace-infrastructure.desktop
 /run/current-system/sw/share/applications/sovereign-workspace-intelligence.desktop
-/run/current-system/sw/share/applications/sovereign-workspace-lab.desktop
-/run/current-system/sw/share/applications/sovereign-workspace-projects.desktop
-DESKTOP_DAILY_OK
+/run/current-system/sw/share/applications/sovereign-workspace-lab.deDESKTOP_OK
 NATIVE_OK
-=== tmpfiles rules ===
-M2_LIVE_DONE
+=== places / favorites (if activated) ===
+PLACES_OK
+KICKOFF_SEED_OK
+TOP_OK
+NATIVE_OK
+=== places / favorites (if activated) ===
+PLACES_OK
+KICKOFF_SEED_OK
+STATUS=VERIFIED
+Evidence: /Users/veerkalantri/src/sovereign-home/tests/evidence/M2-2026-12-15-workspace-smoke.md

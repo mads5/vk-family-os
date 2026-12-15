@@ -64,15 +64,16 @@ in
       text = ''
         u=${lib.escapeShellArg cfg.user}
         home="/home/$u"
-        if [[ -d "$home" ]]; then
-          mkdir -p "$home/.local/share" "$home/.config"
-          ${lib.optionalString (cfg.places != [ ]) ''
-            cp ${placesFile} "$home/.local/share/user-places.xbel"
-          ''}
-          ${lib.optionalString (cfg.kickoffFavorites != [ ]) ''
-            cp ${favoritesFile} "$home/.config/kactivitymanagerd-statsrc"
-          ''}
-          chown -R "$u":users "$home/.local" "$home/.config" || true
+        # createHome may race; ensure tree exists before seeding Places/Kickoff
+        mkdir -p "$home/.local/share" "$home/.config"
+        ${lib.optionalString (cfg.places != [ ]) ''
+          cp ${placesFile} "$home/.local/share/user-places.xbel"
+        ''}
+        ${lib.optionalString (cfg.kickoffFavorites != [ ]) ''
+          cp ${favoritesFile} "$home/.config/kactivitymanagerd-statsrc"
+        ''}
+        if id "$u" >/dev/null 2>&1; then
+          chown -R "$u":users "$home" || chown -R "$u:users" "$home/.local" "$home/.config" || true
         fi
       '';
     };

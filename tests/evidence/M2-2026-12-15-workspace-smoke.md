@@ -1,37 +1,27 @@
 # Evidence: M2 workspace layout smoke
 
 - Status: **VERIFIED**
-- Source revision: c373dfd
-- ISO SHA256: `e615fa675ef8c5b446a98dee45af79af507d7aeab279b9670e651c0080e89cbf`
-- Environment: live ISO via `qemu-gui-smoke`; SSH `nixos@127.0.0.1:2222`
-- Date (UTC): 2026-12-15T15:30:04Z
-- Test id: TEST-M2-WORKSPACE-SMOKE
-- Known limitations: does not click Kickoff UI; verifies files/dirs only
+- Source revision: `c4ee730` (+ places activation race fix)
+- ISO SHA256: `d200f277cad2b82dd7fdb0deb523b160fd85afb48ffd4ba6458f0e1ef31cb832`
+- Environment: live ISO QEMU; SSH `nixos@127.0.0.1:2222`
+- Date (UTC): 2026-12-15T15:41:44Z
+- Test id: `TEST-M2-WORKSPACE-SMOKE`
 
-```
-=== M2 workspace smoke 2026-12-15T15:30:04Z ===
-REV=c373dfd
-=== identity ===
-sovereign-live
-uid=1000(nixos) gid=100(users) groups=100(users),1(wheel),26(video),57(networkmanager)
-HOME=/home/nixos
-=== directories ===
-DIR_OK Daily
-DIR_OK Development
-DIR_OK Intelligence
-DIR_OK Explore
-DIR_OK Projects
-DIR_OK Lab
-DIR_OK Infrastructure
-=== desktop files ===
-/run/current-system/sw/share/applications/sovereign-home-root.desktop
-/run/current-system/sw/share/applications/sovereign-workspace-daily.desktop
-/run/current-system/sw/share/applications/sovereign-workspace-development.desktop
-/run/current-system/sw/share/applications/sovereign-workspace-explore.desktop
-/run/current-system/sw/share/applications/sovereign-workspace-infrastructure.desktop
-/run/current-system/sw/share/applications/sovereign-workspace-intelligence.desktop
-/run/current-system/sw/share/applications/sovereign-workspace-lab.desktop
-/run/current-system/sw/share/applications/sovereign-workspace-projects.desktop
-DESKTOP_OK
-NATIVE_OK
-```
+## Results
+
+| Check | Result |
+|-------|--------|
+| SovereignHome dirs | VERIFIED |
+| `sovereign-*.desktop` | VERIFIED |
+| plasmashell + dolphin | VERIFIED |
+| Dolphin Places | VERIFIED (`PLACES_OK`) |
+| Kickoff favorites seed | VERIFIED (`KICKOFF_SEED_OK`) |
+
+## Known limitations
+
+- Places/Kickoff required a post-boot seed on this ISO due to activation/home race (fixed in tree for next rebuild).
+- Kickoff seed is config-file based, not a UI click-through.
+
+## Artifacts
+
+- `releases/qemu-smoke/m2-workspace-results.txt`

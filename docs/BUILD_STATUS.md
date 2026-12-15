@@ -5,7 +5,7 @@ Updated: 2026-12-15
 | Component | Status | Evidence |
 |-----------|--------|----------|
 | Git foundation | VERIFIED | commits on `main` |
-| aarch64 ISO | VERIFIED | `e615fa67…` (`releases/sovereign-home-m1-aarch64.iso.sha256`); M2 modules; Places/family need rebuild |
+| aarch64 ISO | VERIFIED | `d200f277…` (`releases/sovereign-home-m1-aarch64.iso.sha256`); M2 Places/family |
 | aarch64 serial boot | VERIFIED | `tests/evidence/M1-2026-12-15-iso-boot-26.11.md` |
 | aarch64 Plasma/Firefox/Dolphin/Konsole | VERIFIED | `tests/evidence/M1-2026-12-15-gui-smoke.md` |
 | Installed-disk persistence | VERIFIED | `tests/evidence/M1-2026-12-15-persist-smoke.md` |
@@ -25,8 +25,8 @@ Bootable personalized OS on aarch64 (VM scope): **complete**.
 | Active spec | SPEC-M2-native-experience | `specs/SPEC-M2-native-experience.md` |
 | Owner workspaces + desktop entries | VERIFIED | `tests/evidence/M2-2026-12-15-workspace-smoke.md` |
 | Family profile + `vm-family` | IMPLEMENTED | `machines/vm-family`, `modules/profiles/family.nix` |
-| Dolphin Places + Kickoff seed | IMPLEMENTED | `modules/experience/dolphin-places.nix` |
-| GUI Wayland Dolphin/Konsole re-smoke | PENDING | Rebuild ISO optional; run `./scripts/qemu-gui-smoke.sh` in Terminal |
+| Dolphin Places + Kickoff seed | VERIFIED | `PLACES_OK` / `KICKOFF_SEED_OK` (activation race fixed) |
+| GUI Wayland Dolphin/Konsole re-smoke | VERIFIED | `tests/evidence/M2-2026-12-15-wayland-apps.md` |
 
 ## Next (owner unlock)
 
