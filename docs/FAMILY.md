@@ -1,0 +1,50 @@
+# Family desktop (M10)
+
+Simple Plasma experience for non-technical family members on `vm-family`. Independent of owner tools, Lab, AI, and home-cloud.
+
+## What family gets
+
+| Area | Path / app |
+|------|------------|
+| Home | `~/SovereignHome/` (Files, Photos, Media, Documents, Learning, Help) |
+| Browser | Firefox |
+| Files | Dolphin |
+| Photos | Gwenview |
+| Media | Elisa |
+| Documents | Okular |
+| Offline help | `~/SovereignHome/Help/FAMILY-HELP.txt` (also under `/etc/sovereign-home/`) |
+
+No Lab / Kernel / Infrastructure folders. No wheel (admin) for the `family` user.
+
+## Owner away (~30 days) — design
+
+While the owner is away, family members should:
+
+1. Use the desktop normally (files, browser, photos, media, docs).
+2. **Not** apply system updates or rebuild the flake (leave generations alone).
+3. **Not** depend on Nextcloud / Immich / Jellyfin / Tailscale / Ollama — those are optional lab services on other machines.
+4. Keep irreplaceable originals elsewhere until restore is VERIFIED with real family data (see `docs/RECOVERY.md`).
+
+This meets REQ-OWNER-AWAY as a **usability + recoverability design**, not a timed soak test.
+
+## Trusted technician recovery (offline)
+
+Does **not** require Cursor, cloud, or AI.
+
+1. Physical/console access to the family machine (or QEMU serial/SSH in lab).
+2. If the latest NixOS generation fails: reboot → bootloader → pick a **previous generation**.
+3. Lab disposable root password is documented in `users/owner` / `vm-family` comments (`sovereign-dev`) — **rotate before any real deployment**.
+4. Re-clone this git repo on a builder host and rebuild `.#vm-family-toplevel` / reinstall if the disk is disposable.
+5. Do not restore experimental lab cloud volumes onto family as the sole copy of photos.
+
+Full notes: `docs/RECOVERY.md` (Family machine section).
+
+## Independence
+
+- Family desktop must remain usable if lab/AI VMs are powered off.
+- Owner personal (`vm-dev`) explore tools are not installed here.
+- Stopping family viewer apps does not affect SDDM/Plasma.
+
+## Extending carefully
+
+Prefer promoting tools via Open Source Lab (M4) + a SPEC. Do not dump developer stacks onto the family profile.

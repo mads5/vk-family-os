@@ -1,0 +1,198 @@
+warning: Git tree '/work' is dirty
+these 30 derivations will be built:
+  /nix/store/sgfhfsn19wf4ispfayg2qvflckzqlig4-initrd-fstab.drv
+  /nix/store/047730g7j1pk8c6mjsmizl1p8bw170np-initrd-system.conf.drv
+  /nix/store/9f8qfp414gdvl8fjpyzx215ilp3hs0gx-system-path.drv
+  /nix/store/gzkjhvfsddzcg7c4q7c0km2087q8sdzm-X-Restart-Triggers-polkit.drv
+  /nix/store/0i98nj2njwdjnxqwjj3zrsi2y2mmxgdf-unit-polkit.service.drv
+  /nix/store/gs0a2hr212c7ajwas3aw9kknbky8kznd-dbus-1.drv
+  /nix/store/hwpl1jy3wq3w2ijjllc7iy6q99b1zl5c-X-Restart-Triggers-dbus-broker.drv
+  /nix/store/1ynh3gmbxj7vikja2miy60azb3srmi6j-unit-dbus-broker.service.drv
+  /nix/store/jbw55b5yp3ws8hqg2h13nbcr760397kk-initrd-hostname.drv
+  /nix/store/iagdg0fd7f3pqisnw8g8vjdwzifnjakg-unit-initrd-parse-etc.service.drv
+  /nix/store/k1y82ivb4ihcdkx297hy0lb3wp81s54f-initrd-units.drv
+  /nix/store/34p65dl65d43vdagbz8qmh1f0qcg9l1r-initrd-linux-6.18.67.drv
+  /nix/store/hxp0fdgv7gan8p34j1c01035n4r4351l-boot.json.drv
+  /nix/store/5d5s7w5c648xnapmbqp2f3qbjshshcjj-string-hosts.drv
+  /nix/store/97y5hrrkcbn5mp89r983fid1kpxd8p5q-hosts.drv
+  /nix/store/bwhfhpz6iv9k3b6d42l9iwj6lwqbk89n-etc-fstab.drv
+  /nix/store/bysxijicgli48r2msw83dg9wqrzp0h8g-issue.drv
+  /nix/store/k6k1712lzs7a3br50r5yk7fldnnn82ai-user-units.drv
+  /nix/store/rvg9caz870mas5zc9jfd3jfsbbziigzr-unit-dbus-broker.service.drv
+  /nix/store/kgxrfnazfzvflg24jda42by3llbajmmv-system-units.drv
+  /nix/store/rcfvpn6qj39ahyf772crci95g7c943fl-etc-sovereign-home-klab-README.txt.drv
+  /nix/store/srvm122whgwgp61psgyn6xlicsqrcgaa-etc-hostname.drv
+  /nix/store/yj5vrzhi5fv8ir9s09fj9ygysdz2qbhi-etc.drv
+  /nix/store/pwf2lhplsz0jqkq515sfb8g9m4a2p70c-activate.drv
+  /nix/store/w0bzgnfpa8wczllrvmi5502qgvdkxyas-nixos-system-sovereign-klab-live-sovereign-home-m5-klab-iso.drv
+  /nix/store/20fcl74v0rm21xabfi51sfxw1wvr8sgh-closure-info.drv
+  /nix/store/8yvmlff9imndffg3nx6rgjf2h9665ff3-efi-directory.drv
+  /nix/store/rv3xfw8c9prbnja4kw143sc47rjzif9v-version.drv
+  /nix/store/zzb1ghilsqfsw8w0yfx64vs0215acdsx-efi-image_eltorito.drv
+  /nix/store/mpsn9kdhbzx3n9kx6f9q4wp9g52j0ivn-sovereign-klab.iso.drv
+building '/nix/store/rv3xfw8c9prbnja4kw143sc47rjzif9v-version.drv'...
+building '/nix/store/5d5s7w5c648xnapmbqp2f3qbjshshcjj-string-hosts.drv'...
+building '/nix/store/9f8qfp414gdvl8fjpyzx215ilp3hs0gx-system-path.drv'...
+system-path> created 15653 symlinks in user environment
+building '/nix/store/97y5hrrkcbn5mp89r983fid1kpxd8p5q-hosts.drv'...
+building '/nix/store/gzkjhvfsddzcg7c4q7c0km2087q8sdzm-X-Restart-Triggers-polkit.drv'...
+building '/nix/store/gs0a2hr212c7ajwas3aw9kknbky8kznd-dbus-1.drv'...
+building '/nix/store/0i98nj2njwdjnxqwjj3zrsi2y2mmxgdf-unit-polkit.service.drv'...
+building '/nix/store/hwpl1jy3wq3w2ijjllc7iy6q99b1zl5c-X-Restart-Triggers-dbus-broker.drv'...
+building '/nix/store/srvm122whgwgp61psgyn6xlicsqrcgaa-etc-hostname.drv'...
+building '/nix/store/1ynh3gmbxj7vikja2miy60azb3srmi6j-unit-dbus-broker.service.drv'...
+building '/nix/store/rvg9caz870mas5zc9jfd3jfsbbziigzr-unit-dbus-broker.service.drv'...
+building '/nix/store/k6k1712lzs7a3br50r5yk7fldnnn82ai-user-units.drv'...
+building '/nix/store/kgxrfnazfzvflg24jda42by3llbajmmv-system-units.drv'...
+building '/nix/store/bwhfhpz6iv9k3b6d42l9iwj6lwqbk89n-etc-fstab.drv'...
+building '/nix/store/bysxijicgli48r2msw83dg9wqrzp0h8g-issue.drv'...
+building '/nix/store/rcfvpn6qj39ahyf772crci95g7c943fl-etc-sovereign-home-klab-README.txt.drv'...
+building '/nix/store/sgfhfsn19wf4ispfayg2qvflckzqlig4-initrd-fstab.drv'...
+building '/nix/store/yj5vrzhi5fv8ir9s09fj9ygysdz2qbhi-etc.drv'...
+building '/nix/store/iagdg0fd7f3pqisnw8g8vjdwzifnjakg-unit-initrd-parse-etc.service.drv'...
+building '/nix/store/pwf2lhplsz0jqkq515sfb8g9m4a2p70c-activate.drv'...
+building '/nix/store/k1y82ivb4ihcdkx297hy0lb3wp81s54f-initrd-units.drv'...
+building '/nix/store/047730g7j1pk8c6mjsmizl1p8bw170np-initrd-system.conf.drv'...
+building '/nix/store/jbw55b5yp3ws8hqg2h13nbcr760397kk-initrd-hostname.drv'...
+building '/nix/store/34p65dl65d43vdagbz8qmh1f0qcg9l1r-initrd-linux-6.18.67.drv'...
+initrd-linux> /bin -> /nix/store/qb0q2yz0000mqq5b25n2pd51b2ilddm9-initrd-bin-env/bin
+initrd-linux> /etc/dbus-1 -> /nix/store/8mblwwarhp7k8znkvkwm6qasba33pdsp-dbus-1
+initrd-linux> /etc/group -> /nix/store/ydyj5j23plz1nycnpzk03icfjcjy1grl-initrd-group
+initrd-linux> /etc/hostid -> /nix/store/y256sm4abi30icwg3i1g61258xc0l0pz-gen-hostid
+initrd-linux> /etc/hostname -> /nix/store/9ndax1r7xwkdxk0fy1yyj08vjvj2zgdk-initrd-hostname
+initrd-linux> /etc/initrd-release -> /nix/store/03365vvjx7cvm85gvriaxw3lc9rn43gl-initrd-release
+initrd-linux> /etc/kbd/keymaps -> /nix/store/8p09hdqpz8zhky63gjzrig5v9z4fl7w2-console-env/share/keymaps
+initrd-linux> /etc/mdadm.conf -> /nix/store/9448fq3cang3glc65wd4c5hlah97844i-initrd-mdadm.conf
+initrd-linux> /etc/modprobe.d/debian.conf -> /nix/store/3bzf10afmzlbfj9n6b07czp4jw3wsyv4-kmod-debian-aliases.conf-30+20230601-2
+initrd-linux> /etc/modprobe.d/nixos.conf -> /nix/store/g8h7j0c7v5bcwlz0rad3jzasa7m1ri8z-etc-modprobe.d-nixos.conf
+initrd-linux> /etc/modprobe.d/systemd.conf -> /nix/store/35rj46y6s04bpk7gblhj8yd1g9g118dl-systemd-262.2/lib/modprobe.d/systemd.conf
+initrd-linux> /etc/modprobe.d/ubuntu.conf -> /nix/store/x1avsd1xnz5abhp4swwndpjbs9afrrb4-kmod-blacklist-31+20240202-2ubuntu8/modprobe.conf
+initrd-linux> /etc/modules-load.d/nixos.conf -> /nix/store/3ji5rparg9lax151qv1fyb65h68pnyqx-initrd-nixos.conf
+initrd-linux> /etc/os-release -> /nix/store/03365vvjx7cvm85gvriaxw3lc9rn43gl-initrd-release
+initrd-linux> /etc/passwd -> /nix/store/n3qni9krbssj62y2lja0p9alnz127xla-initrd-passwd
+initrd-linux> /etc/shadow -> /nix/store/1xiv99s2pqqhr1lj5wbym0j9q1kxfv4x-initrd-shadow
+initrd-linux> /etc/shells -> /nix/store/gq2q32vgc2rixl8ry157rb6xrfhshd56-initrd-shells
+initrd-linux> /etc/sysctl.d/nixos.conf -> /nix/store/6cw8h7b1micwx11vn2k1jx9s8avhhbxd-initrd-nixos.conf
+initrd-linux> /etc/systemd/system -> /nix/store/qy8glda0r5a5q47a198da6cs08gfplf9-initrd-units
+initrd-linux> /etc/systemd/system.conf -> /nix/store/7frkk97y57qfn8a6f0392aypsn1ydq8h-initrd-system.conf
+initrd-linux> /etc/terminfo/l/linux -> /nix/store/3yq0x05jb4vq9mh6b0c9m8g3lgimcv9y-ncurses-6.6/share/terminfo/l/linux
+initrd-linux> /etc/terminfo/v/vt100 -> /nix/store/3yq0x05jb4vq9mh6b0c9m8g3lgimcv9y-ncurses-6.6/share/terminfo/v/vt100
+initrd-linux> /etc/terminfo/v/vt102 -> /nix/store/3yq0x05jb4vq9mh6b0c9m8g3lgimcv9y-ncurses-6.6/share/terminfo/v/vt102
+initrd-linux> /etc/terminfo/v/vt220 -> /nix/store/3yq0x05jb4vq9mh6b0c9m8g3lgimcv9y-ncurses-6.6/share/terminfo/v/vt220
+initrd-linux> /etc/udev/rules.d -> /nix/store/2qfjm72fxjz2hgln8faiqhy03a8ji39d-initrd-udev-rules
+initrd-linux> /etc/vconsole.conf -> /nix/store/88p9jfzs4hj63alc5cf297dskgncdm34-vconsole.conf
+initrd-linux> /init -> /nix/store/35rj46y6s04bpk7gblhj8yd1g9g118dl-systemd-262.2/lib/systemd/systemd
+initrd-linux> /lib -> /nix/store/fj7wiwksk4rcrmj48wbrn70v381m5gj8-linux-6.18.67-modules-shrunk/lib
+initrd-linux> /sbin -> /nix/store/qb0q2yz0000mqq5b25n2pd51b2ilddm9-initrd-bin-env/sbin
+initrd-linux> /usr/bin -> /nix/store/qb0q2yz0000mqq5b25n2pd51b2ilddm9-initrd-bin-env/bin
+initrd-linux> /usr/sbin -> /nix/store/qb0q2yz0000mqq5b25n2pd51b2ilddm9-initrd-bin-env/sbin
+building '/nix/store/hxp0fdgv7gan8p34j1c01035n4r4351l-boot.json.drv'...
+building '/nix/store/w0bzgnfpa8wczllrvmi5502qgvdkxyas-nixos-system-sovereign-klab-live-sovereign-home-m5-klab-iso.drv'...
+building '/nix/store/20fcl74v0rm21xabfi51sfxw1wvr8sgh-closure-info.drv'...
+building '/nix/store/8yvmlff9imndffg3nx6rgjf2h9665ff3-efi-directory.drv'...
+efi-directory> Building GRUB with modules:
+efi-directory>  - fat
+efi-directory>  - iso9660
+efi-directory>  - part_gpt
+efi-directory>  - part_msdos
+efi-directory>  - normal
+efi-directory>  - boot
+efi-directory>  - linux
+efi-directory>  - configfile
+efi-directory>  - loopback
+efi-directory>  - chain
+efi-directory>  - halt
+efi-directory>  - efifwsetup
+efi-directory>  - efi_gop
+efi-directory>  - ls
+efi-directory>  - search
+efi-directory>  - search_label
+efi-directory>  - search_fs_uuid
+efi-directory>  - search_fs_file
+efi-directory>  - echo
+efi-directory>  - serial
+efi-directory>  - gfxmenu
+efi-directory>  - gfxterm
+efi-directory>  - gfxterm_background
+efi-directory>  - test
+efi-directory>  - loadenv
+efi-directory>  - all_video
+efi-directory>  - videoinfo
+efi-directory>  - png
+efi-directory> Adding additional modules:
+efi-directory> '/nix/store/i576wpiqwf7sg25w38gyi5pvrkk3imkb-refind-0.14.2/share/refind/refind_aa64.efi' -> '/nix/store/lm7ay6fhj0mxzn2n1bdmf7pnkv10sawp-efi-directory/EFI/BOOT/refind_aa64.efi'
+building '/nix/store/zzb1ghilsqfsw8w0yfx64vs0215acdsx-efi-image_eltorito.drv'...
+efi-image_eltorito> Usage size: 2097152
+efi-image_eltorito> Image size: 3145728
+efi-image_eltorito> mkfs.fat 4.2 (2021-01-31)
+efi-image_eltorito> Copying BOOTAA64.EFI
+efi-image_eltorito> Copying grub.cfg
+efi-image_eltorito> Copying refind_aa64.efi
+efi-image_eltorito> fsck.fat 4.2 (2021-01-31)
+efi-image_eltorito> Checking we can access the last sector of the filesystem
+efi-image_eltorito> Boot sector contents:
+efi-image_eltorito> System ID "mkfs.fat"
+efi-image_eltorito> Media byte 0xf8 (hard disk)
+efi-image_eltorito>        512 bytes per logical sector
+efi-image_eltorito>       2048 bytes per cluster
+efi-image_eltorito>          1 reserved sector
+efi-image_eltorito> First FAT starts at byte 512 (sector 1)
+efi-image_eltorito>          2 FATs, 12 bit entries
+efi-image_eltorito>       2560 bytes per FAT (= 5 sectors)
+efi-image_eltorito> Root directory starts at byte 5632 (sector 11)
+efi-image_eltorito>        512 root directory entries
+efi-image_eltorito> Data area starts at byte 22016 (sector 43)
+efi-image_eltorito>       1525 data clusters (3123200 bytes)
+efi-image_eltorito> 32 sectors/track, 2 heads
+efi-image_eltorito>          0 hidden sectors
+efi-image_eltorito>       6144 sectors total
+efi-image_eltorito> Checking for unused clusters.
+efi-image_eltorito> /nix/store/c8zx4i6fr293jps9z3pf2xgiwg6vmq4g-efi-image_eltorito: 6 files, 719/1525 clusters
+building '/nix/store/mpsn9kdhbzx3n9kx6f9q4wp9g52j0ivn-sovereign-klab.iso.drv'...
+sovereign-klab.iso> Parallel mksquashfs: Using 10 processors
+sovereign-klab.iso> Creating 4.0 filesystem on nix-store.squashfs, block size 1048576.
+sovereign-klab.iso> 
+sovereign-klab.iso> 
+sovereign-klab.iso> Exportable Squashfs 4.0 filesystem, zstd compressed, data block size 1048576
+sovereign-klab.iso>     compressed data, compressed metadata, compressed fragments,
+sovereign-klab.iso>     compressed xattrs, compressed ids
+sovereign-klab.iso>     duplicates are removed
+sovereign-klab.iso> Filesystem size 1520892.66 Kbytes (1485.25 Mbytes)
+sovereign-klab.iso>     47.59% of uncompressed filesystem size (3196074.05 Kbytes)
+sovereign-klab.iso> Inode table size 1527705 bytes (1491.90 Kbytes)
+sovereign-klab.iso>     18.22% of uncompressed inode table size (8382779 bytes)
+sovereign-klab.iso> Directory table size 1785791 bytes (1743.94 Kbytes)
+sovereign-klab.iso>     35.01% of uncompressed directory table size (5101357 bytes)
+sovereign-klab.iso> Number of duplicate files found 5184
+sovereign-klab.iso> Number of inodes 197014
+sovereign-klab.iso> Number of files 110631
+sovereign-klab.iso> Number of fragments 1785
+sovereign-klab.iso> Number of symbolic links 35476
+sovereign-klab.iso> Number of device nodes 0
+sovereign-klab.iso> Number of fifo nodes 0
+sovereign-klab.iso> Number of socket nodes 0
+sovereign-klab.iso> Number of directories 50907
+sovereign-klab.iso> Number of hard-links 0
+sovereign-klab.iso> Number of ids (unique uids + gids) 1
+sovereign-klab.iso> Number of uids 1
+sovereign-klab.iso>     root (0)
+sovereign-klab.iso> Number of gids 1
+sovereign-klab.iso>     root (0)
+sovereign-klab.iso> xorriso 1.5.8.pl02 : RockRidge filesystem manipulator, libburnia project.
+sovereign-klab.iso> 
+sovereign-klab.iso> xorriso : NOTE : Environment variable SOURCE_DATE_EPOCH encountered with value 315532800
+sovereign-klab.iso> Drive current: -outdev 'stdio:/nix/store/pi0aj31gmh3b9r78j5985f7jl0mafli6-sovereign-klab.iso/iso/sovereign-klab.iso'
+sovereign-klab.iso> Media current: stdio file, overwriteable
+sovereign-klab.iso> Media status : is blank
+sovereign-klab.iso> Media summary: 0 sessions, 0 data blocks, 0 data,  219g free
+sovereign-klab.iso> xorriso : UPDATE :      56 files added in 1 seconds
+sovereign-klab.iso> Added 8 items from file 'pathlist'
+sovereign-klab.iso> xorriso : UPDATE :      56 files added in 1 seconds
+sovereign-klab.iso> xorriso : UPDATE :  2.59% done
+sovereign-klab.iso> xorriso : UPDATE :  52.08% done
+sovereign-klab.iso> ISO image produced: 813517 sectors
+sovereign-klab.iso> Written to medium : 813517 sectors at LBA 0
+sovereign-klab.iso> Writing to 'stdio:/nix/store/pi0aj31gmh3b9r78j5985f7jl0mafli6-sovereign-klab.iso/iso/sovereign-klab.iso' completed successfully.
+sovereign-klab.iso> 
+f4a5f587b161792b0d40a48e048ff81382edaec7eac85038e0ee546afdb09652  /work/releases/sovereign-klab-aarch64.iso
+-rw-r--r-- 1 root root 1.6G Dec 15 17:54 /work/releases/sovereign-klab-aarch64.iso

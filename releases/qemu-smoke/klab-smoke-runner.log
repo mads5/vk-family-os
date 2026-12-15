@@ -1,0 +1,31 @@
+=== M5 klab runtime smoke 2026-12-15T17:54:29Z ===
+ISO=sovereign-klab-aarch64.iso
+MEM=4096
+REV=e181bca
+QEMU up pid=96577
+Waiting for klab boot...
+Injecting SSH authorized_keys via serial...
+Waiting for SSH on :2227...
+=== kernel lab checks ===
+Warning: Permanently added '[127.0.0.1]:2227' (ED25519) to the list of known hosts.
+hostname=sovereign-klab-live
+PRETTY_NAME="NixOS 26.11 (Zokor)"
+Linux
+6.18.67
+aarch64
+/run/current-system/sw/bin/gcc
+/run/current-system/sw/bin/make
+/run/current-system/sw/bin/bc
+/run/current-system/sw/bin/bison
+/run/current-system/sw/bin/flex
+/run/current-system/sw/bin/pkg-config
+/run/current-system/sw/bin/perl
+gcc (GCC) 16.2.0
+GNU Make 4.4.1
+KLAB_RUNTIME_OK
+=== host: production patch count / no lab leakage ===
+NO_PROD_KERNEL_OVERRIDE
+HOST_NEGATIVE_OK
+PRODUCTION_KERNEL_PATCHES=0
+STATUS=VERIFIED
+Evidence: /Users/veerkalantri/src/sovereign-home/tests/evidence/M5-lab-runtime.md

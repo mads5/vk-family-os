@@ -15,7 +15,7 @@ Owner can build a personalized NixOS installation artifact and boot it to a usab
 ## Current verified state
 
 aarch64 ISO + Plasma/Firefox/Dolphin/Konsole + installed-disk persistence VERIFIED (QEMU HVF).  
-x86_64 ISO built; x86_64 boot NOT VERIFIED. Physical HW NOT APPLICABLE.
+x86_64 ISO boot VERIFIED (QEMU TCG BIOS CDROM + SSH identity; see `tests/evidence/M1-x86_64-boot-smoke.md`). Physical HW NOT APPLICABLE.
 
 ## Scope
 

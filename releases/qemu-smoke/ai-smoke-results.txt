@@ -1,0 +1,17 @@
+=== M8 AI runtime smoke 2026-12-15T18:05:08Z ===
+ISO=sovereign-ai-aarch64.iso
+MEM=6144
+REV=e181bca
+QEMU up pid=7037
+=== AI lab checks (no model pull) ===
+hostname=sovereign-ai-live
+PRETTY_NAME="NixOS 26.11 (Zokor)"
+/run/current-system/sw/bin/ollama
+/run/current-system/sw/bin/curl
+/run/current-system/sw/bin/jq
+ollama_active
+active
+true
+NAME    ID    SIZE    MODIFIED 
+AI_RUNTIME_OK
+HOST_NEGATIVE_OK

@@ -13,7 +13,7 @@
 | Profile | Arch | Status |
 |---------|------|--------|
 | vm-dev | aarch64-linux | Design target for M1 |
-| family-x86_64 | x86_64-linux | NOT STARTED / UNVERIFIED |
+| family-x86_64 | x86_64-linux | QEMU TCG boot VERIFIED (ISO); physical NOT STARTED |
 | family-laptop | UNKNOWN | UNVERIFIED |
 | home-server | UNKNOWN | UNVERIFIED |
 

@@ -47,6 +47,8 @@ in
       "org.kde.dolphin.desktop"
       "org.kde.konsole.desktop"
       "sovereign-workspace-daily.desktop"
+      "sovereign-workspace-development.desktop"
+      "sovereign-workspace-explore.desktop"
       "sovereign-workspace-lab.desktop"
     ];
   };

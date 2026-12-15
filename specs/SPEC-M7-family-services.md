@@ -14,13 +14,13 @@ On the disposable **lab** host, owner can enable Nextcloud, Immich, and Jellyfin
 
 ## Current verified state
 
-PARTIAL (lab runtime) — eval VERIFIED (`M7-family-cloud-smoke.md`); live ISO: Nextcloud VERIFIED (admin setup + HTTP); Jellyfin/Immich blocked by ~4G tmpfs (`M7-lab-runtime.md`). Port binds are guest `0.0.0.0` for QEMU hostfwd; disk-backed lab needed for full Immich.
+VERIFIED — eval (`M7-family-cloud-smoke.md`); disk-backed lab runtime all three providers host HTTP OK (`M7-lab-runtime.md`). Guest binds `0.0.0.0` for QEMU hostfwd; Immich on dedicated podman network; synthetic data only.
 
 ## Scope
 
 - Official upstream container images only (documented in SERVICES.md with source URLs)
 - NixOS `virtualisation.oci-containers` (Podman backend) on `vm-lab`
-- Bind to `127.0.0.1` (private; Tailscale/SSH tunnel for remote access later)
+- Lab binds guest `0.0.0.0` for QEMU hostfwd; firewall + Tailscale for privacy (not public internet)
 - Synthetic data + lab-only secrets generated on host (never committed)
 - Fail-closed: containers do not start without per-service ready markers
 - `sovereign-svc-health` aliases for each provider unit
@@ -66,7 +66,7 @@ PARTIAL (lab runtime) — eval VERIFIED (`M7-family-cloud-smoke.md`); live ISO: 
 
 ## Verification environment
 
-Docker nix eval of `.#vm-lab-toplevel`; optional live lab guest later
+Docker nix eval of `.#vm-lab-toplevel`; disk-backed QEMU lab (`scripts/qemu-lab-disk-smoke.sh`)
 
 ## Stop conditions
 

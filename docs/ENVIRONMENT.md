@@ -13,7 +13,7 @@ Last inspected: 2026-12-15
 | Target workstation | Provisional VM `vm-dev` | aarch64-linux | First boot target. |
 | Family devices | UNKNOWN | UNKNOWN | Physical compatibility UNVERIFIED. |
 | Home server | NOT PROVISIONED | — | M6+ |
-| AI compute node | NOT PROVISIONED | — | M8+ |
+| AI compute node | LAB ONLY | `vm-ai` / AI ISO (QEMU) | M8 — no dedicated HW yet |
 
 ## Tooling on development host
 

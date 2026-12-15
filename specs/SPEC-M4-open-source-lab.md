@@ -14,7 +14,7 @@ Owner can **discover → isolate → try → promote or remove** third-party ope
 
 ## Current verified state
 
-VERIFIED (eval) — `vm-oslab-toplevel` builds; workflow in `docs/LAB.md`; evidence `tests/evidence/M4-M5-lab-smoke.md`
+VERIFIED — eval (`M4-M5-lab-smoke.md`); live ISO runtime (`M4-lab-runtime.md`: SSH, lab tools, synthetic candidate note, no Plasma / not home-cloud).
 
 ## Scope
 
@@ -39,16 +39,17 @@ VERIFIED (eval) — `vm-oslab-toplevel` builds; workflow in `docs/LAB.md`; evide
 ## Proposed implementation
 
 - `modules/profiles/lab.nix` — packages/tools for evaluation (git, podman optional, build deps deferred)
-- `machines/vm-oslab/` — disposable aarch64 NixOS config (headless or minimal desktop)
+- `machines/vm-oslab/` — disposable aarch64 NixOS config (headless)
+- `machines/vm-oslab-iso/` — live ISO for QEMU smoke
 - `docs/LAB.md` — owner runbook for discover→isolate→promote/remove
-- Flake output `vm-oslab-toplevel` + eval smoke
+- Flake outputs `vm-oslab-toplevel` / `vm-oslab-iso` + eval + runtime smoke
 
 ## Acceptance criteria
 
 1. `vm-oslab` evaluates
 2. LAB.md documents the four-step workflow + recovery (discard VM)
 3. personal/family profiles do not import oslab modules
-4. Evidence under `tests/evidence/`
+4. Live ISO boots; lab tools present; no Plasma; evidence under `tests/evidence/`
 
 ## Negative tests
 

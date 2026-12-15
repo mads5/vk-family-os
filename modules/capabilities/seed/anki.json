@@ -1,0 +1,10 @@
+{
+  "id": "anki",
+  "name": "Anki",
+  "provider": "ankiweb",
+  "integrationLevel": 0,
+  "launch": { "kind": "desktop", "desktopId": "anki.desktop" },
+  "availability": { "kind": "desktop", "desktopId": "anki.desktop" },
+  "dataOwner": "user",
+  "lifecycle": "system"
+}

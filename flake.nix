@@ -45,6 +45,12 @@
         specialArgs = { inherit self; };
       };
 
+      nixosConfigurations.vm-ai = nixpkgs.lib.nixosSystem {
+        system = "aarch64-linux";
+        modules = [ ./machines/vm-ai ];
+        specialArgs = { inherit self; };
+      };
+
       nixosConfigurations.vm-dev-iso = nixpkgs.lib.nixosSystem {
         system = "aarch64-linux";
         modules = [ ./machines/vm-dev-iso ];
@@ -54,6 +60,24 @@
       nixosConfigurations.vm-lab-iso = nixpkgs.lib.nixosSystem {
         system = "aarch64-linux";
         modules = [ ./machines/vm-lab-iso ];
+        specialArgs = { inherit self; };
+      };
+
+      nixosConfigurations.vm-oslab-iso = nixpkgs.lib.nixosSystem {
+        system = "aarch64-linux";
+        modules = [ ./machines/vm-oslab-iso ];
+        specialArgs = { inherit self; };
+      };
+
+      nixosConfigurations.vm-klab-iso = nixpkgs.lib.nixosSystem {
+        system = "aarch64-linux";
+        modules = [ ./machines/vm-klab-iso ];
+        specialArgs = { inherit self; };
+      };
+
+      nixosConfigurations.vm-ai-iso = nixpkgs.lib.nixosSystem {
+        system = "aarch64-linux";
+        modules = [ ./machines/vm-ai-iso ];
         specialArgs = { inherit self; };
       };
 
@@ -70,8 +94,12 @@
           vm-lab-toplevel = self.nixosConfigurations.vm-lab.config.system.build.toplevel;
           vm-oslab-toplevel = self.nixosConfigurations.vm-oslab.config.system.build.toplevel;
           vm-klab-toplevel = self.nixosConfigurations.vm-klab.config.system.build.toplevel;
+          vm-ai-toplevel = self.nixosConfigurations.vm-ai.config.system.build.toplevel;
           vm-dev-iso = self.nixosConfigurations.vm-dev-iso.config.system.build.isoImage;
           vm-lab-iso = self.nixosConfigurations.vm-lab-iso.config.system.build.isoImage;
+          vm-oslab-iso = self.nixosConfigurations.vm-oslab-iso.config.system.build.isoImage;
+          vm-klab-iso = self.nixosConfigurations.vm-klab-iso.config.system.build.isoImage;
+          vm-ai-iso = self.nixosConfigurations.vm-ai-iso.config.system.build.isoImage;
         };
         x86_64-linux = {
           vm-dev-iso = self.nixosConfigurations.vm-dev-iso-x86_64.config.system.build.isoImage;
@@ -83,6 +111,7 @@
       checks.aarch64-linux.vm-lab-eval = self.packages.aarch64-linux.vm-lab-toplevel;
       checks.aarch64-linux.vm-oslab-eval = self.packages.aarch64-linux.vm-oslab-toplevel;
       checks.aarch64-linux.vm-klab-eval = self.packages.aarch64-linux.vm-klab-toplevel;
+      checks.aarch64-linux.vm-ai-eval = self.packages.aarch64-linux.vm-ai-toplevel;
 
       formatter = forSystems (
         system:

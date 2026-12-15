@@ -1,0 +1,16 @@
+=== M8 AI runtime smoke 2026-12-15T17:59:19Z ===
+ISO=sovereign-ai-aarch64.iso
+MEM=6144
+REV=e181bca
+QEMU up pid=1166
+Waiting for AI lab boot...
+Injecting SSH authorized_keys via serial...
+Waiting for SSH on :2228...
+=== AI lab checks (no model pull) ===
+Warning: Permanently added '[127.0.0.1]:2228' (ED25519) to the list of known hosts.
+hostname=sovereign-ai-live
+PRETTY_NAME="NixOS 26.11 (Zokor)"
+/run/current-system/sw/bin/ollama
+/run/current-system/sw/bin/curl
+/run/current-system/sw/bin/jq
+failed

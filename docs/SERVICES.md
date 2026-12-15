@@ -16,9 +16,9 @@ Home-cloud path: **M6** infra + **M7** providers on `vm-lab`. Desktop stays inde
 
 | Service | Purpose | Host | Port | Image (upstream) | Storage | Status |
 |---------|---------|------|------|------------------|---------|--------|
-| Nextcloud | Family files | vm-lab | 127.0.0.1:8080 | `docker.io/library/nextcloud:apache` ([Hub](https://hub.docker.com/_/nextcloud/)) | `data/nextcloud` | IMPLEMENTED (lab; gated) |
-| Immich | Photos/videos | vm-lab | 127.0.0.1:2283 | `ghcr.io/immich-app/immich-server:v3` + ML/DB/Valkey from [Immich compose](https://docs.immich.app/install/docker-compose/) | `data/immich/*` | IMPLEMENTED (lab; gated) |
-| Jellyfin | Media | vm-lab | 127.0.0.1:8096 | `docker.io/jellyfin/jellyfin:latest` ([docs](https://jellyfin.org/docs/general/installation/container/)) | `data/jellyfin/*` | IMPLEMENTED (lab; gated) |
+| Nextcloud | Family files | vm-lab | :8080 | `docker.io/library/nextcloud:apache` ([Hub](https://hub.docker.com/_/nextcloud/)) | `data/nextcloud` | VERIFIED (lab; gated) |
+| Immich | Photos/videos | vm-lab | :2283 | `ghcr.io/immich-app/immich-server:v3` + ML/DB/Valkey from [Immich compose](https://docs.immich.app/install/docker-compose/) | `data/immich/*` | VERIFIED (lab; gated; `immich` network) |
+| Jellyfin | Media | vm-lab | :8096 | `docker.io/jellyfin/jellyfin:latest` ([docs](https://jellyfin.org/docs/general/installation/container/)) | `data/jellyfin/*` | VERIFIED (lab; gated) |
 | Tailscale | Private net | vm-lab | — | nixpkgs | — | client on; auth out-of-band |
 | lab-demo | Fail-closed pattern | vm-lab | — | n/a | `.ready` | M6 |
 

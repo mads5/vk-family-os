@@ -1,0 +1,10 @@
+{
+  "id": "ollama",
+  "name": "Ollama (local AI lab)",
+  "provider": "ollama",
+  "integrationLevel": 0,
+  "launch": { "kind": "exec", "argv": ["ollama", "list"] },
+  "availability": { "kind": "exec", "argv": ["ollama", "list"] },
+  "dataOwner": "owner",
+  "lifecycle": "lab"
+}

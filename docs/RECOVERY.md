@@ -19,10 +19,21 @@ Lab host config: `nixosConfigurations.vm-lab` (headless; not the family desktop)
 5. **Backup staging:** `/var/lib/sovereign-home/lab/backup/` is layout only — no family restore runbook yet.
 6. **M7 providers:** stop with `systemctl stop podman-nextcloud podman-jellyfin podman-immich-server` (and related Immich units). Wipe lab data dirs only on disposable disks. Secrets under `…/lab/secrets/` are lab-only — never back them up into git.
 
+## Family machine (M10)
+
+Family desktop config: `nixosConfigurations.vm-family` (Plasma; not the lab host).
+
+1. **Daily use without owner:** browser + local folders under `~/SovereignHome/`. Offline guide: `Help/FAMILY-HELP.txt` / `docs/FAMILY.md`.
+2. **Bad update / broken boot:** reboot → systemd-boot/GRUB → select a previous NixOS generation (`configurationLimit` keeps several entries).
+3. **Locked out / need admin:** lab disposable **root** password on `vm-family` (same hash family as owner lab account — rotate before real use). Family user is non-wheel by design.
+4. **Rebuild:** from this git repo + flake lock, build `.#vm-family-toplevel` (or install media when provided). Does not require Cursor or AI.
+5. **Cloud independence:** Nextcloud/Immich/Jellyfin live on `vm-lab`; family desktop must remain usable if lab is offline.
+
 ## Not yet available
 
 - Family machine LUKS recovery keys
 - Production Nextcloud/Immich/Jellyfin restore of real family data
 - Family data migration
+- Verified 30-day live soak with real households
 
 Until restore is VERIFIED with real runbooks, do not store irreplaceable family data on experimental systems.

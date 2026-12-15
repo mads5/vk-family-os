@@ -9,7 +9,7 @@
 | R05 | Missing mount writes to root | High | Med | Fail-closed mounts (M6) | Deferred |
 | R06 | Backups unrestorable / erasable by prod | High | Med | 3-2-1 + separate backup creds (M6) | Deferred |
 | R07 | Fake-green tests | High | Med | Evidence schema + negative tests | Active |
-| R08 | Bus factor / owner unavailable | High | Med | RECOVERY.md offline; M10 gate | Deferred |
+| R08 | Bus factor / owner unavailable | High | Med | FAMILY.md + RECOVERY family section; gen rollback; no auto-upgrade | Mitigating (M10) |
 | R09 | Nix/ISO build blocked on Mac | Med | High | Use OrbStack Fedora as Linux builder | Active |
 | R10 | Continuous review blocks shipping | Med | Med | Bounded pre-mortem; implement after controls | Active |
 | R11 | Proprietary firmware silently expands | Med | Med | OPEN_SOURCE.md exceptions + approval | Active |

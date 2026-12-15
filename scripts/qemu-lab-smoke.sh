@@ -55,8 +55,8 @@ serial_send() {
   printf '%s' "$1" | socat - "UNIX-CONNECT:$SOCK"
 }
 
-# setsid+nohup so QEMU survives when this script (and agent shells) exit
-setsid nohup /opt/homebrew/bin/qemu-system-aarch64 \
+# nohup so QEMU survives when this script (and agent shells) exit (macOS has no setsid)
+nohup /opt/homebrew/bin/qemu-system-aarch64 \
   -name sovereign-m7-lab-smoke \
   -machine virt,accel=hvf,highmem=on \
   -cpu host \

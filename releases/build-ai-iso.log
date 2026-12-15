@@ -1,0 +1,134 @@
+warning: Git tree '/work' is dirty
+these 14 derivations will be built:
+  /nix/store/fmqv432j758wcz8pmijg7k1frh05ym3d-unit-ollama.service.drv
+  /nix/store/k8s596f529cl9wz8vczi870gwacdviyz-nixos-tmpfiles.d.drv
+  /nix/store/vs68z0hy7qm1wlklhg5pjvq5j1hpiz5g-tmpfiles.d.drv
+  /nix/store/39yy73l220bzgjl2a7lr3q94mckylfrg-X-Restart-Triggers-systemd-tmpfiles-resetup.drv
+  /nix/store/kijhkphiqlhfmvfpzl95r323ghhd20zg-unit-systemd-tmpfiles-resetup.service.drv
+  /nix/store/g616d9qa36kw5lqmys9ncwnsyk0nlfc8-system-units.drv
+  /nix/store/lkcvip6dq5q52iy0azvyjw4n0zh6nzwf-etc-sovereign-home-ai-README.txt.drv
+  /nix/store/1m1z68lgpyqnr6m5rjdviz0f7c1q6bpd-etc.drv
+  /nix/store/9mrvwry4x40nr62mjw3bpmbwgid4ymx2-activate.drv
+  /nix/store/k3bchv9c2ps6p2fpn3zfiym2fjky3zzj-nixos-system-sovereign-ai-live-sovereign-home-m8-ai-iso.drv
+  /nix/store/f1jl3iafmpn9fagcmb6cm16fcnial4ks-closure-info.drv
+  /nix/store/n3v7fmnqjnpc8q3mxycpibhw6yv3jxvi-efi-directory.drv
+  /nix/store/sbz3bklfhcb1l1s777kw2f5ii4d0dh5r-efi-image_eltorito.drv
+  /nix/store/r26yy8nsbrh0d600la1gvqf5mx2p1n04-sovereign-ai.iso.drv
+building '/nix/store/lkcvip6dq5q52iy0azvyjw4n0zh6nzwf-etc-sovereign-home-ai-README.txt.drv'...
+building '/nix/store/k8s596f529cl9wz8vczi870gwacdviyz-nixos-tmpfiles.d.drv'...
+building '/nix/store/fmqv432j758wcz8pmijg7k1frh05ym3d-unit-ollama.service.drv'...
+building '/nix/store/vs68z0hy7qm1wlklhg5pjvq5j1hpiz5g-tmpfiles.d.drv'...
+building '/nix/store/39yy73l220bzgjl2a7lr3q94mckylfrg-X-Restart-Triggers-systemd-tmpfiles-resetup.drv'...
+building '/nix/store/kijhkphiqlhfmvfpzl95r323ghhd20zg-unit-systemd-tmpfiles-resetup.service.drv'...
+building '/nix/store/g616d9qa36kw5lqmys9ncwnsyk0nlfc8-system-units.drv'...
+building '/nix/store/1m1z68lgpyqnr6m5rjdviz0f7c1q6bpd-etc.drv'...
+building '/nix/store/9mrvwry4x40nr62mjw3bpmbwgid4ymx2-activate.drv'...
+building '/nix/store/k3bchv9c2ps6p2fpn3zfiym2fjky3zzj-nixos-system-sovereign-ai-live-sovereign-home-m8-ai-iso.drv'...
+building '/nix/store/f1jl3iafmpn9fagcmb6cm16fcnial4ks-closure-info.drv'...
+building '/nix/store/n3v7fmnqjnpc8q3mxycpibhw6yv3jxvi-efi-directory.drv'...
+efi-directory> Building GRUB with modules:
+efi-directory>  - fat
+efi-directory>  - iso9660
+efi-directory>  - part_gpt
+efi-directory>  - part_msdos
+efi-directory>  - normal
+efi-directory>  - boot
+efi-directory>  - linux
+efi-directory>  - configfile
+efi-directory>  - loopback
+efi-directory>  - chain
+efi-directory>  - halt
+efi-directory>  - efifwsetup
+efi-directory>  - efi_gop
+efi-directory>  - ls
+efi-directory>  - search
+efi-directory>  - search_label
+efi-directory>  - search_fs_uuid
+efi-directory>  - search_fs_file
+efi-directory>  - echo
+efi-directory>  - serial
+efi-directory>  - gfxmenu
+efi-directory>  - gfxterm
+efi-directory>  - gfxterm_background
+efi-directory>  - test
+efi-directory>  - loadenv
+efi-directory>  - all_video
+efi-directory>  - videoinfo
+efi-directory>  - png
+efi-directory> Adding additional modules:
+efi-directory> '/nix/store/i576wpiqwf7sg25w38gyi5pvrkk3imkb-refind-0.14.2/share/refind/refind_aa64.efi' -> '/nix/store/4m1irzfkfm39asca84ax0px6dhxlbfl8-efi-directory/EFI/BOOT/refind_aa64.efi'
+building '/nix/store/sbz3bklfhcb1l1s777kw2f5ii4d0dh5r-efi-image_eltorito.drv'...
+efi-image_eltorito> Usage size: 2097152
+efi-image_eltorito> Image size: 3145728
+efi-image_eltorito> mkfs.fat 4.2 (2021-01-31)
+efi-image_eltorito> Copying BOOTAA64.EFI
+efi-image_eltorito> Copying grub.cfg
+efi-image_eltorito> Copying refind_aa64.efi
+efi-image_eltorito> fsck.fat 4.2 (2021-01-31)
+efi-image_eltorito> Checking we can access the last sector of the filesystem
+efi-image_eltorito> Boot sector contents:
+efi-image_eltorito> System ID "mkfs.fat"
+efi-image_eltorito> Media byte 0xf8 (hard disk)
+efi-image_eltorito>        512 bytes per logical sector
+efi-image_eltorito>       2048 bytes per cluster
+efi-image_eltorito>          1 reserved sector
+efi-image_eltorito> First FAT starts at byte 512 (sector 1)
+efi-image_eltorito>          2 FATs, 12 bit entries
+efi-image_eltorito>       2560 bytes per FAT (= 5 sectors)
+efi-image_eltorito> Root directory starts at byte 5632 (sector 11)
+efi-image_eltorito>        512 root directory entries
+efi-image_eltorito> Data area starts at byte 22016 (sector 43)
+efi-image_eltorito>       1525 data clusters (3123200 bytes)
+efi-image_eltorito> 32 sectors/track, 2 heads
+efi-image_eltorito>          0 hidden sectors
+efi-image_eltorito>       6144 sectors total
+efi-image_eltorito> Checking for unused clusters.
+efi-image_eltorito> /nix/store/gsq5764jrjymq8ymxn1bk291fz557l7y-efi-image_eltorito: 6 files, 719/1525 clusters
+building '/nix/store/r26yy8nsbrh0d600la1gvqf5mx2p1n04-sovereign-ai.iso.drv'...
+sovereign-ai.iso> Parallel mksquashfs: Using 10 processors
+sovereign-ai.iso> Creating 4.0 filesystem on nix-store.squashfs, block size 1048576.
+sovereign-ai.iso> 
+sovereign-ai.iso> 
+sovereign-ai.iso> Exportable Squashfs 4.0 filesystem, zstd compressed, data block size 1048576
+sovereign-ai.iso>       compressed data, compressed metadata, compressed fragments,
+sovereign-ai.iso>       compressed xattrs, compressed ids
+sovereign-ai.iso>       duplicates are removed
+sovereign-ai.iso> Filesystem size 1437819.57 Kbytes (1404.12 Mbytes)
+sovereign-ai.iso>       50.51% of uncompressed filesystem size (2846659.55 Kbytes)
+sovereign-ai.iso> Inode table size 1339684 bytes (1308.29 Kbytes)
+sovereign-ai.iso>       19.29% of uncompressed inode table size (6944768 bytes)
+sovereign-ai.iso> Directory table size 1572206 bytes (1535.36 Kbytes)
+sovereign-ai.iso>       35.24% of uncompressed directory table size (4461445 bytes)
+sovereign-ai.iso> Number of duplicate files found 4114
+sovereign-ai.iso> Number of inodes 176577
+sovereign-ai.iso> Number of files 103860
+sovereign-ai.iso> Number of fragments 1638
+sovereign-ai.iso> Number of symbolic links 22518
+sovereign-ai.iso> Number of device nodes 0
+sovereign-ai.iso> Number of fifo nodes 0
+sovereign-ai.iso> Number of socket nodes 0
+sovereign-ai.iso> Number of directories 50199
+sovereign-ai.iso> Number of hard-links 0
+sovereign-ai.iso> Number of ids (unique uids + gids) 1
+sovereign-ai.iso> Number of uids 1
+sovereign-ai.iso>       root (0)
+sovereign-ai.iso> Number of gids 1
+sovereign-ai.iso>       root (0)
+sovereign-ai.iso> xorriso 1.5.8.pl02 : RockRidge filesystem manipulator, libburnia project.
+sovereign-ai.iso> 
+sovereign-ai.iso> xorriso : NOTE : Environment variable SOURCE_DATE_EPOCH encountered with value 315532800
+sovereign-ai.iso> Drive current: -outdev 'stdio:/nix/store/nz4gx3ia0mpc4d5mgm84rld8wkx1p75m-sovereign-ai.iso/iso/sovereign-ai.iso'
+sovereign-ai.iso> Media current: stdio file, overwriteable
+sovereign-ai.iso> Media status : is blank
+sovereign-ai.iso> Media summary: 0 sessions, 0 data blocks, 0 data,  213g free
+sovereign-ai.iso> xorriso : UPDATE :      56 files added in 1 seconds
+sovereign-ai.iso> Added 8 items from file 'pathlist'
+sovereign-ai.iso> xorriso : UPDATE :      56 files added in 1 seconds
+sovereign-ai.iso> xorriso : UPDATE :  3.32% done
+sovereign-ai.iso> xorriso : UPDATE :  72.87% done
+sovereign-ai.iso> ISO image produced: 771976 sectors
+sovereign-ai.iso> Written to medium : 771976 sectors at LBA 0
+sovereign-ai.iso> Writing to 'stdio:/nix/store/nz4gx3ia0mpc4d5mgm84rld8wkx1p75m-sovereign-ai.iso/iso/sovereign-ai.iso' completed successfully.
+sovereign-ai.iso> 
+5b0fed822d99166ae562d3611315b7d2e8d39d3f9d4d2bfe6bb2832c319fb99a  /work/releases/sovereign-ai-aarch64.iso
+-rw-r--r-- 1 root root 1.5G Dec 15 18:04 /work/releases/sovereign-ai-aarch64.iso

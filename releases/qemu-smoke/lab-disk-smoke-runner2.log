@@ -1,0 +1,59 @@
+=== M7 lab disk smoke 2026-12-15T17:34:30Z ===
+ISO=sovereign-lab-aarch64.iso
+DISK=/Users/veerkalantri/src/sovereign-home/releases/qemu-smoke/lab-data.qcow2
+MEM=16384
+REV=e181bca
+QEMU up pid=87439
+Waiting for lab boot...
+Injecting SSH authorized_keys via serial...
+Waiting for SSH on :2224...
+=== prepare virtio disk for lab + containers ===
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+identity: sovereign-lab-live nixos
+tmpfs           7.8G   25M  7.8G   1% /
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           7.8G   25M  7.8G   1% /
+/dev/vda         59G  5.9G   50G  11% /var/lib/containers
+/dev/vda         59G  5.9G   50G  11% /var/lib/sovereign-home
+DISK_PREP_OK
+=== start secrets + M7 providers (pulls may take long) ===
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+=== wait for provider HTTP (hostfwd) ===
+try 1 nc=000000 jf=000000 im=000000
+try 2 nc=200 jf=302 im=200
+=== guest health snapshot ===
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           7.8G   25M  7.8G   1% /
+/dev/vda         59G  6.0G   50G  11% /var/lib/containers
+/dev/vda         59G  6.0G   50G  11% /var/lib/sovereign-home
+podman-nextcloud.service	inactive
+missing
+podman-jellyfin.service	inactive
+missing
+podman-immich-server.service	failed
+missing
+inactive
+inactive
+failed
+inactive
+inactive
+failed
+nextcloud Up 11 seconds 0.0.0.0:8080->80/tcp
+jellyfin Up 11 seconds (starting) 0.0.0.0:8096->8096/tcp
+immich-redis Up 11 seconds 6379/tcp
+immich-database Up 11 seconds 5432/tcp
+immich-machine-learning Up 10 seconds 
+immich-server Up 10 seconds 0.0.0.0:2283->2283/tcp
+guest-nc:200
+guest-jf:302
+guest-im:200
+STATUS=VERIFIED
+Evidence: /Users/veerkalantri/src/sovereign-home/tests/evidence/M7-lab-runtime.md
+KEEP_QEMU=1 — lab disk VM left on :2224 (pidfile /Users/veerkalantri/src/sovereign-home/releases/qemu-smoke/qemu-lab-disk.pid)

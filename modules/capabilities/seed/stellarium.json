@@ -1,0 +1,10 @@
+{
+  "id": "stellarium",
+  "name": "Stellarium",
+  "provider": "stellarium",
+  "integrationLevel": 0,
+  "launch": { "kind": "desktop", "desktopId": "org.stellarium.Stellarium.desktop" },
+  "availability": { "kind": "desktop", "desktopId": "org.stellarium.Stellarium.desktop" },
+  "dataOwner": "user",
+  "lifecycle": "system"
+}

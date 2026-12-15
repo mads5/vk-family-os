@@ -21,7 +21,7 @@ See `docs/adr/ADR-001-base-os.md`. NixOS flake monorepo; same foundation for des
 ## Profiles
 
 Composable NixOS modules under `modules/` and `modules/profiles/`:
-`personal`, `family`, `developer`, `ai`, `astronomy`, `server`, `experimental` (populated progressively).
+`personal`, `family`, `ai` (M8 Ollama lab), `explore` meta (M9: `developer` / `astronomy` / `science` / `pkm` / `learning`), `server`, `experimental` (populated progressively). Personal imports `explore`; family does not.
 
 M2 experience helpers live under `modules/experience/` (workspace dirs + desktop entries). Prefer XDG/Plasma upstream mechanisms; no custom desktop shell.
 
@@ -37,3 +37,11 @@ Lightweight JSON manifests + `sovereign-cap` CLI (`modules/capabilities/`). Inte
 ## Home services (M6–M7)
 
 Podman on disposable **`vm-lab`** (ADR-006). Data under `/var/lib/sovereign-home/lab/`; fail-closed via systemd conditions. Health: `sovereign-svc-health`. No Kubernetes. Personal desktop profiles do not import lab infra. M7 registers providers in the capability registry when they exist.
+
+## Local AI (M8)
+
+Ollama via NixOS `services.ollama` on disposable **`vm-ai`** (ADR-007). Localhost only. Personal/family profiles do not import `profiles/ai.nix`. Model pulls are manual; weights often open-weight ≠ OSI (see `docs/AI.md`).
+
+## Family-ready (M10)
+
+`vm-family` is the non-technical desktop: workspaces + Gwenview/Elisa/Okular + offline Help guide. Generation retention + documented trusted-tech recovery (`docs/FAMILY.md`, `docs/RECOVERY.md`). No auto-upgrade. Lab/AI/cloud remain separate machines.

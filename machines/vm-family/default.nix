@@ -35,5 +35,10 @@
   services.openssh.settings.PasswordAuthentication = false;
   services.openssh.settings.PermitRootLogin = "no";
 
-  system.nixos.label = "sovereign-home-m2-family";
+  # Lab-only: family user is non-wheel; satisfy NixOS lockout assertion with root hash
+  # (same disposable lab password as owner — rotate before real family use).
+  users.users.root.initialHashedPassword =
+    "$6$XetmSxQcm2GxFppk$euZq4orijRbrT16fhmWMyljUwaW4v7FWYoz4qHUblt.95sU6M4eh5INTp4EEyuoP.RmgK3JjL5o9gylGFQR.E.";
+
+  system.nixos.label = "sovereign-home-m10-family";
 }

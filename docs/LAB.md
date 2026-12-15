@@ -15,6 +15,10 @@ Disposable evaluation of third-party software. **Not** the family desktop and **
 # Evaluate lab closure
 docker run --rm -v "$PWD:/work" -v sovereign-nix:/nix -w /work nixos/nix \
   nix --extra-experimental-features "nix-command flakes" build .#vm-oslab-toplevel --option sandbox false
+
+# Build + smoke live oslab ISO (QEMU on macOS host)
+./scripts/build-oslab-iso.sh
+./scripts/qemu-oslab-smoke.sh
 ```
 
 ## Recovery

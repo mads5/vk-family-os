@@ -1,0 +1,14 @@
+Waiting for lab boot (~2 min)...
+Injecting SSH authorized_keys via serial...
+Waiting for SSH on :2224...
+=== identity ===
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+sovereign-lab-live
+nixos
+/run/current-system/sw/bin/sovereign-svc-health
+/run/current-system/sw/bin/podman
+=== enable M7 providers (image pull may take several minutes) ===
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.

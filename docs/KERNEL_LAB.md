@@ -15,11 +15,15 @@ Isolated kernel curiosity. **Production Sovereign Home kernel patch count: zero*
 3. Boot experimental kernels only in QEMU/lab hardware.
 4. Discard lab disks when done; never promote a patched kernel to family without ADR + evidence.
 
-## Evaluate
+## Evaluate / live smoke
 
 ```bash
 docker run --rm -v "$PWD:/work" -v sovereign-nix:/nix -w /work nixos/nix \
   nix --extra-experimental-features "nix-command flakes" build .#vm-klab-toplevel --option sandbox false
+
+# Build + smoke live klab ISO (QEMU on macOS host; no full kernel compile)
+./scripts/build-klab-iso.sh
+./scripts/qemu-klab-smoke.sh
 ```
 
 ## Recovery

@@ -14,7 +14,7 @@ Owner can experiment with upstream Linux kernels in an **isolated** lab VM witho
 
 ## Current verified state
 
-VERIFIED (eval) — `vm-klab-toplevel` builds with stock kernel + build tools; `docs/KERNEL_LAB.md`; evidence `tests/evidence/M4-M5-lab-smoke.md`. Production patch count still zero.
+VERIFIED — eval (`M4-M5-lab-smoke.md`); live ISO runtime (`M5-lab-runtime.md`: stock `uname`, toolchain compile, production kernel overrides absent). Production patch count **0**.
 
 ## Scope
 
@@ -38,15 +38,16 @@ VERIFIED (eval) — `vm-klab-toplevel` builds with stock kernel + build tools; `
 
 - `modules/profiles/kernel-lab.nix` — build tools (gcc, bc, bison, flex, openssl, elfutils, ncurses) only
 - `machines/vm-klab/` — disposable aarch64 config, **no** custom `boot.kernelPackages` override by default
+- `machines/vm-klab-iso/` — live ISO for QEMU smoke
 - `docs/KERNEL_LAB.md` — how to mount/use upstream tree, boot experimental kernels in QEMU, discard
-- Flake `vm-klab-toplevel` + eval smoke
+- Flake `vm-klab-toplevel` / `vm-klab-iso` + eval + runtime smoke
 
 ## Acceptance criteria
 
 1. `vm-klab` evaluates with stock distribution kernel
 2. KERNEL_LAB.md states production patch count zero + isolation rules
 3. Product flake does not set custom kernel patches
-4. Evidence under `tests/evidence/`
+4. Live ISO boots stock kernel; build tools work; evidence under `tests/evidence/`
 
 ## Negative tests
 

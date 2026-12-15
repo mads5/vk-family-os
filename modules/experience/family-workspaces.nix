@@ -75,7 +75,11 @@ in
       "sovereign-family-home.desktop"
       "firefox.desktop"
       "org.kde.dolphin.desktop"
-      "org.kde.konsole.desktop"
+      "org.kde.gwenview.desktop"
+      "org.kde.elisa.desktop"
+      "org.kde.okular.desktop"
+      "sovereign-family-guide.desktop"
+      "sovereign-family-help.desktop"
     ];
   };
 }

@@ -1,0 +1,11 @@
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password -o PubkeyAuthentication=no -o ConnectTimeout=15 -p 2229 owner@127.0.0.1 uname -s; uname -m; uname -r; hostname; grep PRETTY_NAME /etc/os-release; test -f /etc/NIXOS && echo NIXOS_OK; test "$(uname -m)" = x86_64 && echo ARCH_OK; echo X86_BOOT_OK
+Warning: Permanently added '[127.0.0.1]:2229' (ED25519) to the list of known hosts.
+owner@127.0.0.1's password: 
+Linux
+x86_64
+6.18.67
+sovereign-live
+PRETTY_NAME="NixOS 26.11 (Zokor)"
+NIXOS_OK
+ARCH_OK
+X86_BOOT_OK

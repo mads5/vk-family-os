@@ -12,8 +12,11 @@ Personalized, bootable family Linux OS platform (temporary name).
 - M2 — native personal + family experience: `specs/SPEC-M2-native-experience.md`
 - M3 — capability registry: `specs/SPEC-M3-capability-registry.md`
 - M6 — private infra: `specs/SPEC-M6-private-infra.md`
-- M7 — family services: `specs/SPEC-M7-family-services.md` (Nextcloud lab live; Immich needs disk)
-- **Active:** M4 Open Source Lab + M5 Kernel Lab: `specs/SPEC-M4-open-source-lab.md`, `specs/SPEC-M5-kernel-lab.md`
+- M7 — family services: `specs/SPEC-M7-family-services.md` (lab runtime VERIFIED: Nextcloud/Jellyfin/Immich)
+- M4 — Open Source Lab (runtime VERIFIED): `specs/SPEC-M4-open-source-lab.md`
+- M5 — Kernel Lab (runtime VERIFIED; production patches **0**): `specs/SPEC-M5-kernel-lab.md`
+- M8 — local AI lab (Ollama runtime VERIFIED): `specs/SPEC-M8-ai-local.md`
+- **Status:** M0–M10 eval complete (`docs/BUILD_STATUS.md`)
 
 ## Build (Linux builder)
 

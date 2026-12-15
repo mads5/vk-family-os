@@ -17,7 +17,7 @@
 | SHA256 | `4cb4f8904bdff80af30d41f9948c16360c5948a64e5ec97fbfeb937dd50a6497` |
 | Arch | x86_64-linux |
 | nixpkgs | nixos-26.11 |
-| Boot | NOT VERIFIED (built under amd64 Docker emulation; no native x86 boot yet) |
+| Boot | VERIFIED (QEMU TCG BIOS on Apple Silicon; `tests/evidence/M1-x86_64-boot-smoke.md`) |
 
 Rebuild:
 

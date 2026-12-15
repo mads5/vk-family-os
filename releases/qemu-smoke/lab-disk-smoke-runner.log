@@ -1,0 +1,112 @@
+=== M7 lab disk smoke 2026-12-15T17:18:10Z ===
+ISO=sovereign-lab-aarch64.iso
+DISK=/Users/veerkalantri/src/sovereign-home/releases/qemu-smoke/lab-data.qcow2
+MEM=12288
+REV=e181bca
+QEMU up pid=75939
+Waiting for lab boot...
+Injecting SSH authorized_keys via serial...
+Waiting for SSH on :2224...
+=== prepare virtio disk for lab + containers ===
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+identity: sovereign-lab-live nixos
+tmpfs           5.9G   30M  5.8G   1% /
+mke2fs 1.47.4 (6-Mar-2025)
+Discarding device blocks:        0/15728640                 done                            
+Creating filesystem with 15728640 4k blocks and 3932160 inodes
+Filesystem UUID: 410050eb-5ae0-4df0-aa8d-d29db0080b14
+Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376, 294912, 819200, 884736, 1605632, 2654208, 
+	4096000, 7962624, 11239424
+
+Allocating group tables:   0/480       done                            
+Writing inode tables:   0/480       done                            
+Creating journal (65536 blocks): done
+Writing superblocks and filesystem accounting information:   0/480       done
+
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           5.9G   30M  5.8G   1% /
+/dev/vda         59G   88K   56G   1% /var/lib/containers
+/dev/vda         59G   88K   56G   1% /var/lib/sovereign-home
+DISK_PREP_OK
+=== start secrets + M7 providers (pulls may take long) ===
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Job for podman-immich-database.service failed because the control process exited with error code.
+See "systemctl status podman-immich-database.service" and "journalctl -xeu podman-immich-database.service" for details.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Job for podman-immich-machine-learning.service failed because the control process exited with error code.
+See "systemctl status podman-immich-machine-learning.service" and "journalctl -xeu podman-immich-machine-learning.service" for details.
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+A dependency job for podman-immich-server.service failed. See 'journalctl -xe' for details.
+=== wait for provider HTTP (hostfwd) ===
+try 1 nc=000000 jf=000000 im=000000
+try 2 nc=000000 jf=000000 im=000000
+try 3 nc=000000 jf=000000 im=000000
+try 4 nc=000000 jf=000000 im=000000
+try 5 nc=000000 jf=000000 im=000000
+try 6 nc=000000 jf=000000 im=000000
+try 7 nc=000000 jf=000000 im=000000
+try 8 nc=000000 jf=000000 im=000000
+try 9 nc=000000 jf=000000 im=000000
+try 10 nc=000000 jf=000000 im=000000
+try 11 nc=000000 jf=000000 im=000000
+try 12 nc=000000 jf=000000 im=000000
+try 13 nc=000000 jf=000000 im=000000
+try 14 nc=000000 jf=000000 im=000000
+try 15 nc=000000 jf=000000 im=000000
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+try 16 nc=000000 jf=000000 im=000000
+try 17 nc=000000 jf=000000 im=000000
+try 18 nc=000000 jf=000000 im=000000
+try 19 nc=000000 jf=000000 im=000000
+try 20 nc=000000 jf=000000 im=000000
+try 21 nc=000000 jf=000000 im=000000
+try 22 nc=000000 jf=000000 im=000000
+try 23 nc=000000 jf=000000 im=000000
+try 24 nc=000000 jf=000000 im=000000
+try 25 nc=000000 jf=000000 im=000000
+try 26 nc=000000 jf=000000 im=000000
+try 27 nc=000000 jf=000000 im=000000
+try 28 nc=000000 jf=000000 im=000000
+try 29 nc=000000 jf=000000 im=000000
+try 30 nc=000000 jf=000000 im=000000
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+try 31 nc=000000 jf=000000 im=000000
+try 32 nc=000000 jf=000000 im=000000
+try 33 nc=000000 jf=000000 im=000000
+try 34 nc=000000 jf=000000 im=000000
+try 35 nc=200 jf=302 im=200
+=== guest health snapshot ===
+Warning: Permanently added '[127.0.0.1]:2224' (ED25519) to the list of known hosts.
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           5.9G   30M  5.8G   1% /
+/dev/vda         59G  6.0G   50G  11% /var/lib/containers
+/dev/vda         59G  6.0G   50G  11% /var/lib/sovereign-home
+podman-nextcloud.service	inactive
+missing
+podman-jellyfin.service	inactive
+missing
+podman-immich-server.service	failed
+missing
+inactive
+inactive
+failed
+inactive
+inactive
+failed
+nextcloud Up 7 seconds 0.0.0.0:8080->80/tcp
+jellyfin Up 7 seconds (starting) 0.0.0.0:8096->8096/tcp
+immich-redis Up 7 seconds 6379/tcp
+immich-database Up 7 seconds 5432/tcp
+immich-machine-learning Up 7 seconds 
+immich-server Up 6 seconds 0.0.0.0:2283->2283/tcp
+guest-nc:200
+guest-jf:302
+guest-im:200
+STATUS=VERIFIED
+Evidence: /Users/veerkalantri/src/sovereign-home/tests/evidence/M7-lab-runtime.md
+KEEP_QEMU=1 — lab disk VM left on :2224 (pidfile /Users/veerkalantri/src/sovereign-home/releases/qemu-smoke/qemu-lab-disk.pid)
