@@ -13,7 +13,7 @@ First major milestone: bootable OS artifact (M1).
 - Constitution: user-provided Engineering Constitution v15 (do not duplicate here).
 - Requirements: `docs/REQUIREMENTS.md` (stable IDs; never silently drop).
 - Architecture: `docs/ARCHITECTURE.md` + `docs/adr/`.
-- Active work: M0–M10 eval complete; optional live/physical/restore hardening.
+- Active work: **M11A** installable OS (`specs/SPEC-M11A-installable-os.md`; see `docs/DEPLOYMENT_GAP_AUDIT.md`). M0–M10 eval complete but not a shippable install product.
 - Evidence: `docs/BUILD_STATUS.md` + `tests/evidence/`. GREEN = VERIFIED with full evidence fields.
 
 ## Priority

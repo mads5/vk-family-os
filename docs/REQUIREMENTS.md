@@ -35,3 +35,17 @@ Changes to requirement text or removal require owner approval.
 | REQ-OSS | Open-source preference + documented exceptions | DESIGN ADDRESSED | M0 | see OPEN_SOURCE.md |
 | REQ-REPRO | Rebuildable config; pinned inputs; artifact provenance | VERIFIED* | M1 | *flake.lock + ISO sha256; not bit-reproducible claim |
 | REQ-OWNER-AWAY | Family usable 30 days without owner; recoverable by trusted tech | VERIFIED* | M10 | *design + runbook + eval; not a timed household soak |
+| REQ-INSTALL-ARTIFACT | Reproducible, accessible installation artifact | IMPLEMENTED* | M11A | *ISOs exist; release packaging incomplete |
+| REQ-INSTALL-UX | Usable installation experience | PARTIAL | M11A | *Calamares present; flake helper added; GUI path unproven |
+| REQ-INSTALL-PERSISTENCE | Sovereign config survives install + reboot | PARTIAL | M11A | *CLI flake E3 aarch64; Calamares NOT TESTED; x86 install pending |
+| REQ-HW-MATRIX | Declared hardware compatibility | NOT STARTED | M11B | see HARDWARE.md / gap audit |
+| REQ-BOOT-UEFI | Verified modern UEFI boot/install | PARTIAL | M11A | *aarch64 HVF live/install; x86 UEFI install NOT TESTED |
+| REQ-BOOT-LEGACY | Legacy BIOS where justified | PARTIAL | M1 | *x86 live BIOS smoke only |
+| REQ-FIRST-RUN | Working user/device onboarding | NOT STARTED | M12 | |
+| REQ-SERVER-DEPLOY | Persistent home-server installation | NOT STARTED | M13 | lab ≠ production server |
+| REQ-REMOTE-ACCESS | Authenticated private service connectivity | PARTIAL | M14 | *Tailscale client config; auth NOT VERIFIED |
+| REQ-MOBILE-CLIENTS | Supported Android/iOS access | NOT STARTED | M14/M15 | |
+| REQ-BACKUP-RESTORE | Demonstrated backup restoration | NOT STARTED | M19 | staging only today |
+| REQ-AI-INFERENCE | Real local model response | NOT STARTED | M17 | Ollama up; no model |
+| REQ-RELEASE | Verifiable installable release distribution | NOT STARTED | M11C | |
+| REQ-DEPLOYMENT-E2E | Install→remote-access journey | NOT STARTED | M20 | |

@@ -21,6 +21,13 @@
         specialArgs = { inherit self; };
       };
 
+      # Installed Personal edition (x86_64) — flake install target for M11A
+      nixosConfigurations.vm-dev-x86_64 = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        modules = [ ./machines/vm-dev-x86_64 ];
+        specialArgs = { inherit self; };
+      };
+
       nixosConfigurations.vm-family = nixpkgs.lib.nixosSystem {
         system = "aarch64-linux";
         modules = [ ./machines/vm-family ];
@@ -103,11 +110,13 @@
         };
         x86_64-linux = {
           vm-dev-iso = self.nixosConfigurations.vm-dev-iso-x86_64.config.system.build.isoImage;
+          vm-dev-toplevel = self.nixosConfigurations.vm-dev-x86_64.config.system.build.toplevel;
         };
       };
 
       checks.aarch64-linux.vm-dev-eval = self.packages.aarch64-linux.vm-dev-toplevel;
       checks.aarch64-linux.vm-family-eval = self.packages.aarch64-linux.vm-family-toplevel;
+      checks.x86_64-linux.vm-dev-eval = self.packages.x86_64-linux.vm-dev-toplevel;
       checks.aarch64-linux.vm-lab-eval = self.packages.aarch64-linux.vm-lab-toplevel;
       checks.aarch64-linux.vm-oslab-eval = self.packages.aarch64-linux.vm-oslab-toplevel;
       checks.aarch64-linux.vm-klab-eval = self.packages.aarch64-linux.vm-klab-toplevel;

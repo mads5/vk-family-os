@@ -19,6 +19,9 @@ releases/qemu-smoke/*.err
 releases/qemu-smoke/persist-*.log
 releases/qemu-smoke/persist-*-runner.log
 releases/qemu-smoke/persist-*-results.txt
+releases/qemu-smoke/m11a-*.log
+releases/qemu-smoke/m11a-*-runner.log
+releases/qemu-smoke/m11a-*-results.txt
 releases/qemu-smoke/probe*.log
 releases/qemu-smoke/x86-*.log
 !releases/.gitkeep

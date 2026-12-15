@@ -41,6 +41,17 @@ Updated: 2026-12-15
 | SPEC-M10 Family-ready (eval) | VERIFIED | `tests/evidence/M10-family-smoke.md` |
 | SPEC-M10 live soak / real restore | NOT VERIFIED | design only; see FAMILY.md limitations |
 
+## V2 deployment (M11+)
+
+| Component | Status | Evidence |
+|-----------|--------|----------|
+| Deployment gap audit | DONE | `docs/DEPLOYMENT_GAP_AUDIT.md` |
+| SPEC-M11A Installable OS | IN PROGRESS | `specs/SPEC-M11A-installable-os.md` |
+| Flake install helper on ISO | IMPLEMENTED | `modules/installer/flake-bundle.nix` + `#vm-dev-x86_64` |
+| `#vm-dev-x86_64` toplevel eval | VERIFIED | `tests/evidence/M11A-install-smoke.md` (amd64 Docker) |
+| Calamares → Sovereign persist | NOT TESTED | gap audit |
+| x86_64 UEFI install smoke | NOT VERIFIED | next (scripted flake path) |
+
 ## Roadmap
 
-M0–M10 eval path complete (M10 = family-ready design + eval). Optional: live family ISO GUI smoke, physical HW, real backup restore.
+**Active: M11A** — real install persistence (scripted flake path first; Calamares labeled separately). Then M11B physical, M13 server, M14 remote access.
