@@ -10,7 +10,7 @@ Home-cloud path: **M6** infra + **M7** providers on `vm-lab`. Desktop stays inde
 | Lab host | `.#vm-lab-toplevel` | SPEC-M6, SPEC-M7 |
 | Data root | `/var/lib/sovereign-home/lab/{data,backup,secrets}` | synthetic only |
 | Health CLI | `sovereign-svc-health` | honest active/inactive |
-| Bind | `127.0.0.1` only | privacy default |
+| Bind | container ports on guest `0.0.0.0` (firewall/Tailscale for privacy; QEMU hostfwd for lab smoke) | lab |
 
 ## Catalog
 

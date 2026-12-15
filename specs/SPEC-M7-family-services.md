@@ -14,7 +14,7 @@ On the disposable **lab** host, owner can enable Nextcloud, Immich, and Jellyfin
 
 ## Current verified state
 
-VERIFIED (eval scope) — `vm-lab` builds with Nextcloud/Immich/Jellyfin Podman units, localhost binds, fail-closed ready markers, synthetic secrets service; evidence `tests/evidence/M7-family-cloud-smoke.md`. Limitations: images not pulled/run in smoke; no family data.
+PARTIAL (lab runtime) — eval VERIFIED (`M7-family-cloud-smoke.md`); live ISO: Nextcloud VERIFIED (admin setup + HTTP); Jellyfin/Immich blocked by ~4G tmpfs (`M7-lab-runtime.md`). Port binds are guest `0.0.0.0` for QEMU hostfwd; disk-backed lab needed for full Immich.
 
 ## Scope
 

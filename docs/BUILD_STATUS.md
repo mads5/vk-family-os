@@ -6,18 +6,17 @@ Updated: 2026-12-15
 |-----------|--------|----------|
 | M1–M3 | VERIFIED | prior evidence |
 | M6 private infra | VERIFIED | `tests/evidence/M6-infra-smoke.md` |
-| M7 family services | VERIFIED* | `tests/evidence/M7-family-cloud-smoke.md` (*eval; no live image pull) |
+| M7 family services (eval) | VERIFIED | `tests/evidence/M7-family-cloud-smoke.md` |
+| M7 lab runtime | PARTIAL | `tests/evidence/M7-lab-runtime.md` (Nextcloud live; Immich disk-blocked) |
 | x86_64 boot | NOT VERIFIED | — |
 
-## M7 gate
+## Active
 
-| Component | Status | Evidence |
-|-----------|--------|----------|
-| Active spec | SPEC-M7-family-services | `specs/SPEC-M7-family-services.md` |
-| Nextcloud / Immich / Jellyfin | VERIFIED (eval) | official images in `family-cloud.nix` |
-| Fail-closed + localhost | VERIFIED | ready markers + 127.0.0.1 binds |
-| Desktop independence | VERIFIED | personal profile unchanged |
+| Work | Spec |
+|------|------|
+| Open Source Lab | `specs/SPEC-M4-open-source-lab.md` |
+| Kernel Lab | `specs/SPEC-M5-kernel-lab.md` |
 
 ## Roadmap
 
-Optional: boot `vm-lab` and exercise `.ready` + container pull. Then M8 AI / M4 Lab / M10 family-ready as prioritized.
+M4/M5 lab isolation → then M8 AI / M10 family-ready as prioritized. Immich/Jellyfin full live VERIFIED needs disk-backed lab VM (not live ISO tmpfs).

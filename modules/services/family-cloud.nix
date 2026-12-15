@@ -107,7 +107,7 @@ in
           M7 family cloud (lab only) — synthetic data.
           Enable a provider by: touch ${dataRoot}/data/<name>/.ready
           Names: nextcloud | jellyfin | immich
-          Listen: 127.0.0.1 only (Nextcloud :8080, Immich :2283, Jellyfin :8096)
+          Listen: :8080 Nextcloud, :2283 Immich, :8096 Jellyfin (firewall/Tailscale for privacy)
           Secrets: ${secretsDir}/ (lab-only; not in git)
           Upstream: docs/SERVICES.md
         '';
@@ -116,7 +116,9 @@ in
       (lib.mkIf cfg.nextcloud.enable {
         virtualisation.oci-containers.containers.nextcloud = {
           image = "docker.io/library/nextcloud:apache";
-          ports = [ "127.0.0.1:8080:80" ];
+          # Bind all interfaces in-guest so QEMU user-net hostfwd works.
+          # Lab ISO has no LAN exposure; real hosts should firewall + Tailscale.
+          ports = [ "8080:80" ];
           volumes = [ "${dataRoot}/data/nextcloud:/var/www/html" ];
           autoStart = true;
         };
@@ -126,7 +128,7 @@ in
       (lib.mkIf cfg.jellyfin.enable {
         virtualisation.oci-containers.containers.jellyfin = {
           image = "docker.io/jellyfin/jellyfin:latest";
-          ports = [ "127.0.0.1:8096:8096" ];
+          ports = [ "8096:8096" ];
           volumes = [
             "${dataRoot}/data/jellyfin/config:/config"
             "${dataRoot}/data/jellyfin/cache:/cache"
@@ -159,7 +161,7 @@ in
           immich-server = {
             image = "ghcr.io/immich-app/immich-server:v3";
             environmentFiles = [ "${secretsDir}/immich.env" ];
-            ports = [ "127.0.0.1:2283:2283" ];
+            ports = [ "2283:2283" ];
             volumes = [
               "${dataRoot}/data/immich/library:/data"
               "/etc/localtime:/etc/localtime:ro"

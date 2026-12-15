@@ -33,9 +33,27 @@
         specialArgs = { inherit self; };
       };
 
+      nixosConfigurations.vm-oslab = nixpkgs.lib.nixosSystem {
+        system = "aarch64-linux";
+        modules = [ ./machines/vm-oslab ];
+        specialArgs = { inherit self; };
+      };
+
+      nixosConfigurations.vm-klab = nixpkgs.lib.nixosSystem {
+        system = "aarch64-linux";
+        modules = [ ./machines/vm-klab ];
+        specialArgs = { inherit self; };
+      };
+
       nixosConfigurations.vm-dev-iso = nixpkgs.lib.nixosSystem {
         system = "aarch64-linux";
         modules = [ ./machines/vm-dev-iso ];
+        specialArgs = { inherit self; };
+      };
+
+      nixosConfigurations.vm-lab-iso = nixpkgs.lib.nixosSystem {
+        system = "aarch64-linux";
+        modules = [ ./machines/vm-lab-iso ];
         specialArgs = { inherit self; };
       };
 
@@ -50,7 +68,10 @@
           vm-dev-toplevel = self.nixosConfigurations.vm-dev.config.system.build.toplevel;
           vm-family-toplevel = self.nixosConfigurations.vm-family.config.system.build.toplevel;
           vm-lab-toplevel = self.nixosConfigurations.vm-lab.config.system.build.toplevel;
+          vm-oslab-toplevel = self.nixosConfigurations.vm-oslab.config.system.build.toplevel;
+          vm-klab-toplevel = self.nixosConfigurations.vm-klab.config.system.build.toplevel;
           vm-dev-iso = self.nixosConfigurations.vm-dev-iso.config.system.build.isoImage;
+          vm-lab-iso = self.nixosConfigurations.vm-lab-iso.config.system.build.isoImage;
         };
         x86_64-linux = {
           vm-dev-iso = self.nixosConfigurations.vm-dev-iso-x86_64.config.system.build.isoImage;
@@ -60,6 +81,8 @@
       checks.aarch64-linux.vm-dev-eval = self.packages.aarch64-linux.vm-dev-toplevel;
       checks.aarch64-linux.vm-family-eval = self.packages.aarch64-linux.vm-family-toplevel;
       checks.aarch64-linux.vm-lab-eval = self.packages.aarch64-linux.vm-lab-toplevel;
+      checks.aarch64-linux.vm-oslab-eval = self.packages.aarch64-linux.vm-oslab-toplevel;
+      checks.aarch64-linux.vm-klab-eval = self.packages.aarch64-linux.vm-klab-toplevel;
 
       formatter = forSystems (
         system:
