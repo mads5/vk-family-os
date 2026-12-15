@@ -2,6 +2,9 @@
 
 Generated during autonomous M11–M16 execution wave. Statuses are evidence-based.
 
+- GitHub: `https://github.com/mads5/sovereign-home` branch `main`
+- Final commit: `87824b2f543fd03c02bc93c78025dfa449750e6d` (push verified against `origin/main`)
+
 ## Completed (achievable in this environment)
 
 | Milestone | Outcome | Status |
