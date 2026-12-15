@@ -1,0 +1,38 @@
+=== persist smoke start 2026-12-15T14:46:22Z ===
+ISO=sovereign-home-m1-aarch64.iso
+DISK=/Users/veerkalantri/src/sovereign-home/releases/qemu-smoke/persist-disk.qcow2
+MARKER=sovereign-home-m1-persist-20261215T144622Z
+REV=3cc8bed
+=== guest uname ===
+Linux sovereign-live 6.18.67 #1-NixOS SMP PREEMPT @1796515771 aarch64 GNU/Linux
+=== mount flake stage ===
+/mnt-host/flake.nix
+/mnt-host/machines/vm-dev/default.nix
+=== partition /dev/vda ===
+mkfs.fat 4.2 (2021-01-31)
+Discarding device blocks:        0/10354432                 done                            
+Creating filesystem with 10354432 4k blocks and 2588672 inodes
+Filesystem UUID: 64271aa7-cd41-4a95-b358-fb0814883b27
+Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376, 294912, 819200, 884736, 1605632, 2654208, 
+	4096000, 7962624
+
+Allocating group tables:   0/316       done                            
+Writing inode tables:   0/316       done                            
+Creating journal (65536 blocks): done
+Writing superblocks and filesystem accounting information:   0/316       done
+
+=== nixos-install #vm-dev (may take long) ===
+building the flake in path:/mnt-host?lastModified=1797345982&narHash=sha256-qeMdB9wsCMdAoCda%2BlyAyNcK8oGGjCqFy9eQDSXD2DI%3D...
+installing the boot loader...
+installation finished!
+=== prepare owner .ssh for key inject ===
+INSTALL_OK
+=== installed identity ===
+sovereign-vm
+PRETTY_NAME="NixOS 26.11 (Zokor)"
+sovereign-home-m1-persist-20261215T144622Z
+MARKER_WRITTEN
+=== verify marker ===
+sovereign-vm
+sovereign-home-m1-persist-20261215T144622Z

@@ -35,5 +35,10 @@
   # Autologin off — verify real login path
   services.displayManager.autoLogin.enable = false;
 
+  # Lab/VM smoke access (password still required for sudo; rotate before family use)
+  services.openssh.enable = true;
+  services.openssh.settings.PasswordAuthentication = false;
+  services.openssh.settings.PermitRootLogin = "no";
+
   system.nixos.label = "sovereign-home-m1";
 }
