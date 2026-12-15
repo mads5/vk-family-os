@@ -4,10 +4,11 @@
 
 | Field | Value |
 |-------|-------|
-| SHA256 | `6dc9b46a9721fe022bc6f0ec33ed72dd301225170f858fdd85046bf02739a276` |
+| SHA256 | `e615fa675ef8c5b446a98dee45af79af507d7aeab279b9670e651c0080e89cbf` |
 | Arch | aarch64-linux |
 | nixpkgs | nixos-26.11 |
-| Boot | QEMU serial + Plasma Wayland smoke VERIFIED |
+| Built | 2026-12-15 (M2 workspace modules included; `releases/build-iso-m2.log`) |
+| Boot | Prior M1 smoke VERIFIED on previous hash; re-smoke pending for M2 |
 
 ## sovereign-home-m1-x86_64.iso
 

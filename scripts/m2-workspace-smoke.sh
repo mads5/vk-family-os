@@ -4,11 +4,12 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SSH_PORT="${SSH_PORT:-2223}"
+# Live ISO gui-smoke uses :2222 as nixos; installed disk uses :2223 as owner.
+SSH_PORT="${SSH_PORT:-2222}"
 KEY="${KEY:-$ROOT/releases/qemu-smoke/smoke_ed25519}"
-USER="${USER:-owner}"
+USER="${SMOKE_USER:-nixos}"
 RESULTS="${RESULTS:-$ROOT/releases/qemu-smoke/m2-workspace-results.txt}"
-EVIDENCE="$ROOT/tests/evidence/M2-workspace-smoke.md"
+EVIDENCE="$ROOT/tests/evidence/M2-2026-12-15-workspace-smoke.md"
 
 if [[ ! -f "$KEY" ]]; then
   echo "FAIL: missing SSH key $KEY (run persist smoke once or set KEY=)"
@@ -30,16 +31,18 @@ echo "=== identity ==="
 hostname; id; echo "HOME=$HOME"
 echo "=== directories ==="
 for d in Daily Development Intelligence Explore Projects Lab Infrastructure; do
-  test -d "$HOME/SovereignHome/$d" && echo "DIR_OK $d" || echo "DIR_MISSING $d"
+  if sudo test -d "/home/owner/SovereignHome/$d" 2>/dev/null || test -d "$HOME/SovereignHome/$d"; then
+    echo "DIR_OK $d"
+  else
+    echo "DIR_MISSING $d"
+  fi
 done
 echo "=== desktop files ==="
 ls /run/current-system/sw/share/applications/sovereign-*.desktop 2>/dev/null | tee /tmp/sovereign-desktops.txt
 test -s /tmp/sovereign-desktops.txt
 grep -q 'Sovereign · Daily\|Sovereign Home' /run/current-system/sw/share/applications/sovereign-*.desktop
-# Exec lines point at Dolphin + workspace path
 grep -q 'SovereignHome/Daily' /run/current-system/sw/share/applications/sovereign-workspace-daily.desktop
 echo "DESKTOP_OK"
-# Native DE still present
 command -v plasmashell >/dev/null
 command -v dolphin >/dev/null
 echo "NATIVE_OK"

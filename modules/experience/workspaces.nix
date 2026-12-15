@@ -30,13 +30,23 @@ let
     };
 in
 {
-  # Ensure home exists before tmpfiles populate workspaces
+  # Ensure home exists; activation also creates workspaces (tmpfiles may race before home).
   users.users.owner.createHome = true;
 
   systemd.tmpfiles.rules = [
+    "d /home/owner 0755 owner users -"
     "d /home/owner/SovereignHome 0755 owner users -"
   ]
   ++ map mkWorkspaceDir workspaceNames;
+
+  system.activationScripts.sovereignWorkspaces = {
+    deps = [ "users" ];
+    text = ''
+      mkdir -p /home/owner/SovereignHome/{Daily,Development,Intelligence,Explore,Projects,Lab,Infrastructure}
+      chown -R owner:users /home/owner/SovereignHome
+      chmod 755 /home/owner/SovereignHome
+    '';
+  };
 
   environment.systemPackages = [
     (pkgs.makeDesktopItem {

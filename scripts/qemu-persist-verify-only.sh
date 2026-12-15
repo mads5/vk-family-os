@@ -71,7 +71,7 @@ start_disk() {
 wait_ssh() {
   local user="$1"
   for _ in $(seq 1 60); do
-    if ssh_as "$user" 'echo SSH_OK' 2>/dev/null | rg -q SSH_OK; then
+    if ssh_as "$user" 'echo SSH_OK' 2>/dev/null | grep -q SSH_OK; then
       return 0
     fi
     sleep 2
@@ -131,7 +131,7 @@ echo "PERSIST_OK"
 EOS
 
 STATUS=FAILED
-rg -q 'PERSIST_OK' "$RESULTS" && STATUS=VERIFIED
+grep -q 'PERSIST_OK' "$RESULTS" && STATUS=VERIFIED
 
 {
   echo "# Evidence: M1 installed-disk persistence smoke"

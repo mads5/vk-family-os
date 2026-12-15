@@ -96,12 +96,12 @@ wait_boot_prompt() {
   echo "Waiting for guest shell ($mode)..."
   for _ in $(seq 1 120); do
     if [[ "$mode" == "live" ]]; then
-      if rg -a -q 'nixos@sovereign-live' "$LOG" 2>/dev/null; then
+      if grep -a -q 'nixos@sovereign-live' "$LOG" 2>/dev/null; then
         sleep 8
         return 0
       fi
     else
-      if rg -a -q 'sovereign-vm login:|owner@sovereign-vm' "$LOG" 2>/dev/null; then
+      if grep -a -q 'sovereign-vm login:|owner@sovereign-vm' "$LOG" 2>/dev/null; then
         sleep 8
         return 0
       fi
@@ -140,7 +140,7 @@ wait_ssh() {
   local user="$1"
   echo "Waiting for SSH as ${user}@:${SSH_PORT}..."
   for _ in $(seq 1 60); do
-    if ssh_as "$user" 'echo SSH_OK' 2>/dev/null | rg -q SSH_OK; then
+    if ssh_as "$user" 'echo SSH_OK' 2>/dev/null | grep -q SSH_OK; then
       return 0
     fi
     sleep 2
@@ -215,7 +215,7 @@ EOS
 # Inject smoke pubkey from host (quoted heredoc above cannot expand PUB)
 ssh_as nixos "echo '${PUB}' | sudo tee /mnt/home/owner/.ssh/authorized_keys >/dev/null && sudo chmod 600 /mnt/home/owner/.ssh/authorized_keys && (sudo chown -R 1000:100 /mnt/home/owner || sudo chown -R 1000:1000 /mnt/home/owner)"
 
-if ! rg -q 'INSTALL_OK' "$RESULTS"; then
+if ! grep -q 'INSTALL_OK' "$RESULTS"; then
   echo "FAIL: nixos-install did not complete" | tee -a "$RESULTS"
   exit 1
 fi
@@ -280,7 +280,7 @@ echo "PERSIST_OK"
 EOS
 
 STATUS=FAILED
-if rg -q 'INSTALL_OK' "$RESULTS" && rg -q 'PERSIST_OK' "$RESULTS"; then
+if grep -q 'INSTALL_OK' "$RESULTS" && grep -q 'PERSIST_OK' "$RESULTS"; then
   STATUS=VERIFIED
 fi
 

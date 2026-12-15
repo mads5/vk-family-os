@@ -29,7 +29,7 @@ Changes to requirement text or removal require owner approval.
 | REQ-BACKUP | Backup and disaster recovery | DEFERRED | M6 | |
 | REQ-LAB | Open Source Lab (discover→isolate→promote/remove) | DEFERRED | M4 | |
 | REQ-FAMILY-UX | Simple non-technical family experience | DEFERRED | M2/M10 | |
-| REQ-OWNER-UX | Advanced owner experience | IMPLEMENTED | M2 | Workspace layout + menu entries; guest smoke pending |
+| REQ-OWNER-UX | Advanced owner experience | VERIFIED* | M2 | *dirs + desktop entries on live ISO; Kickoff click not automated |
 | REQ-EXTENSIBLE | Long-term extensibility / replaceable providers | DESIGN ADDRESSED | ongoing | |
 | REQ-INDEPENDENCE | Desktop↔server independence; AI/UI non-mandatory | DESIGN ADDRESSED | M1+ | |
 | REQ-OSS | Open-source preference + documented exceptions | DESIGN ADDRESSED | M0 | see OPEN_SOURCE.md |

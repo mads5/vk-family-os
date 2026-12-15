@@ -58,7 +58,7 @@ echo $! >"$WORKDIR/qemu-gui.pid"
 
 echo "Waiting for boot (~2 min)..."
 for i in $(seq 1 90); do
-  if rg -a -q 'nixos@sovereign-live|Welcome to NixOS sovereign-home' "$LOG" 2>/dev/null; then
+  if grep -a -q 'nixos@sovereign-live|Welcome to NixOS sovereign-home' "$LOG" 2>/dev/null; then
     break
   fi
   sleep 2
@@ -83,7 +83,7 @@ SSH=(ssh -i "$KEY" -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null
 echo "Waiting for SSH on :${SSH_PORT}..."
 ok=0
 for i in $(seq 1 45); do
-  if "${SSH[@]}" 'echo SSH_OK' 2>/dev/null | rg -q SSH_OK; then
+  if "${SSH[@]}" 'echo SSH_OK' 2>/dev/null | grep -q SSH_OK; then
     ok=1
     break
   fi
@@ -118,9 +118,9 @@ remote() { "${SSH[@]}" "$@"; }
 } | tee "$RESULTS"
 
 STATUS=FAILED
-rg -q 'active' "$RESULTS" && rg -q 'Mozilla Firefox|firefox' "$RESULTS" && STATUS=PARTIAL
-rg -q 'plasmashell|sddm' "$RESULTS" && rg -q 'DOLPHIN_OK|firefox-' "$RESULTS" && STATUS=PARTIAL
-rg -q '^active$' "$RESULTS" && rg -q 'plasmashell' "$RESULTS" && rg -q '/tmp/ff.png' "$RESULTS" && STATUS=VERIFIED
+grep -q 'active' "$RESULTS" && grep -q 'Mozilla Firefox|firefox' "$RESULTS" && STATUS=PARTIAL
+grep -q 'plasmashell|sddm' "$RESULTS" && grep -q 'DOLPHIN_OK|firefox-' "$RESULTS" && STATUS=PARTIAL
+grep -q '^active$' "$RESULTS" && grep -q 'plasmashell' "$RESULTS" && grep -q '/tmp/ff.png' "$RESULTS" && STATUS=VERIFIED
 
 {
   echo "# Evidence: M1 GUI / desktop stack smoke"

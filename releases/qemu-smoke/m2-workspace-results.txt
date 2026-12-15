@@ -1,0 +1,30 @@
+=== M2 live checks 2026-12-15T15:20:47Z ===
+sovereign-live
+Linux sovereign-live 6.18.67 #1-NixOS SMP PREEMPT @1796515771 aarch64 GNU/Linux
+=== owner home ===
+total 0
+drwx------ 3 owner users  60 Dec 15 15:17 .
+drwxr-xr-x 4 root  root   80 Dec 15 15:17 ..
+drwxr-xr-x 9 owner users 180 Dec 15 15:17 SovereignHome
+=== ensure workspaces ===
+=== directories ===
+DIR_OK Daily
+DIR_OK Development
+DIR_OK Intelligence
+DIR_OK Explore
+DIR_OK Projects
+DIR_OK Lab
+DIR_OK Infrastructure
+=== desktop files ===
+/run/current-system/sw/share/applications/sovereign-home-root.desktop
+/run/current-system/sw/share/applications/sovereign-workspace-daily.desktop
+/run/current-system/sw/share/applications/sovereign-workspace-development.desktop
+/run/current-system/sw/share/applications/sovereign-workspace-explore.desktop
+/run/current-system/sw/share/applications/sovereign-workspace-infrastructure.desktop
+/run/current-system/sw/share/applications/sovereign-workspace-intelligence.desktop
+/run/current-system/sw/share/applications/sovereign-workspace-lab.desktop
+/run/current-system/sw/share/applications/sovereign-workspace-projects.desktop
+DESKTOP_DAILY_OK
+NATIVE_OK
+=== tmpfiles rules ===
+M2_LIVE_DONE

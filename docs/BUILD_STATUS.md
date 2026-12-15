@@ -5,7 +5,7 @@ Updated: 2026-12-15
 | Component | Status | Evidence |
 |-----------|--------|----------|
 | Git foundation | VERIFIED | commits on `main` |
-| aarch64 ISO | VERIFIED | `releases/sovereign-home-m1-aarch64.iso.sha256` |
+| aarch64 ISO | VERIFIED | `e615fa67…` (`releases/sovereign-home-m1-aarch64.iso.sha256`); rebuilt with M2 modules 2026-12-15 |
 | aarch64 serial boot | VERIFIED | `tests/evidence/M1-2026-12-15-iso-boot-26.11.md` |
 | aarch64 Plasma/Firefox/Dolphin/Konsole | VERIFIED | `tests/evidence/M1-2026-12-15-gui-smoke.md` |
 | Installed-disk persistence | VERIFIED | `tests/evidence/M1-2026-12-15-persist-smoke.md` (CLI `nixos-install` → qcow2 → reboot) |
@@ -26,7 +26,7 @@ Physical HW + x86 boot remain open.
 | Active spec | SPEC-M2-native-experience | `specs/SPEC-M2-native-experience.md` |
 | Owner workspace dirs + desktop entries | IMPLEMENTED | `modules/experience/workspaces.nix` |
 | Family profile stub | IMPLEMENTED | `modules/profiles/family.nix` (not enabled on vm-dev) |
-| Guest workspace smoke | NOT STARTED | Needs rebuild or `nixos-rebuild` on installed qcow2 |
+| Guest workspace smoke | VERIFIED | `tests/evidence/M2-2026-12-15-workspace-smoke.md` (live ISO SSH) |
 
 ## Do not start yet
 

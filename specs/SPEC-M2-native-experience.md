@@ -14,7 +14,7 @@ Owner boots into Plasma and finds a recognizable personal workspace layout with 
 
 ## Current verified state
 
-NOT STARTED (M1 desktop stack VERIFIED; organization/workflow not yet demonstrated).
+PARTIAL→VERIFIED for workspace dirs + desktop entries on live aarch64 ISO (`TEST-M2-WORKSPACE-SMOKE`). Kickoff click-through not automated.
 
 ## Scope
 
