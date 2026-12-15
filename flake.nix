@@ -9,31 +9,48 @@
   outputs =
     { self, nixpkgs }:
     let
-      system = "aarch64-linux";
-      pkgs = import nixpkgs { inherit system; };
+      forSystems = nixpkgs.lib.genAttrs [
+        "aarch64-linux"
+        "x86_64-linux"
+      ];
     in
     {
       nixosConfigurations.vm-dev = nixpkgs.lib.nixosSystem {
-        inherit system;
+        system = "aarch64-linux";
         modules = [ ./machines/vm-dev ];
         specialArgs = { inherit self; };
       };
 
       nixosConfigurations.vm-dev-iso = nixpkgs.lib.nixosSystem {
-        inherit system;
+        system = "aarch64-linux";
         modules = [ ./machines/vm-dev-iso ];
         specialArgs = { inherit self; };
       };
 
-      packages.${system} = {
-        # System closure (config validation / build smoke)
-        vm-dev-toplevel = self.nixosConfigurations.vm-dev.config.system.build.toplevel;
-        # Bootable live/installer ISO (M1 artifact)
-        vm-dev-iso = self.nixosConfigurations.vm-dev-iso.config.system.build.isoImage;
+      nixosConfigurations.vm-dev-iso-x86_64 = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        modules = [ ./machines/vm-dev-iso-x86_64 ];
+        specialArgs = { inherit self; };
       };
 
-      checks.${system}.vm-dev-eval = self.packages.${system}.vm-dev-toplevel;
+      packages = {
+        aarch64-linux = {
+          vm-dev-toplevel = self.nixosConfigurations.vm-dev.config.system.build.toplevel;
+          vm-dev-iso = self.nixosConfigurations.vm-dev-iso.config.system.build.isoImage;
+        };
+        x86_64-linux = {
+          vm-dev-iso = self.nixosConfigurations.vm-dev-iso-x86_64.config.system.build.isoImage;
+        };
+      };
 
-      formatter.${system} = pkgs.nixfmt-rfc-style;
+      checks.aarch64-linux.vm-dev-eval = self.packages.aarch64-linux.vm-dev-toplevel;
+
+      formatter = forSystems (
+        system:
+        let
+          pkgs = import nixpkgs { inherit system; };
+        in
+        pkgs.nixfmt-rfc-style
+      );
     };
 }

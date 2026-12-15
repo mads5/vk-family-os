@@ -14,7 +14,7 @@ Owner can build a personalized NixOS installation artifact and boot it to a usab
 
 ## Current verified state
 
-PARTIAL — nixos-26.11 ISO built; QEMU serial boot to login VERIFIED; Plasma GUI NOT VERIFIED.
+PARTIAL — nixos-26.11 aarch64 ISO + Plasma/Firefox/Dolphin/Konsole VERIFIED in headless QEMU; installed-disk persistence NOT VERIFIED; x86_64 ISO build in progress.
 
 ## Scope
 

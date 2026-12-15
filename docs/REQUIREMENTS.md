@@ -6,8 +6,8 @@ Changes to requirement text or removal require owner approval.
 
 | ID | Requirement | Status | Milestone | Notes |
 |----|-------------|--------|-----------|-------|
-| REQ-OS-BOOT | Personalized bootable Linux OS with reproducible install artifact | VERIFIED* | M1 | *Serial boot+login on aarch64 QEMU; GUI not verified |
-| REQ-DESKTOP | Native Linux desktop experience | IMPLEMENTED | M1–M2 | Plasma in ISO; GUI session NOT VERIFIED |
+| REQ-OS-BOOT | Personalized bootable Linux OS with reproducible install artifact | VERIFIED* | M1 | *aarch64 QEMU; physical HW unverified |
+| REQ-DESKTOP | Native Linux desktop experience | VERIFIED* | M1–M2 | *Plasma Wayland session in headless QEMU |
 | REQ-PROFILES | Composable user/device profiles | IMPLEMENTED | M1–M2 | `personal` module exists; others deferred |
 | REQ-UPDATES | Controlled updates + recovery/rollback path | DESIGN ADDRESSED | M1/M10 | NixOS generations |
 | REQ-KERNEL-PROD | Upstream-supported production kernel, zero mystery patches | DESIGN ADDRESSED | M1 | ADR-003 |

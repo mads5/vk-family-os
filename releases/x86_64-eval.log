@@ -1,0 +1,214 @@
+Unable to find image 'nixos/nix:latest' locally
+latest: Pulling from nixos/nix
+daadd0211e12: Pulling fs layer
+87becfaa4017: Pulling fs layer
+76a8c63003ba: Pulling fs layer
+b0a530c7c29c: Pulling fs layer
+6a26dfcde372: Pulling fs layer
+f26da53bd564: Pulling fs layer
+9da1368b7179: Pulling fs layer
+278233702d1d: Pulling fs layer
+2135afec69f2: Pulling fs layer
+dd721c9b8e3c: Pulling fs layer
+9e0ed4b38e17: Pulling fs layer
+3d836b127698: Pulling fs layer
+ce23ad7d2aaa: Pulling fs layer
+391fa958c21a: Pulling fs layer
+95f9a927666d: Pulling fs layer
+b069279aa635: Pulling fs layer
+d7f6471ed234: Pulling fs layer
+b811d2de5870: Pulling fs layer
+ce0f73087e35: Pulling fs layer
+985d5fd6aa82: Pulling fs layer
+010388445f74: Pulling fs layer
+36be6ab680b0: Pulling fs layer
+7196f71b7e93: Pulling fs layer
+86c719a3b5b0: Pulling fs layer
+98e59a1399f5: Pulling fs layer
+10dc186486fb: Pulling fs layer
+7c7936ef8b14: Pulling fs layer
+3d1e1d11a21e: Pulling fs layer
+99ff125e2537: Pulling fs layer
+f1760a4fe556: Pulling fs layer
+e167bf792528: Pulling fs layer
+da6ad8f4d0bb: Pulling fs layer
+5bb061cdb1ba: Pulling fs layer
+4caf82e7d000: Pulling fs layer
+8a8a2dc1ccbf: Pulling fs layer
+39333b7aba39: Pulling fs layer
+6f101909c080: Pulling fs layer
+967363ae5b95: Pulling fs layer
+eb5dbac0edc5: Pulling fs layer
+42fb9046007a: Pulling fs layer
+01b4736cca42: Pulling fs layer
+8d02ea8cafc5: Pulling fs layer
+725bb052badc: Pulling fs layer
+661423bb936f: Pulling fs layer
+2520da16c847: Pulling fs layer
+470d9cf0dd34: Pulling fs layer
+9f8e3fa39023: Pulling fs layer
+5e3c70c6219e: Pulling fs layer
+564f8e1aeeb6: Pulling fs layer
+3af59f02b1ad: Pulling fs layer
+c64d25e09de5: Pulling fs layer
+441a871f7bc3: Pulling fs layer
+8b48c63dbe04: Pulling fs layer
+8a7194027a78: Pulling fs layer
+675704722686: Pulling fs layer
+b392369d75ef: Pulling fs layer
+f18f26ca5371: Pulling fs layer
+a580ca72412d: Pulling fs layer
+1cc3ca0745b9: Pulling fs layer
+198a68898b34: Pulling fs layer
+b6d9ebc25022: Pulling fs layer
+ac19fc2cb061: Pulling fs layer
+12ff0e99c26b: Pulling fs layer
+40f9ebefb074: Pulling fs layer
+175cb8f04653: Pulling fs layer
+a61c77fa1cb6: Pulling fs layer
+227f41190252: Pulling fs layer
+ec3d18a3d6ca: Pulling fs layer
+779ecbc7e18f: Pulling fs layer
+198a68898b34: Already exists
+87becfaa4017: Download complete
+87becfaa4017: Pull complete
+8d02ea8cafc5: Download complete
+76a8c63003ba: Download complete
+b0a530c7c29c: Download complete
+76a8c63003ba: Pull complete
+b0a530c7c29c: Pull complete
+f26da53bd564: Download complete
+6a26dfcde372: Download complete
+9da1368b7179: Download complete
+f26da53bd564: Pull complete
+6a26dfcde372: Pull complete
+2135afec69f2: Download complete
+278233702d1d: Download complete
+9da1368b7179: Pull complete
+2135afec69f2: Pull complete
+278233702d1d: Pull complete
+dd721c9b8e3c: Download complete
+dd721c9b8e3c: Pull complete
+daadd0211e12: Download complete
+9e0ed4b38e17: Download complete
+9e0ed4b38e17: Pull complete
+3d836b127698: Download complete
+3d836b127698: Pull complete
+7c7936ef8b14: Download complete
+ce23ad7d2aaa: Download complete
+ce23ad7d2aaa: Pull complete
+3d1e1d11a21e: Download complete
+99ff125e2537: Download complete
+b392369d75ef: Download complete
+391fa958c21a: Download complete
+f1760a4fe556: Download complete
+391fa958c21a: Pull complete
+725bb052badc: Download complete
+e167bf792528: Download complete
+010388445f74: Download complete
+5bb061cdb1ba: Download complete
+661423bb936f: Download complete
+2520da16c847: Download complete
+da6ad8f4d0bb: Download complete
+d7f6471ed234: Download complete
+95f9a927666d: Download complete
+95f9a927666d: Pull complete
+470d9cf0dd34: Download complete
+c64d25e09de5: Download complete
+9f8e3fa39023: Download complete
+8a8a2dc1ccbf: Download complete
+b069279aa635: Download complete
+b069279aa635: Pull complete
+d7f6471ed234: Pull complete
+b811d2de5870: Download complete
+b811d2de5870: Pull complete
+4caf82e7d000: Download complete
+5e3c70c6219e: Download complete
+39333b7aba39: Download complete
+564f8e1aeeb6: Download complete
+36be6ab680b0: Download complete
+86c719a3b5b0: Download complete
+967363ae5b95: Download complete
+8a7194027a78: Download complete
+675704722686: Download complete
+98e59a1399f5: Download complete
+6f101909c080: Download complete
+8b48c63dbe04: Download complete
+ce0f73087e35: Download complete
+ce0f73087e35: Pull complete
+10dc186486fb: Download complete
+441a871f7bc3: Download complete
+7196f71b7e93: Download complete
+01b4736cca42: Download complete
+985d5fd6aa82: Download complete
+010388445f74: Pull complete
+36be6ab680b0: Pull complete
+985d5fd6aa82: Pull complete
+42fb9046007a: Download complete
+86c719a3b5b0: Pull complete
+7196f71b7e93: Pull complete
+eb5dbac0edc5: Download complete
+98e59a1399f5: Pull complete
+10dc186486fb: Pull complete
+3af59f02b1ad: Download complete
+7c7936ef8b14: Pull complete
+3d1e1d11a21e: Pull complete
+470d9cf0dd34: Pull complete
+8a8a2dc1ccbf: Pull complete
+6f101909c080: Pull complete
+f18f26ca5371: Download complete
+661423bb936f: Pull complete
+2520da16c847: Pull complete
+9f8e3fa39023: Pull complete
+5e3c70c6219e: Pull complete
+725bb052badc: Pull complete
+c64d25e09de5: Pull complete
+3af59f02b1ad: Pull complete
+a580ca72412d: Download complete
+da6ad8f4d0bb: Pull complete
+564f8e1aeeb6: Pull complete
+441a871f7bc3: Pull complete
+779ecbc7e18f: Download complete
+b6d9ebc25022: Download complete
+b6d9ebc25022: Pull complete
+a61c77fa1cb6: Download complete
+1cc3ca0745b9: Download complete
+227f41190252: Download complete
+ac19fc2cb061: Download complete
+175cb8f04653: Download complete
+ac19fc2cb061: Pull complete
+12ff0e99c26b: Download complete
+12ff0e99c26b: Pull complete
+ec3d18a3d6ca: Download complete
+40f9ebefb074: Download complete
+a61c77fa1cb6: Pull complete
+175cb8f04653: Pull complete
+40f9ebefb074: Pull complete
+99ff125e2537: Pull complete
+227f41190252: Pull complete
+5bb061cdb1ba: Pull complete
+967363ae5b95: Pull complete
+8b48c63dbe04: Pull complete
+42fb9046007a: Pull complete
+779ecbc7e18f: Pull complete
+4caf82e7d000: Pull complete
+39333b7aba39: Pull complete
+eb5dbac0edc5: Pull complete
+8d02ea8cafc5: Pull complete
+f1760a4fe556: Pull complete
+01b4736cca42: Pull complete
+b392369d75ef: Pull complete
+8a7194027a78: Pull complete
+675704722686: Pull complete
+ec3d18a3d6ca: Pull complete
+f18f26ca5371: Pull complete
+a580ca72412d: Pull complete
+1cc3ca0745b9: Pull complete
+198a68898b34: Pull complete
+daadd0211e12: Pull complete
+e167bf792528: Pull complete
+Digest: sha256:c6d705b3a31501522d4492c4c136d785618a593ea0f30a6be1cbf3e5d8e0fc90
+Status: Image is up to date for nixos/nix:latest
+warning: the group 'nixbld' specified in 'build-users-group' does not exist
+warning: Git tree '/work' is dirty
+"sovereign-home-m1-iso-x86_64"

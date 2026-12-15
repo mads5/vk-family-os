@@ -1,0 +1,861 @@
+warning: Git tree '/work' is dirty
+these 391 derivations will be built:
+  /nix/store/00blf4v4x1hkpyzkjxv271g2a3v1sjzh-unit-console-getty.service-disabled.drv
+  /nix/store/0160dqz04g3pihpxpd2zpgwc8wbq4782-login.defs.drv
+  /nix/store/032s1w2166hgn42yksi1h64bkq1fhsz7-unit-run-initramfs.mount.drv
+  /nix/store/0454svd66r7vgi5yh9pl35vb45q5g16w-nix.conf.drv
+  /nix/store/16pfhijih7xcy90q2c02qa45xnsbiqxg-nixos-enter.drv
+  /nix/store/04x5rjvrxwsd0j4af03jk9hl6qig12ir-nixos-install.drv
+  /nix/store/054h5rggg30nfgsqzl6qj5gpih3nhbal-unit-dbus.service.drv
+  /nix/store/06akqvkgjcjbi702kfbpzq7xv9wj52dv-firewall-start.drv
+  /nix/store/0dvnrvm1672jlpyy9ihbswi3frr3ld4p-etc-hostname.drv
+  /nix/store/k4bzskch1ps0vms9xvnr28rb31rv8kn9-builder.pl.drv
+  /nix/store/4hgipjqf2dbkq5q6qlk36jyqyns3g74i-perl-5.42.3-env.drv
+  /nix/store/7hayvl3hsqfdwrcad2kr99f288y47x57-nixos-generate-config.drv
+  /nix/store/bm61da9jyvx0pv8xqf65w5qyrvwhbw20-nixos-build-vms.drv
+  /nix/store/jxg7s6nxhqip2syv076xp164kn4ycikf-nixos-version.drv
+  /nix/store/fnk044xc22vy2ijvij76ax2529l76zqn-nixos-help.drv
+  /nix/store/w6nv2wwjs80vj1y6w47vpq7s2v8zj3zf-nixos-manual.desktop.drv
+  /nix/store/k3ks1pdwm7484s2bf6vs4qr5xg45lzgk-nixos-help.drv
+  /nix/store/zrg2fzd3ry7xpi94vgxra6b8v8jy963i-fallback-cursor-theme.drv
+  /nix/store/99llyd65y1xjg2ab3wvpp382yh3hkk4x-system-path.drv
+  /nix/store/sgch0p69afqs51hmzpa5xkv0di2c6zdj-dbus-1.drv
+  /nix/store/l98zvm1n9l7lc2kbalc13sraq5z06c1y-X-Restart-Triggers-dbus-broker.drv
+  /nix/store/0fml4sjpvq3yjdvf2l87w30wi339xfi9-unit-dbus-broker.service.drv
+  /nix/store/1byww8fswx5ja45hp8pxm1wg0c7mchnj-ipv6-privacy-extensions.rules.drv
+  /nix/store/bsi4in8ak9jzv1capmdlp2ryzzmzg8i3-ipv6-privacy-extensions.rules.drv
+  /nix/store/g9961vf2d2xw0figqpbjby79ni0136g1-extra-hwdb-file.drv
+  /nix/store/hd37ndwcz9lr48b64i9k93c0ja9lyrn8-hyperv-cpu-and-memory-hotadd-udev-rules.drv
+  /nix/store/j6zrbh60gw0yc79cwnvy5qvx5j7wf8s7-extra-udev-rules.drv
+  /nix/store/s9qcikmn18bligvqjfszbbq1n9qhalh9-udev-path.drv
+  /nix/store/zfc7xh62vmg7lz9cv437l82n728l6shj-udev-rules.drv
+  /nix/store/fwzyay9c76a19wfin1zgfxvinfh98204-X-Restart-Triggers-systemd-udevd.drv
+  /nix/store/0fzq77lq7264qig6bd11c117k3gcjvhi-unit-systemd-udevd.service.drv
+  /nix/store/0h9kb3gcfqx62r6iw1zqnkh94sipjaph-initrd-nixos.conf.drv
+  /nix/store/1mfyw9bvgjpdz4dr2xq216igs53bbf36-etc-wpa_supplicant-nixos.conf.drv
+  /nix/store/0lhhbndbg5qd85rqmjhd68jgpdiiy7zv-X-Restart-Triggers-wpa_supplicant.drv
+  /nix/store/0n3xibjziafsphmj2cj8617pnbwf4vya-unit-rtkit-daemon.service.drv
+  /nix/store/0r7k6ji4fpq9rn1pj6n3vn4gpyq5gyg4-unit-initrd.target.drv
+  /nix/store/0rvkwh5hs41nxyv15pyhscvf1rsk3v4j-pipewire-lv2-plugins.drv
+  /nix/store/0rzxzk5p2f4ncgmgc24nirwvc2k6l63y-unit-container-getty-.service.drv
+  /nix/store/381jy85bl43sk44z8k5gbb88zbb4jy77-unit-modprobe-.service.drv
+  /nix/store/47ba1ss4l5rp7kkmy2fi5pgmxaafr2hx-unit-plymouth-quit-wait.service.drv
+  /nix/store/4pcq3rsnamlvbkc27dafxbpjkrkh6plf-unit-panic-on-fail.service.drv
+  /nix/store/51ilfa895aqf78jvha490r2jpdivvlri-unit-systemd-tmpfiles-setup.service.drv
+  /nix/store/dbaz6c11zlhymi5pvx2qsgnd3idx08s6-unit-script-initrd-nixos-activation-start.drv
+  /nix/store/5n8jnqkih20rcn4k68n62cvy963w6gjd-unit-initrd-nixos-activation.service.drv
+  /nix/store/6k3yncs1myahmknh08q9ds6z742r0c3d-unit-rw-sysroot-nix-store.service.drv
+  /nix/store/6smy99mmv9igdffrp45pczf7038ad63p-unit-sysroot-run.mount.drv
+  /nix/store/7yqjprmmp1ml9mkvljms7kfdk7svz2yq-unit-plymouth-reboot.service.drv
+  /nix/store/92bjwv2rz7xr5ppr58j1sgqpxmdv2ixr-unit-plymouth-halt.service.drv
+  /nix/store/a66n681s12m88rhbqi8nlchhwylra5qz-unit-dbus.service.drv
+  /nix/store/cjl8980k4cml76f55fgp2ic4ja1g3rz0-unit-plymouth-read-write.service.drv
+  /nix/store/31pj76c4cam9a4l0326vlph6y8m7yh91-initrd-fstab.drv
+  /nix/store/fl57qcpwpa0m1pw2fg9p4f8kqrnia8ls-unit-initrd-parse-etc.service.drv
+  /nix/store/fmwy2zlvip8fgl0kz3mwrlvysvyxnf3a-unit-rescue.service.drv
+  /nix/store/i2frvgxyzi5bq7npp7gaklqc3k8nzcbf-unit-emergency.service.drv
+  /nix/store/i50fn2sl67jgy4kjnvjf1d85hd3cbrh7-unit-sockets.target.drv
+  /nix/store/jqb18g6d8ywqdlwnsa04k5zwppjp5bfp-unit-systemd-pcrextend.socket.drv
+  /nix/store/z7wa9x6csfv63rk6d9vypascj051gpra-unit-script-initrd-find-nixos-closure-start.drv
+  /nix/store/l45icb2hdsqk6n3l6bhnjnl0sgqz73y1-unit-initrd-find-nixos-closure.service.drv
+  /nix/store/x7ygq5x91s472m9i3ga3wccjq15x197x-unit-script-plymouth-start-pre-start.drv
+  /nix/store/l72jklz99d3rk9magx5qxa7fm8h05qaa-unit-plymouth-start.service.drv
+  /nix/store/lknj9cn21smmaqjh7rsd62hlh0rzmh30-unit-dbus.socket.drv
+  /nix/store/lqxvpxaw66xskhrnhr9rq51i9s97rw9k-unit-plymouth-switch-root-initramfs.service.drv
+  /nix/store/n52d3sr9vz0dlvnpiyxjjflk43sb0q9v-unit-plymouth-switch-root.service.drv
+  /nix/store/n6vc5b0pz1jsmrahix7y2zbban725g5m-unit-script-copytoram-start.drv
+  /nix/store/sffbay4kynzp22wd1mb7qjca40r09sb0-unit-copytoram.service.drv
+  /nix/store/w2ghrygc5j6sik0wb10pzfwwynf7lvmi-unit-plymouth-kexec.service.drv
+  /nix/store/wknqxiql68mkfb720k94k5a07p6y89a9-unit-systemd-tmpfiles-setup-sysroot.service.drv
+  /nix/store/wphi2b7drvx9qip2g7gnl6fnnjam9s3g-unit-plymouth-quit.service.drv
+  /nix/store/yp6r1ybgf6ksgky6ack5li1kggrhpb0l-unit-plymouth-poweroff.service.drv
+  /nix/store/yz4l7fzk2rp0l76925ahsr1zp5s4q614-unit-initrd-switch-root.service.drv
+  /nix/store/0vh4simyzsrw8wyvyyywvlzjiw2c8vdz-initrd-units.drv
+  /nix/store/0vn6lglpmraqncdb5zr9k1h4i8apvvk5-unit-multi-user.target.drv
+  /nix/store/0yjzqvzn3ijg6h1cbm6likby6bbwcsan-etc-systemd-journald.conf.drv
+  /nix/store/clrf26gqk2xs3b36k2cycf4n43wi7n7f-vconsole.conf.drv
+  /nix/store/y2cma09gz9h504v0yzingv7vr4mbj3fh-console-env.drv
+  /nix/store/10znvscxqgzc267jw3jwcjq4idzn2fyz-X-Restart-Triggers-reload-systemd-vconsole-setup.drv
+  /nix/store/a8zffa0a5pbaj982aw3m0bgz52jzfh1z-NetworkManager.conf.drv
+  /nix/store/3jy1njzwmx2bxh7ss5nkab9d8wm1llci-nameservers.drv
+  /nix/store/aqwly88366gj90704vid7b9ygaqna67i-02overridedns.drv
+  /nix/store/19lqjbm2blpwdbw1x4l5cxpgy17l2vcj-X-Restart-Triggers-NetworkManager-dispatcher.drv
+  /nix/store/1b1i26kl8v34g76sh0k2ldxbp6lbkqby-unit-pipewire.socket.drv
+  /nix/store/1c0biqff62gjgarqqn97l3hrk4pdhhi6-Xsetup.drv
+  /nix/store/1jfbh3v245vld2bv77n9hjfzq8jpx87p-unit-systemd-random-seed.service.drv
+  /nix/store/1k92nplr4c52cggz3fcphr6szfc7l12m-unit-script-post-boot-pre-stop.drv
+  /nix/store/1lk7isnibgcx3y42f9rl57wrszaraxah-unit-systemd-ask-password-plymouth.service.drv
+  /nix/store/1sblp5k7v2sab1l21mvvkf7rc2ynd4ji-polkitd.conf.drv
+  /nix/store/d2qgn4772p5k0k9xg8bnhdfas20pn6rn-desktops.drv
+  /nix/store/1spk6bb5ba194hda7hxydgnj1x91b1gx-etc-pam-environment.drv
+  /nix/store/1v1ivya2v3vy990bnjh9skaxxnfmvlky-nixos-26.11.20261214.58ac2f0.drv
+  /nix/store/21s70a2mjlb93zvdvcbjc3rwims5nvxr-unit-pipewire-pulse.socket.drv
+  /nix/store/23199b4aqlp9h62cyjp3m01k7zirhpgx-initrd-shadow.drv
+  /nix/store/23a0ii9izqfv6cnrnpqvhhfpiry9cgb5-useradd.drv
+  /nix/store/243kyiljc2f13p12lbj51qhbrh9759s6-unit-lastlog2-import.service.drv
+  /nix/store/29lcg68b5iy1gq3fyzlkav3hpivr1qgp-unit-pipewire.socket-disabled.drv
+  /nix/store/2g4jvdnimg1017v6vb6cln1dlsivdxsm-unit-systemd-fsck-.service.drv
+  /nix/store/2ld8jpycsvaqy9yj8p6m1krn7gcfn761-initrd-shells.drv
+  /nix/store/2mjfisb0vhgrbbrzpyi6yhwx048ka61h-unit-logrotate-checkconf.service.drv
+  /nix/store/6w2h8kx5niys2gzkg10sa9yy9qyd1z9v-unit-script-network-local-commands-start.drv
+  /nix/store/2yc7mkhbslgx6gcjmcl550qv3527fnrf-unit-network-local-commands.service.drv
+  /nix/store/349hhkfhyp9kjcilhkxkfymkylpcj8ha-unit-systemd-boot-random-seed.service.drv
+  /nix/store/39j6jw6a1ip22pvchrpcpyfj8579nwmp-xserver.conf.drv
+  /nix/store/8hhgd3hg2a8mj2xcvxd0fgd2703qr0km-users-groups.json.drv
+  /nix/store/yivvbni5nzlagch0cxjwfijz0wvx0lg5-perl-5.42.3-env.drv
+  /nix/store/4gxb29zbfdav0vi90ksky1kyvyk20b43-dry-activate.drv
+  /nix/store/5v17qdlaqsq2gp5rnna3p0v6cc8j7y87-linux-6.18.67-modules.drv
+  /nix/store/6pr8r423hhpw1j96qmb8vz7h5n59xm1m-firmware.drv
+  /nix/store/5hhq9lbwkdnhm21shpp89qkvqf4aiqmi-mounts.sh.drv
+  /nix/store/scggksgzrv4z2gbp092b7lvlynr7k71s-perl-5.42.3-env.drv
+  /nix/store/3pk5hwdjb7al39xxq8jj7ixvzxzzbw75-etc-bash_logout.drv
+  /nix/store/5pqkqy85db3g5v4by829zqmz3i16akn4-etc-os-release.drv
+  /nix/store/75c6wjj9yg9zhwvx2ym8d38z29500781-etc-nsswitch.conf.drv
+  /nix/store/86gb3d1xs2c4w98r4pi5xlzw7a9rjhm7-hwdb.bin.drv
+  /nix/store/872zx5zlfxdk51igns9540rrdprk2534-logrotate.conf.drv
+  /nix/store/8gqnngdgx7kvw9sb7m9nq0f22pz058qh-issue.drv
+  /nix/store/rzxb62gh849vnq8p1f45dkxqm7sdxkf0-pipewire-ladspa-plugins.drv
+  /nix/store/82rrx5zbdsz2kyiwbdy5qi2b462nf33q-unit-pipewire.service.drv
+  /nix/store/974843x3mqcl397lknxamw1dds3fjbsg-unit-systemd-tmpfiles-clean.timer.drv
+  /nix/store/afhd7dxwzvz66yzldb1mnj15vc0gmx9g-unit-pipewire-pulse.service.drv
+  /nix/store/czdxcscisfm5i12mss9mflwv4fld4dj8-unit-script-nixos-rebuild-sycoca-start.drv
+  /nix/store/gawxbvr858crd9g0flqza5hadgxsh76h-unit-nixos-rebuild-sycoca.service.drv
+  /nix/store/jasqlgdbihgs03jg6ysjd89i9qvchysd-unit-script-nixos-activation-start.drv
+  /nix/store/idl5ps0k6q65m1d6fwy2cfq8qh5x3lxp-unit-nixos-activation.service.drv
+  /nix/store/j300ba4f6k8ndhqw2yfd74akxyzj6jyf-unit-filter-chain.service.drv
+  /nix/store/jfydv2vj62wb4cv7xbz4vvp2bgkqx0fl-unit-systemd-tmpfiles-setup.service.drv
+  /nix/store/k7f2l55lwhsw4x10xyq00d8v7wd6y125-unit-geoclue-agent.service.drv
+  /nix/store/q7v3a5d33xd1pvgx8gxvwmrcci8szmwf-unit-speech-dispatcher.socket.drv
+  /nix/store/r479j7g1112y3yx631jrzgxxdc783snm-unit-dbus.socket.drv
+  /nix/store/5fdpg9p1fchl2l8a07d1kb3am5gqjsli-wireplumber-lv2-plugins.drv
+  /nix/store/s7f5lxbpb6mgb2mhp4gp76xr3987mhbl-wireplumber-extra-config.drv
+  /nix/store/vv607jafssl4a5ydsxjfp8qj1cp6zmwr-wireplumber-extra-scrips.drv
+  /nix/store/s2wr263nbmc9lg9z51z5i1bgnp01x477-wireplumber-configs.drv
+  /nix/store/r7nk81bdzm1i0d775xvh532a7h6riwyz-unit-wireplumber.service.drv
+  /nix/store/xv0ymkwa8n28k9ilm24ap3x28skjkrlr-unit-plasma-login.service.drv
+  /nix/store/z91ifnrd6l111j123gvbcbsi5j7a7knb-unit-nixos-fake-graphical-session.target.drv
+  /nix/store/8ync12sfdpgn2md6d71x2k6bd9f14kza-user-units.drv
+  /nix/store/3x8z1z5djjh2jhvypka99kdicpsh9cvh-pipewire-extra-config.drv
+  /nix/store/926jhlgc8krbx43sa43gz1yq4fr6ka0r-pipewire-configs.drv
+  /nix/store/99y4z56zsnd6ri0bd6kkc471vydkllnf-etc-zshrc.drv
+  /nix/store/87sr9khf3zagnypgsyn2mblfbf8aap0y-limits.conf.drv
+  /nix/store/a61n9jcmxwya0l87iq2y8hi9hpahdj8j-pam.d.drv
+  /nix/store/b3cgmral4f6mil8jp92ckkyrl13wd9gy-lessconfig.drv
+  /nix/store/aq7ih3r47lkfmwsb3iy76dc7pnnrd8f6-set-environment.drv
+  /nix/store/aywl2fpzcx23yskxwyb31slsas4y700n-etc-systemd-system-preset-00-nixos.preset.drv
+  /nix/store/cg0fcgxhqvcgwwi067g9q67k0pri2axc-etc-zinputrc.drv
+  /nix/store/cq5hf1g37kcpxnq79iy27998xf2kbrxy-etc-ssh-ssh_known_hosts.drv
+  /nix/store/d04iha63zp1l2svpik57sa45zbfpk14p-plymouth-themes.drv
+  /nix/store/d428fwalsbcvn18n4izfv41c9ixxs9xm-etc-shells.drv
+  /nix/store/dnf9z6fw8hcvgl1gly3acnl8a27n3ppk-etc-ssh-ssh_config.drv
+  /nix/store/dnn4i89737sf6637jgnrp0d7hmn3l0nv-etc-lvm-lvm.conf.drv
+  /nix/store/bapg7rrmlgk888xwkmcqpfs2m4y955ps-string-hosts.drv
+  /nix/store/izf9incln1g0zv3ahmm4ng9rcwc4s9gs-localhost-hosts.drv
+  /nix/store/yink9ncrxyqqxy26jm5w4mc97z2is9fl-extra-hosts.drv
+  /nix/store/fckgd8q9dhgz8jws3w29k5gxszghv9fz-hosts.drv
+  /nix/store/fp8bz8hd1h8vyx1hwb7yx5gl20lxbwvi-etc-sysctl.d-60-nixos.conf.drv
+  /nix/store/fpyfsy55h3z7k2xbwwyk7ywrkr6h0hrd-etc-X11-xorg.conf.d-00-keyboard.conf.drv
+  /nix/store/fvisp0jj5kpc2w9lkl3fmy0djwnmsrgh-etc-geoclue-geoclue.conf.drv
+  /nix/store/fx8kbzy1bbkzmzwwh3avp55bvgk184bd-etc-netgroup.drv
+  /nix/store/if1bw4q3sby52x4gimqw06pbdf4q42a4-nixos-tmpfiles.d.drv
+  /nix/store/nlp8lnpjqpim311v24si4qf80l6i7n2x-10-installer-desktop.conf.drv
+  /nix/store/64bm5s09yirryxq3nrxvx2s3xwa2pjli-graphics-drivers.drv
+  /nix/store/vr5lb2npws5gsrxzqdq2g7n032d5qi5p-graphics-driver.conf.drv
+  /nix/store/wg7gs2xlaccikbf9ydrigi3qlva1ss8h-ssh-root-provision.conf.drv
+  /nix/store/x5j9031fncba266swrv1mdq41vfh3bgs-networkmanager.conf.drv
+  /nix/store/g8l7c09vd3j5kl7d58kqcipiv3864z2z-tmpfiles.d.drv
+  /nix/store/gwy6jq041xx62si0xl2zw29bwhj5i8g2-etc-fstab.drv
+  /nix/store/gx7z9n566ms5l3jnih985awahy326x43-etc-man_db.conf.drv
+  /nix/store/h0pijqq4dav2xa8xb2s3iz9cf6kcp3vi-etc-systemd-timesyncd.conf.drv
+  /nix/store/h16q37fcldxh68vk4scmj3dwh4mczcd4-etc-zshenv.drv
+  /nix/store/hbss9napnji4sss4bzmdcd3nsnf10ds9-etc-environment.d-50-systemd-path.conf.drv
+  /nix/store/hrg9zzrdfkqmy0d0bxc9kblffnxq9wif-fwupd.conf.drv
+  /nix/store/c2mhcs34s4yv9471vc2hp663q7j3dhcr-Xstop.drv
+  /nix/store/nwyml5wn0xl7qk6qhiv7n28m58f2gabg-xserver-wrapper.drv
+  /nix/store/gbnfw1sabk3rahndi5yqrwhcgjcm9xbz-Xresources-Xft.drv
+  /nix/store/vyfq2r3ph1mlz6nah4qws8prjnw175pw-xsession-wrapper.drv
+  /nix/store/hrqzg44a49472204l97ainziirsf5l91-sddm.conf.drv
+  /nix/store/hyqx1hb5m5pwr4iky2hvla1dn9apcmw3-etc-systemd-system.conf.drv
+  /nix/store/irhs94b7d0k79nrcykw42x148vy3pklz-etc-host.conf.drv
+  /nix/store/k5bg6364cs8cv7b8j1inscn9q6n30r1m-etc-lsb-release.drv
+  /nix/store/kk7aj44cn9497bnvl14z5if9psbhy4c9-etc-polkit-1-rules.d-10-nixos.rules.drv
+  /nix/store/l2n50ndkdjck7xrp47v424af65yn52l8-user-generators.drv
+  /nix/store/lixhzm5wpjnjzyr0ccvb1i99ljddwp7p-nixos.conf.drv
+  /nix/store/m4ck6f5vqsckk2sddkkddiw4jmiyw6w8-system-generators.drv
+  /nix/store/md26ykwfxaad5vc39d0375qibhnqzagm-etc-zprofile.drv
+  /nix/store/mdb7nsah9sn4hxpqrz79i2mysy24mslb-fontconfig-etc.drv
+  /nix/store/mhb5j83njnxh5hz1j4py7iw2p9338ghr-etc-nanorc.drv
+  /nix/store/n6s3pb82ngnl7p4yx3pvd45c9998wsb8-etc-systemd-user-preset-00-nixos.preset.drv
+  /nix/store/n8vhj0f7n4kglbqvmz5di41ddvpd4z9v-plymouthd.conf.drv
+  /nix/store/nh01mbw40dad09mwf4bn5mfyy1i7lynm-etc-gai.conf.drv
+  /nix/store/niy48j1231ip154hx6f7q5hs5p3yjxwb-99-user.conf.drv
+  /nix/store/p5a5060pgq19ahz2p8a340s3nhrg39q4-etc-nscd.conf.drv
+  /nix/store/vslxs9r9mp4nqrd4hgmyddzj7x2bg2k8-unit-script-linger-users-start.drv
+  /nix/store/3q0a2l1c7df76432ns845lyyjg3cyncs-unit-linger-users.service.drv
+  /nix/store/45y6lrg8irvi49ljdhrh17qaf9ywpj8j-unit-proc-xen.mount.drv
+  /nix/store/48pkznqaj6z5k9ih0w6a2yfn6r1m1bdh-unit-network.target.drv
+  /nix/store/52lls7n5fpgpxvdcc18kkr04xd4iqlvh-unit-plymouth-reboot.service.drv
+  /nix/store/56akcy59v1nbsyh8j1930zp7vy4jmvbz-unit-kmod-static-nodes.service.drv
+  /nix/store/5kgcysy2cx1l396jhir11scprmlkixbg-unit-nix-optimise.service.drv
+  /nix/store/l8igzfi2hkdr77v1fpdhh79srjc4l81v-X-Reload-Triggers-polkit.drv
+  /nix/store/wm7p8azy96fzii0kxhis5w1d0zr6cpdr-X-Restart-Triggers-polkit.drv
+  /nix/store/5mnwxvs3qwmc9yvh74ww23n5vydi2sp0-unit-polkit.service.drv
+  /nix/store/5z4w54qvar40mqnzh9lr85yvz6wl2alx-unit-polkit-agent-helper.socket.drv
+  /nix/store/61hkdzlbv9vz642g3d30n5vigi0w34fr-unit-getty.target.drv
+  /nix/store/61vlfjkkmzfyh4maybix9s61sq524anj-unit-keys.target.drv
+  /nix/store/3yfgqhysxnyq8a3aa72fpkbpffq5ash1-unit-script-nix-gc-start.drv
+  /nix/store/67r05gm236231ard0w2fdmk3ivlpa10r-unit-nix-gc.service.drv
+  /nix/store/6dixjhmhm7kknpiajfvz6w07a16gy0h1-unit-logrotate.timer.drv
+  /nix/store/6kmn2149vlnhnzhcmryc7yqhvw2g3g20-unit-run-wrappers.mount.drv
+  /nix/store/6y6h5cfw8qidjy79wqrhqjkf645nd1lz-unit-sshd-.service.drv
+  /nix/store/7g8kjr16cwq5i65jgyqzrlmzccpn62g9-unit-remote-fs.target.drv
+  /nix/store/7mpwsf6bvna3lgd9xcwzgl82pmgx5dys-unit-plasmalogin.service.drv
+  /nix/store/7y2av850mwg2xm8n25w0mvlkmi7mg5f3-unit-systemd-pstore.service.drv
+  /nix/store/sfad0ffhmxh7nngxdjfn2zz4cax984cn-zpool-sync-shutdown.drv
+  /nix/store/zw11aklg6a1ippv8259imk4hpaw8xc1r-shutdown-ramfs-contents.json.drv
+  /nix/store/836azsgjiw57wiybz8lb90fj9dhysrjh-unit-generate-shutdown-ramfs.service.drv
+  /nix/store/88gxcq62f5gkgi0s9jxcw32aafr6dijm-unit-pipewire-pulse.socket-disabled.drv
+  /nix/store/8zbzdwdpws70blff3kv0xspxghabp61r-unit-networking-scripted.target.drv
+  /nix/store/958bxrq2bsb2g6r491yk715bq0xma2fx-unit-NetworkManager-dispatcher.service.drv
+  /nix/store/96jbli7qmvasbqgphfqsann1a9jf8kwx-unit-zpool-trim.service.drv
+  /nix/store/9a908nia0jf0njbh3a1bl9wjhkgqchm5-unit-systemd-mkswap-.service.drv
+  /nix/store/a410y52z5knjdzniy2pk4kmbm7wqhcjy-unit-plymouth-read-write.service.drv
+  /nix/store/a8598j8x4zcdyqngwg5j9vxhpjq8lmzv-unit-systemd-bless-boot.service.drv
+  /nix/store/abgvlxlak4f8i0jr14qxw6cnjm3qxz5c-unit-systemd-remount-fs.service.drv
+  /nix/store/afd8zpgyqndx9m2gka4jivj0jjzn0jpm-unit-getty-.service.drv
+  /nix/store/algnszc11h9r1n2j618vr2jzc7spmba6-unit-plymouth-quit-wait.service.drv
+  /nix/store/ka6skbjzc6524q1mrf7wjgba7jl28cg7-unit-script-nix-channel-init-start.drv
+  /nix/store/apyk53x9v7irhrxim2p93k13yjk635i9-unit-nix-channel-init.service.drv
+  /nix/store/bw08cwivymzi5s76sv56dj4ag78r3srr-unit-logrotate.service.drv
+  /nix/store/bx4am3aaijkahpmmfaydi2cqpk6c9g6k-unit-systemd-localed.service.drv
+  /nix/store/ca73r4073qc0h64k3cyir83x7j3c3m9x-unit-xfs_scrub_all.service.drv
+  /nix/store/4qa90l5spvg3fii8x205lbqvkakmn2hr-unit-script-sshd-keygen-start.drv
+  /nix/store/cab0y6v4226srnlgg6gfbcrrpdn3n9gr-unit-sshd-keygen.service.drv
+  /nix/store/cl04f1vkm85n1x0p6lpl54wkcsadlrwm-unit-spice-vdagentd.service.drv
+  /nix/store/crlj3l9qyddpkdv4nknkw5xa772fs92p-unit-sysinit-reactivation.target.drv
+  /nix/store/d3bl5qcpaz18dgkxsw67nsbhcwiz9vyc-unit-systemd-user-sessions.service.drv
+  /nix/store/d69iwq5v5fy3x4yg19ymzjpgh5r5qi4a-unit-plymouth-quit.service.drv
+  /nix/store/sw003c163dy6p3w6xwlqaraixblp29bw-X-Restart-Triggers-systemd-sysctl.drv
+  /nix/store/dns1s16s7d7ccl45k1a9agzc6s54vz4m-unit-systemd-sysctl.service.drv
+  /nix/store/fbcikljs06i0f51ba7gh1cyk4j2clpfz-unit-polkit-agent-helper-.service.drv
+  /nix/store/fjs14lddh7v5ggawfx2nli11cqr1z1v6-unit-pipewire-pulse.service-disabled.drv
+  /nix/store/q5jg76qj3hhx09xamnilzv9knf5c14ak-unit-script-prepare-kexec-start.drv
+  /nix/store/fna8zh9cq6xwfzsvia35mcbmgngskkvg-unit-prepare-kexec.service.drv
+  /nix/store/xa8vnlqz1ba34f4xdmij1k4lsg16c1kb-unit-script-suid-sgid-wrappers-start.drv
+  /nix/store/fsidkpp2dd01y10rlr1h2gksb046g82w-unit-suid-sgid-wrappers.service.drv
+  /nix/store/g50gjxn2qj72g31q4mjwmyvkyjm2cnmp-unit-user-runtime-dir-.service.drv
+  /nix/store/hljrc4lqfzbks5gaqii19c4vni14ih25-firewall-stop.drv
+  /nix/store/432hdj4x4m1b5lay7x90nrj6dkzvn339-firewall-reload.drv
+  /nix/store/g8nhbvy92fj5a7sgvy0pbspjqny4kfdl-unit-firewall.service.drv
+  /nix/store/gp1xf4ja6rallwlim4k9s3l97nbbwns9-unit-systemd-journal-flush.service.drv
+  /nix/store/p7pqh35p644i06x8h90z3n7nnn7vqncs-unit-script-post-boot-start.drv
+  /nix/store/grmgcpdajzs688dac54494539dy0lrdx-unit-post-boot.service.drv
+  /nix/store/gwff9v3cz4d85bgx2pk8s7hzxqysbbhv-unit-accounts-daemon.service.drv
+  /nix/store/h4m0y4wdajwgzckl6xcqxn5748fslcgl-unit-zfs-share.service.drv
+  /nix/store/hbvl9j9y4dzwfw2lzaya5cs43wxk01h5-unit-rescue.service.drv
+  /nix/store/hliycj08s2i9wi3vajvs9a1biqs8v2km-unit-fwupd-refresh.service.drv
+  /nix/store/hmv71xkambi5famn5alda71yg4jbnz97-unit-wireplumber.service-disabled.drv
+  /nix/store/3s6cajarffjg2ph6s2g4g049v59gbzbr-X-Restart-Triggers-systemd-journald.drv
+  /nix/store/hqb8dlbrnpz10xnxriq045xq0xyvd4q2-unit-systemd-journald.service.drv
+  /nix/store/hsmc3biji2var7cmvc7zxan665m2q8f7-unit-systemd-update-utmp.service.drv
+  /nix/store/hyvcpdb8g31j4y54fv1ysapf2dlpx8h2-unit-xe-linux-distribution.service.drv
+  /nix/store/ij35nw11d2dalkswq6b01ihchkb1lx90-unit-fs.target.drv
+  /nix/store/ikwldd4i2iwhkrrxy5v7fk3av0b7cg1a-unit-emergency.service.drv
+  /nix/store/ivqwnkkjbg35j6r0355qlplfxyhh6nlz-unit-systemd-importd.service.drv
+  /nix/store/nszksrmgi51p6gxzqy0fyjkzv2d25417-X-Restart-Triggers-geoclue.drv
+  /nix/store/jhm0jc1np7bgafkqfhqpvpc7r6r2nlim-unit-geoclue.service.drv
+  /nix/store/f31arvj39v8srzbkxr12yiybwral5sga-unit-script-sleep-actions-pre-stop.drv
+  /nix/store/x31fv8jhmjd5jcmxq3y17v23pm1zyzdp-unit-script-sleep-actions-start.drv
+  /nix/store/jw7rbdwp90viiy1qwzhsl76164x44wih-unit-sleep-actions.service.drv
+  /nix/store/jz2ppwrip9hi6z39xdcrbm5v2sbnciq8-unit-systemd-hostnamed.service.drv
+  /nix/store/k7kgjkr1mw6jhxpn3ny1skblir18zrna-unit-systemd-pcrlogin-.service.drv
+  /nix/store/kag7nq99ild2hq782qlbiqabph4xskcm-unit-systemd-ask-password-plymouth.path.drv
+  /nix/store/wanh2bwm623zqb936zwcnxby19ipz8hl-X-Restart-Triggers-NetworkManager.drv
+  /nix/store/kdwkgbls4q5mh33al0rdwrz2ahgpbz19-unit-NetworkManager.service.drv
+  /nix/store/kwsh6vbg037axbq3knnl5r6njqgzhlc8-unit--.slice.drv
+  /nix/store/5l6cgs2d53yv99rj8qm4h1q7qi3zfgcs-X-Restart-Triggers-systemd-tmpfiles-resetup.drv
+  /nix/store/l8zfx9s1bxmssbdqhmj6l4xl3ck0fbpl-unit-systemd-tmpfiles-resetup.service.drv
+  /nix/store/ykw3076g8800q5w2yb41xffd446dax3q-X-Restart-Triggers-sshd.drv
+  /nix/store/ld9yvq4g65q7a29sirjh95pbhx1k1lsi-unit-sshd.service.drv
+  /nix/store/lha1whnpfxji9jfq5z4b71i2xxzphxai-unit-nscd.service.drv
+  /nix/store/lkwyxc5mn94n4vsr4ki0ds5zj7f9jrzf-unit-systemd-timedated.service.drv
+  /nix/store/wfjg4iykd5nr7xj05mragx1za9bw3ydy-etc-resolvconf.conf.drv
+  /nix/store/ixh9lxny7asywx6dzx6nd7ynzmmn1cc2-X-Restart-Triggers-resolvconf.drv
+  /nix/store/md96ykggm7mak5b0w3bkq88lz176vfxz-unit-script-resolvconf-start.drv
+  /nix/store/m0xiz0li3svyg7ylqv7r0sk18c5576sc-unit-resolvconf.service.drv
+  /nix/store/mm8m4nvwpw6bd3z7w75wiwb3ffpw7qdm-unit-xe-daemon.service.drv
+  /nix/store/mxbwl8djvajsh96w73dr47gf923lihlg-unit-local-fs.target.drv
+  /nix/store/mxmvdbgjmq20a4p3vbmm85mldqfl4bcm-unit-wpa_supplicant.service.drv
+  /nix/store/n198wbaqvygvaxsbwkfyjkn2p2bi6yj2-unit-drkonqi-coredump-processor-.service.drv
+  /nix/store/n95hdwsa0jcicrpm7as37krdlkhg4q83-unit-NetworkManager-wait-online.service.drv
+  /nix/store/k2d9p2lr4lxqlf3kqygwjy03w59wpns1-unit-script-register-nix-paths-start.drv
+  /nix/store/pa6swvaa0zwik02dbpm3a5q878nl7jb0-unit-register-nix-paths.service.drv
+  /nix/store/q3kkjvbc5yi48isxjymh7kg4k5aic7i8-unit-systemd-logind.service.drv
+  /nix/store/q40lbqpb3w6wkcy68dw1kwybc3nmak36-unit-plymouth-halt.service.drv
+  /nix/store/dsjaw6388043xbcii3qlfrnl36mx2l7v-X-Restart-Triggers-systemd-timesyncd.drv
+  /nix/store/qflg0nmafrdr9b9hsnfzc8dxlwqi4ga6-unit-systemd-timesyncd.service.drv
+  /nix/store/mcqsgj3ryq2k7cif3a6lslz7pmps3ihd-X-Restart-Triggers-nix-daemon.drv
+  /nix/store/qj11jyi80lbpy5lgjmz0s0sdpkanmjhc-unit-nix-daemon.service.drv
+  /nix/store/qm5xi16n78qjl4s6scmvkz8m2w12pnjs-unit-fstrim.timer.drv
+  /nix/store/r12pasw0icca8adniz845xz8ck7q53y5-unit-user-.service.drv
+  /nix/store/r6lqyk24x4wn457i2rc74ssq66rnhvhy-unit-zfs-mount.service.drv
+  /nix/store/r9m7blqka0vb17kj4abhs5yaiqg0p0pn-unit-qemu-guest-agent.service.drv
+  /nix/store/r9x9ziy38s0z1r5r13flhpikvahl99z2-unit-modprobe-.service.drv
+  /nix/store/rlisq1200gjn7sghkza2ab27fi6zfgz0-unit-serial-getty-.service.drv
+  /nix/store/rn5v83fa6vmf6hlsi9sgk8y750qdh2ld-unit-systemd-backlight-.service.drv
+  /nix/store/rrm32r3wbwxfrxv18k32aj5lkh8j5b2y-unit-user.slice.drv
+  /nix/store/ryk6483527b4c3995ichczn8g4q7qfqd-unit-run-vmblock-x2dfuse.mount.drv
+  /nix/store/rykx3jqvq0h0pqwhhdni30wj6bqcqqkb-unit-pipewire.service-disabled.drv
+  /nix/store/svqwlr7zj4vjpg12xqfgn92sqk81w64f-unit-sshd-vsock.socket.drv
+  /nix/store/v79yzrw12k3afzs3akbgs1cm10zi1abq-unit-system.slice.drv
+  /nix/store/v7xwmnkx59hnk5akv01zi2w2psnrcmd9-unit-plymouth-kexec.service.drv
+  /nix/store/nqciqviql8klsk7cwfjcp01i4dnmyv11-X-Restart-Triggers-systemd-journald-.drv
+  /nix/store/v8jb5z9f0dklwrnkry9kjyzklzrapwcx-unit-systemd-journald-.service.drv
+  /nix/store/vc7fajhfr8vdwv2j082alzisav15f0w9-unit-zfs-import.target.drv
+  /nix/store/vja3wqp6qmyd5z5nw2j2ahsr43f295zj-unit-systemd-journald-audit.socket.drv
+  /nix/store/vpwlf9k9ii87zgch5wc6d4skdw7zmwfw-unit-ModemManager.service.drv
+  /nix/store/w77v2yps214s6w3zlqmixip8li56kbwa-unit-reload-systemd-vconsole-setup.service.drv
+  /nix/store/w87hl0j9g0m3khw6rvc9rvz8s7b79bza-unit-dbus-broker.service.drv
+  /nix/store/wzpxbck8j15lqh37isn2xxw3h1b721fx-unit-systemd-makefs-.service.drv
+  /nix/store/8sccfs798f0b0mrrixiqm2g31gxyjdz4-X-Restart-Triggers-systemd-modules-load.drv
+  /nix/store/x1pcxdkchvxad78mk5rkhyjb1hs0cj62-unit-systemd-modules-load.service.drv
+  /nix/store/x64xd8vbzdfdg1ci2xnys0f61pk06bcb-unit-zpool-trim.timer.drv
+  /nix/store/xfz9ayv2l8sjl3vkfsvkjw1ccfmwkns3-unit-fwupd-refresh.timer.drv
+  /nix/store/xmizq1849842bbb2bkwz1kxvyb4q98a4-unit-nix-daemon.socket.drv
+  /nix/store/xr4nvl2ng99viy27mi0nam0sy4x8y7m4-unit-plymouth-start.service.drv
+  /nix/store/y1drv9n2bdq0i4cmpgpa1zhr8z2fjpvf-unit-zfs-zed.service.drv
+  /nix/store/y65g28pdz0glxdwbn8p01hi56wzcqh96-unit-vmware.service.drv
+  /nix/store/yq73xwrqdf65kjqanyy45z7nadd98iws-unit-systemd-nspawn-.service.drv
+  /nix/store/s6cr0j05rhv2kz92v19qjwc4ywsw4s8x-unit-script-display-manager-pre-start.drv
+  /nix/store/z4ib1fbim1p4j2wqi23305jx64l10fa0-unit-script-display-manager-start.drv
+  /nix/store/za00cnyfax59pyf5bc4ik053s2rn9xg7-unit-display-manager.service.drv
+  /nix/store/zgl3a0xdpa2sdnjqhyg85098p6facj5h-unit-zfs.target.drv
+  /nix/store/ziinahcynhs3rcia3akn6cs3rrxcnl6a-unit-plymouth-poweroff.service.drv
+  /nix/store/zk6y7qgif3lh130zxmxq0s00x84nvddv-unit-sshd-vsock-.service.drv
+  /nix/store/zsll5mlk64mq72ck6jw64fyd2r6mxzc6-unit-hyperv-daemons.target.drv
+  /nix/store/zsscbr36pbd9rsi2qsrq6qg0yb1gz54z-unit-systemd-oomd.service.drv
+  /nix/store/prp9yx79gng3c6f66gz06iqwn5zrm25j-system-units.drv
+  /nix/store/pvf03b93gm2apckis0kyw5l5qygifzhi-etc-fuse.conf.drv
+  /nix/store/pvw1fa3ii1nyrx3k5v729aamv7vq5s90-etc-systemd-logind.conf.drv
+  /nix/store/q08ar61szn4xyr07n3zbw4gj71z65i9w-system-shutdown.drv
+  /nix/store/qbv3jxdilvlws6830vpyz7iwyy1vyxn2-etc-modprobe.d-nixos.conf.drv
+  /nix/store/r47n0iba5gng1r8b6jlni3dk9qaigv02-etc-bashrc.drv
+  /nix/store/r9n0bkznbvzp4351y8gp3py3fbnxf23b-etc-UPower-UPower.conf.drv
+  /nix/store/rhz56imq8b3w6f1swi6la4rhz68myrrj-etc-alsa-conf.d-49-pipewire-modules.conf.drv
+  /nix/store/rl2r6ajz8157vcbm4qrc6w5shcf081s7-locale.conf.drv
+  /nix/store/s4wwcgqicrdhbl45w2h4f830d7nsyhrb-etc-nix-registry.json.drv
+  /nix/store/s722lmy6a0gwdzh6yaplilp8dx9060wx-etc-zfs-zed.d-zed.rc.drv
+  /nix/store/sbam4chzbcydzx164v1q6yrlx951n5gn-udisks2.conf.drv
+  /nix/store/vmmgpa20yw6m8x4vy4a1d1i3v87q5x9h-etc-systemd-oomd.conf.drv
+  /nix/store/x0pmiwmrg0m4z6j6v070fmwj7vwh05vi-etc-modprobe.d-firmware.conf.drv
+  /nix/store/x23sbcjgqkzxdfrcd4467ra7qv0cffzm-etc-systemd-sleep.conf.drv
+  /nix/store/xz2829jmnc4y6x38jg9d522ikz14hbn6-etc-ipsec.secrets.drv
+  /nix/store/y5ydnxvy38sajcv7v94rs7x455qsnapq-etc-systemd-coredump.conf.drv
+  /nix/store/ybix65p2nisy5wpvjgrqv5jz5439clcs-etc-systemd-pstore.conf.drv
+  /nix/store/yh4cp19nldsnhgcvfg8s4gxmkyyqp77a-etc-systemd-user.conf.drv
+  /nix/store/jw9q6mpby961hdl06z3d0jsa96plpxzg-systemd.drv
+  /nix/store/ykhvcvlxh6ficafjfnky20ppfqyi21qh-50-coredump.conf.drv
+  /nix/store/ysrvmiv8ydry1y27yn0n9klf4k690qli-etc-gitconfig.drv
+  /nix/store/ywg97h8bl9dcan8pbx59bzfia9nn4g8h-etc-profile.drv
+  /nix/store/z0wmxmffskvmnwgax6jvcvr465kznyf1-00-nixos-defaults.conf.drv
+  /nix/store/z8w3k3yinayqm0gn8wlkvqqz7ccqna9j-etc-mdadm.conf.drv
+  /nix/store/wqy9930ml36jgfb41vz8f486mgi2ry6g-etc.drv
+  /nix/store/7hcpmawvd6c5s0p9jpvxs5na26ahgxnc-activate.drv
+  /nix/store/3sx7kx7syzm0v331vdqsz32r4ygf4d3b-initrd-system.conf.drv
+  /nix/store/46wpx0ncy5gf06bi0jfmshzqzy9kgfcs-initrd-bin-env.drv
+  /nix/store/5fc1hwc82dnfmmmw66rdkvm6fg53iy10-initrd-release.drv
+  /nix/store/5knca9ws4mv93a5anyad593k9h0543c3-initrd-fonts.conf.drv
+  /nix/store/6c59rg2138ylpj39f3466c3w7kddyrfk-initrd-mdadm.conf.drv
+  /nix/store/79waf7z25sbn1lphvs7jn5vycwljpf0c-initrd-unit-env.drv
+  /nix/store/a7kj0civ7drwgg1w52k5ar2yrbblgn8b-initrd-group.drv
+  /nix/store/ac24iwvkmva3wna9k4kjjavq9nwys47s-dbus-1.drv
+  /nix/store/hawmhsb3pp83cfdi1zck909wrmcgivq2-initrd-hostname.drv
+  /nix/store/sb92i6fnpdwm9nklavj18glg6dkm5r5k-initrd-nixos.conf.drv
+  /nix/store/igd6xh26djz526zdxj5sy1bydhyw76np-initrd-udev-rules.drv
+  /nix/store/vigy4zlzjxnwj0k3p3ac9iyagxwqqdz4-initrd-udev-rules.drv
+  /nix/store/zbxp3k9q10mhx8ywlgwr7iwray3a7zxs-initrd-passwd.drv
+  /nix/store/7mmbm088asb9x185pjlghvsfdcinbvy1-initrd-linux-6.18.67.drv
+  /nix/store/7lr9r8awmf5qd0fb3f1yyn0f5ybm5z53-check-mountpoints.drv
+  /nix/store/k9c9r1lw1nrzhjfxgy5fc94az104i0iv-copy-extra-files.drv
+  /nix/store/4b1w8hn32gp2c1107wz9nj5rrfwz20wf-systemd-boot.drv
+  /nix/store/hp2m6lx7bwsj6hl602jahr630an955xr-install-systemd-boot.sh.drv
+  /nix/store/myzm3nilfv6253ga2fxsckm43yww51ml-configuration.nix.drv
+  /nix/store/w51n6923d4hxywwfrczjyamhgvfhsmm4-local-cmds.drv
+  /nix/store/i1y3yzqcbbfqrbzwzwkqxrnk3h3mflmy-stage-2-init.sh.drv
+  /nix/store/ncvwa0h8gwkr6819abna7kn8s2gpm7hp-ensure-wrapper-integrity.drv
+  /nix/store/r84ph1fir8jm6n2c6m656k12fcgdwv0q-boot.json.drv
+  /nix/store/c51ps6m2wjjzjk9f1xi0dz3d8g0rwnaa-nixos-system-sovereign-live-sovereign-home-m1-iso-x86_64.drv
+  /nix/store/4rm0fr12fih92aapxn1qm0gzrnq7w5f9-closure-info.drv
+  /nix/store/hzs40hrh5x59cgpq4kaispz8pxc4qqrd-efi-directory.drv
+  /nix/store/71sz6gl069lxkik8zqflfvcq5yiw6fcb-efi-image_eltorito.drv
+  /nix/store/76gyhbagd55raqhgn80z460698s9b852-isolinux.cfg.drv
+  /nix/store/wi5w0kr68ijkrb8ym6lziq4q3w2zdhi1-version.drv
+  /nix/store/3cpwf2nqz85lzwhg1zym9wz465ch0rjl-sovereign-home.iso.drv
+these 256 paths will be fetched (645.5 MiB download, 2.7 GiB unpacked):
+  /nix/store/b6v63mhgy3ahz1ra9qvzpccf5lyiyd87-accounts-qt-1.17
+  /nix/store/qlln2764v3291pl66kz6sb002hg4n4g6-adwaita-icon-theme-51.0
+  /nix/store/9nw3yx0pwwsc2mawz9qsfg8mw6gn5iix-appstream-qt-1.2.3
+  /nix/store/d4miza711nkwy7kbbbx9zikiqadmm5qq-ark-26.08.3
+  /nix/store/r28ylybmc9h46vjmick3l5mgn1a96y93-attica-6.32.0
+  /nix/store/rr2ppiilq8ky8gwxd8i76sw9sg3damfd-aurorae-6.8.4
+  /nix/store/dzlpw2vwiibdaddk58llfyjcaz50ljvi-baloo-6.32.0
+  /nix/store/q24r80im488qqalv68cvl5h1kldirkzx-baloo-widgets-26.08.3
+  /nix/store/p0kxy3bhqlgqyr617c7qsj2kjziwd3d2-breeze-6.8.4
+  /nix/store/pf55c5424f47ij1nmmps97iqlndlz27v-breeze-icons-6.32.0
+  /nix/store/35vnykis9wibcgfn6j1k6r51nj9wlnyl-calamares-3.4.2
+  /nix/store/drdz780fkyhrhs1z4cf7m9j8418dyanh-discover-6.8.4
+  /nix/store/lhvxymcjdh1zb7s9kp2wl9n1izap0h60-dolphin-26.08.3
+  /nix/store/d4jj5l1qc41z8n7fpx1a34a9jdb5n79p-dolphin-plugins-26.08.3
+  /nix/store/ap8bin8qzwlbnxq3m76gwxbcm9fg8ipy-drkonqi-6.8.4
+  /nix/store/wilbjpr4pj8kw5dx1yz5rawy88b84l3w-elisa-26.08.3
+  /nix/store/6zhh35lb4xjkrx3wqpylcdy39cwib9wl-espeak-ng-1.52.0.1-unstable-2025-09-09
+  /nix/store/njk47g6rl2fgrkrfap860sf9z7ij1jfi-ffmpegthumbs-26.08.3
+  /nix/store/14gnnns8a8m8pfjwdy182ijwz46jf28x-firefox-162.0
+  /nix/store/6qqiqkxw78hzlaayn6001wi9js818wl1-firefox-unwrapped-162.0
+  /nix/store/xpl9ldpj8hi6sndfmghv32syj232zh1c-flatpak-1.18.6
+  /nix/store/3jpb4yl04d6sil8fczhdf0xbd2cvlcxn-frameworkintegration-6.32.0
+  /nix/store/r4w9wb8xn7ffh6xr7y8vwd9v8fzqjswc-freerdp-3.33.1
+  /nix/store/43yw8892kxcnx1y0s4a3vk5i18bwfvbw-geoclue-2.8.2
+  /nix/store/qnjfgmiz6qzmc5l8h4xkh8bv57sd36r0-geoclue-2.8.2
+  /nix/store/b532kbnryf5cnyzrvbwvrzw0qp14vq5y-git-2.56.1
+  /nix/store/y9vxdl3jwr8rdv6jdb06hcr3qsv9c887-gnome-desktop-51.0
+  /nix/store/vkq004765m47igh4fwqwvnc86rwh609v-gparted-1.8.1
+  /nix/store/xsiqza18azd97zqb5f7shsjaryc71cqs-gpsd-3.28
+  /nix/store/7csgmcz17518w5kqg8y0c14cxl9rdxkp-gtkmm-3.24.11
+  /nix/store/p6rpag9fb6fzcvnzszscdvj8zv4akri7-gwenview-26.08.3
+  /nix/store/6wr9z6yz9mxkffd7gl1ihrnn36xx755y-gzip-1.15-info
+  /nix/store/p03cgdwqrsn0x3hwrwgd150p16kjcyai-hdparm-9.65
+  /nix/store/rjkbshg4y849hs6s1j3qpnvgzcxd2scs-hicolor-icon-theme-0.18
+  /nix/store/4ywc2m6ndy2ma240b0yfn427qvj12scl-hicolor-icon-theme-0.18-dev
+  /nix/store/ay54kjvlrpy20da0zy9cj5rmf68h3smv-hostname-hostname-debian-3.25
+  /nix/store/dpksvnp63nchzd1h5lhd4y746ig7iy4c-htop-3.5.3
+  /nix/store/1nsvmzmr412f6c9gz75qzcs46pdriab7-htop-3.5.3-man
+  /nix/store/ar963sg1l8p698lxi71kmdv36k8q4hf5-hyperv-daemons-6.18.67-bin
+  /nix/store/0sym4zy0zdmlhv3dqwpzcx8p9sa9c6gf-hyperv-daemons-6.18.67-lib
+  /nix/store/98qnm3fhj2b8589iiz3x1wqk4qpix7vs-hyperv-daemons-bin-6.18.67
+  /nix/store/fl29wjf4pl4r3aq9j9b1rm0598cxwkwz-ibus-1.5.34
+  /nix/store/040k614x6lgf4r6rlij5cqj6vdbvm750-iceauth-1.0.11
+  /nix/store/lxhhdj5dfxrmh9p0qpx3299fvnxrwrzi-iproute2-7.3.0
+  /nix/store/4rrldzxjs2g11l24rd26qvcg4qzbh8lr-iproute2-7.3.0-man
+  /nix/store/hsliqzq1lb3q2m1c9gshnk6nnggcsby5-iptables-1.8.13
+  /nix/store/40xvfslv64qhvfzhvz1spamjfj17g95j-iptables-1.8.13-man
+  /nix/store/79rcbfj3pnpmqjzhf2di99bpkqijsk32-iputils-20250605
+  /nix/store/6095x20rr5dvfsg2jp5f8ww4iwxs116z-iputils-20250605-man
+  /nix/store/i39r28l8fd9nv51yhddfcr0rc6bk5jdx-ipw2200-firmware-3.1-zstd
+  /nix/store/45ix5csnas6xg5jdc4xfwhn7al5rbwh9-kaccounts-integration-26.08.3
+  /nix/store/q8ns6xqbg1w0ax9ysg272n9zr3a7vjmi-kactivitymanagerd-6.8.4
+  /nix/store/dpgimwrcy2j2zcr24l6qw5y05ppgpzqw-karchive-6.32.0
+  /nix/store/3d7hgj6kj1rbskzdiq0c3lv965825x2y-kate-26.08.3
+  /nix/store/na0girf5jk84z35kbg9w9xhd0y4mlq2n-kauth-6.32.0
+  /nix/store/pzq095vyd353iz4k0psr3g74s1rbv2fi-kbookmarks-6.32.0
+  /nix/store/0m5sid7ji66w905ci8daskc4lqdgh07d-kcmutils-6.32.0
+  /nix/store/xnapn0w1c4sv4qrslpcjl0i5im7kyaqn-kcodecs-6.32.0
+  /nix/store/h7phlqay53zrr7i42c1lmmw7v6lmnxam-kcolorpicker-0.3.1
+  /nix/store/y2skf7nk6ilp2via20c121w7yqq016r5-kcolorscheme-6.32.0
+  /nix/store/1d6aywpvk1lllvwbhfq9rk4gaai87k79-kcompletion-6.32.0
+  /nix/store/6lwfvpvyvmpps03gx41qr7pvi55w5cgk-kconfig-6.32.0
+  /nix/store/6n0g5d85d5j30slp8g3m3k0v4438scs5-kconfigwidgets-6.32.0
+  /nix/store/i6razxrmbrsn8sf0q9r58c8801zlb9yn-kcontacts-6.32.0
+  /nix/store/d0iqhm0vn5rvvgc1gjfhmpjkm05pibcf-kcoreaddons-6.32.0
+  /nix/store/5y2cx8lzxxzrnbpqw7nf0mqv2h6xy04j-kcrash-6.32.0
+  /nix/store/76c18gg0n2954pjyd0wql040mzq3hi3i-kdbusaddons-6.32.0
+  /nix/store/li3cs89dzz6lpkzhnmqzih9qbnb83hxr-kde-cli-tools-6.8.4
+  /nix/store/i80an7zjf09ak5y2xzh6mpxr5g8sf71q-kde-gtk-config-6.8.4
+  /nix/store/y4mm2ly4yy8py6hsc3p8l8592v5kqj6p-kde-inotify-survey-26.08.3
+  /nix/store/fqzq7n41arbzmp06vyba29nqwj6jayy2-kdeclarative-6.32.0
+  /nix/store/6q4mf8g07967k4hajv4c9xa4mlylln2i-kdecoration-6.8.4
+  /nix/store/zy5dd7k7lmz5vgvbpafb1an0cf3vklk5-kded-6.32.0
+  /nix/store/sj3v4ds2bb6qk30d6y7s49793fskvmqm-kdegraphics-mobipocket-26.08.3
+  /nix/store/i2rpv4r7p0gkpbivwz0mf4qvj2l0d09a-kdegraphics-thumbnailers-26.08.3
+  /nix/store/m675sv2vk5g8h4ml7ia9sc37clvbwc62-kdeplasma-addons-6.8.4
+  /nix/store/1971xyx2cslmixj733rag9f5rg0d0hqf-kdesu-6.32.0
+  /nix/store/kxvg77zpv85frywxshh3jdlr306xfgs2-kdnssd-6.32.0
+  /nix/store/ywn1dm16p307c1l3dj77qya86gl8nm3y-kdoctools-6.32.0
+  /nix/store/nrz286x3igqnkyzrbhdlvc0kssf3mdi8-kdsoap-2.2.0
+  /nix/store/jhpb9nwzc9sycb1d1y00x47rlxn6a1l9-kdsoap-ws-discovery-client-0.4.0
+  /nix/store/9ff7xxwydg4i4vkn6v448ybw0d9qv35f-kfilemetadata-6.32.0
+  /nix/store/n7yja6gki89cq9sx8isy86sa9z9syvkb-kglobalaccel-6.32.0
+  /nix/store/pap9bxc2vc27nfn5xxf2sxpk4hsb6qvi-kglobalacceld-6.8.4
+  /nix/store/dzlnyh6jpb3zg81kngrk95dsx5xkf969-kguiaddons-6.32.0
+  /nix/store/fdjxdwml1jzd1wc0kjwi27jb1fbl72cm-khelpcenter-26.08.3
+  /nix/store/mi549sa4ld5a9v8q7if17l8p392f9abg-kholidays-6.32.0
+  /nix/store/86wrqjnd0gv5pycfbny07vhr03di2vb5-ki18n-6.32.0
+  /nix/store/aqqk4cghvhspay9bxq2qdpf4c06f9vqd-kiconthemes-6.32.0
+  /nix/store/f8i5yfx0ag3r98wqmirij0p8kns269aa-kidletime-6.32.0
+  /nix/store/j1l4ayrgd17vk89sqkmshga8xs4nnkfj-kimageannotator-0.7.2
+  /nix/store/4iyy3h46x5a7mpmd4nh614xfvg2amidp-kimageformats-6.32.0
+  /nix/store/vmz267fr5skqpfqi04yzlnvrkrry41lh-kinfocenter-6.8.4
+  /nix/store/30pzfg4afxkizqsx8qvp5fkxfci0wf7x-kio-6.32.0
+  /nix/store/01blxdmg6455m8wq9g863fz709k8yvi0-kio-admin-26.08.3
+  /nix/store/hmi15b961i1waf9g8v7zg07dlkv61478-kio-extras-26.08.3
+  /nix/store/j2f6qgk5ryjbpaw9rpf7jg9rx2x8jhiy-kio-fuse-5.1.1
+  /nix/store/vgq9bgy4pc6b0m51fzd48jc3a02in2hj-kirigami-6.32.0
+  /nix/store/apin5v34yjchy75vazz31nzvx75f77h4-kirigami-addons-1.16.1
+  /nix/store/ifii3a404vlqg0x0bzk0bm79sngx889s-kitemmodels-6.32.0
+  /nix/store/gw5j5ngb75r5c2sw701mzv857xxn588n-kitemviews-6.32.0
+  /nix/store/dz0h5008d2rqxafd74js9cvrdp14nz98-kjobwidgets-6.32.0
+  /nix/store/xhpbwaki3ml85d909cbsaxmk34w6qhj7-kmenuedit-6.8.4
+  /nix/store/xjs0d384b76fv7bbi44i9jvykmdacs27-knewstuff-6.32.0
+  /nix/store/32gqf59i15j5ldw7frpwrrwwjhi6qj67-knighttime-6.8.4
+  /nix/store/c3b4wzl503yj15rh4j0ldhb95g500wyy-knotifications-6.32.0
+  /nix/store/c2a9ha87qfgivzmjdv0ylz5ply54k1yw-knotifyconfig-6.32.0
+  /nix/store/ahnp8zhi6nw3xwgr96sxlqm6qis2wymh-konsole-26.08.3
+  /nix/store/mzmdfx9ypzi02p6y4l5d6rgg3vpm2xyi-kpackage-6.32.0
+  /nix/store/aazasr5b6lxpjzs5ycr6m2n31qjgpx4y-kparts-6.32.0
+  /nix/store/nm0ykdzrbw1ns3xnznlrlx2xh7317igd-kpipewire-6.8.4
+  /nix/store/gc9jxz18sj6a7sfjlnrmpaw7w1wqq19b-kpmcore-26.08.3
+  /nix/store/6bi39a5g2i3n1dbs78njjiwh2f44cnn8-kpty-6.32.0
+  /nix/store/688nc2xf25y9flqy552i02sd5aa2xj48-kquickcharts-6.32.0
+  /nix/store/2wgv3005c2amp9yhzxqr9hyrlk2gi1ka-kquickimageeditor-0.7.0.1
+  /nix/store/533kmv5gsmhlh1hfn7v9r79nlc8qax2a-krdp-6.8.4
+  /nix/store/myc6wpgw2hw6yfwdbgp2viapwismm5i7-krunner-6.32.0
+  /nix/store/m6baw36k3am3wm3sm6kl324bh3apkr7r-kscreen-6.8.4
+  /nix/store/riblvdnklhr7k13xyblhf48bh4lavjnj-kscreenlocker-6.8.4
+  /nix/store/2706yc5y6m7rn0a6qfqqlslf7071bcvh-kservice-6.32.0
+  /nix/store/ljg6b3p89mn59897x7zcg03b9pcamax7-ksshaskpass-6.8.4
+  /nix/store/jdc7lv9ysfiwlkwcp2089xppq7jp9ia1-kstatusnotifieritem-6.32.0
+  /nix/store/vfkqaq9288biah0a5lq45g4h09h26lgi-ksvg-6.32.0
+  /nix/store/pwqb885wwkwp0kacpvvhypz0fn7r6v3k-ksystemstats-6.8.4
+  /nix/store/cxl3bx0k0ggi74g7kappcj7d92ryx6p5-ktexteditor-6.32.0
+  /nix/store/c474ygifpgihrkixc9b4vazpckzimqfd-ktexttemplate-6.32.0
+  /nix/store/3rkaxz08jxinc1fs1xyl9ilvla2d85nw-ktextwidgets-6.32.0
+  /nix/store/5q2jq8ygqr8lky1p994g20zfcslfmjjq-kunifiedpush-26.08.3
+  /nix/store/vl0izrwl57gbr4dsay30rx5ps4rn0ami-kunitconversion-6.32.0
+  /nix/store/15472drpjd6733nr9fn4hq6yxmk2smwk-kuserfeedback-6.32.0
+  /nix/store/xz987q23i4rc72mp9aln2ilc0ry32iq8-kwallet-6.32.0
+  /nix/store/3vqqjjfyfyahgri6pb9waaypg1kwrh71-kwallet-pam-6.8.4
+  /nix/store/xiadakgr57mjxj0hgw4di6j5bqlic9hq-kwalletmanager-26.08.3
+  /nix/store/wmhd2w9nfxhszdjr4lc6vqzi2h5j92br-kwayland-6.8.4
+  /nix/store/zhqdz3y9plzbfv6q2xvn2qlr79cscj4b-kwidgetsaddons-6.32.0
+  /nix/store/07by6wxqi6vky4bca5lnjyd444wrcrqm-kwin-6.8.4
+  /nix/store/lvy6a2q208py4fh5arax1rqqn1jghpvx-kwindowsystem-6.32.0
+  /nix/store/ijycb7blkvg1q59zrhmwyzsw4l9n09qd-kwrited-6.8.4
+  /nix/store/lrvkfdqisyvka9q1circxp8cid6g06dm-kxmlgui-6.32.0
+  /nix/store/8i67z72ij4xsz81m1likwda5m3ajmdb8-layer-shell-qt-6.8.4
+  /nix/store/i95bi4d4jkkl2rxx22b4rc9zprb45ivf-libadwaita-1.10.0
+  /nix/store/d04b219amvdjlb6lqqcwyd73bg06vgr5-libbluray-1.4.1
+  /nix/store/iawpsw11hqg0mq3dq3j91na7vlnk9mzs-libcanberra-0.30
+  /nix/store/a6m821w2mm46bpv0xx8dn9kd7wblnlwk-libdbusmenu-gtk3-16.04.0
+  /nix/store/mpxs0zh2srlxvfr4ry1b7d8lfbrip4b5-libdecor-0.2.5
+  /nix/store/wawpwzs8qpp4fal7cigwjsad2j7fjh8b-libkdcraw-26.08.3
+  /nix/store/3mx67d3za81crg53iir0cbbchaxzwr1w-libkexiv2-26.08.3
+  /nix/store/pa5vrg7cy1a0zgcrqlfpkiw7d0x7xjdl-libkscreen-6.8.4
+  /nix/store/c2hl0m5f2slndc0arkrp37c7lz814g9f-libksysguard-6.8.4
+  /nix/store/9raqn0i4sxfj3g8njr3kqaamv42j1zn8-libplasma-6.8.4
+  /nix/store/jr7l4qkirpil2pw7h7q1hvzf8lavp6bx-libqaccessibilityclient-0.6.0
+  /nix/store/gb59mshsm4mx54nivb6x1v27cinjj74l-libvlc-3.0.24
+  /nix/store/rhwbcf84mjsa1w5d5mf0dbsnd98h0kjb-mbrola-3.3-unstable-2024-01-29
+  /nix/store/x15d0xq5w93fqxsqyvvx2h912zal1waa-mesa-demos-9.0.0
+  /nix/store/35bgb2q0jz6rss81b2bhbz2590mw93mb-milou-6.8.4
+  /nix/store/a4r9fi8swrj6g4i7zvj6vrslphrb0jpx-modemmanager-qt-6.32.0
+  /nix/store/5f0j26yl807rxpvhqmih9frsvsmn86kb-networkmanager-1.58.1
+  /nix/store/qf0p7bswf0w07xb9w67bw2fxpvqk5rwc-networkmanager-qt-6.32.0
+  /nix/store/ms1nqcq4ir7n0fzdr4mv6j1nm1716rhf-nixos-option-26.11
+  /nix/store/pg1m8x0q0q0hrw2drsmzl8yhlb4s4crv-nixos-rebuild-ng-26.11
+  /nix/store/p2cd7w18ifwkrw759gi2cx2i85f0iz4l-okular-26.08.3
+  /nix/store/m1wgkii6df0ajwas3h0dbjhfff6x3khi-open-vm-tools-13.1.0
+  /nix/store/5nxl92g98yspawggswx2j16j750j4qhn-openconnect-9.21
+  /nix/store/v4x2zaqp726pr35ryyp099q0nspw08wb-openjdk-minimal-jre-21.0.13.1+2
+  /nix/store/79zq4zy6ld2ava5bl6bg0v08xbbhcix3-openvpn-2.6.23
+  /nix/store/b0mdad4pzqwqcwy6lpfadv0k9l9hbbsj-orca-51.1
+  /nix/store/kcxjq2xv71xw0f7kdzyq9g8nldyggj26-os-prober-1.85
+  /nix/store/a9nnmprs5pqz6js2qgv4zmxzn1k9zkcl-packagekit-qt-1.1.4
+  /nix/store/5rqn09qph8m80gbcwh8201znxfxyvgj5-partitionmanager-26.08.3
+  /nix/store/smkq6vlkrx2nwjf1s9rya7f5ci36bczb-phonon-4.12.0
+  /nix/store/2qx3s63jlz5wzpgspv6f65k0dggqslas-phonon-vlc-0.12.0
+  /nix/store/kqag75603lpf4a800spri2pp0qsadhfm-plasma-activities-6.8.4
+  /nix/store/i557b40pklvwpljm6q2xj9x0l9ih1spp-plasma-activities-stats-6.8.4
+  /nix/store/9j0ffngmn54ig91nw4s58hzvybf47p7r-plasma-browser-integration-6.8.4
+  /nix/store/422qr3p0qns7770m6rqpwfdiww3nb8fp-plasma-desktop-6.8.4
+  /nix/store/pxglqqkryqdd5jh9k38swvbvv8bc682m-plasma-integration-6.8.4
+  /nix/store/zfkdsrgc477laxr58wq63kr7msp6ypk2-plasma-keyboard-6.8.4
+  /nix/store/66d7igc7wbja1671wv0dpljaw951di6s-plasma-login-manager-6.8.4
+  /nix/store/6g2x3wi33ckrn01zvbp3qq2wzfg4ybfk-plasma-nano-6.8.4
+  /nix/store/r6jb6q9yfga1n9shq89n890r8z4cg199-plasma-nm-6.8.4
+  /nix/store/30gvg41mm5sm283hw3xjajz73cph24vg-plasma-pa-6.8.4
+  /nix/store/kzppq7qn9d9gljc8i3sxy321j54ljkyd-plasma-sdk-6.8.4
+  /nix/store/7nfkvnqawgnblq90shrdmwnp9zig4kml-plasma-systemmonitor-6.8.4
+  /nix/store/6sf1fyq6cj7xzhslhbaz2a2x9mml51p5-plasma-workspace-6.8.4
+  /nix/store/8qv7agphgr953pzlqij79vavfg6irwp3-plasma-workspace-6.8.4-sessions
+  /nix/store/xh3hcaf2f92wwzrqbbkmxlaixd9c6pi7-plasma5support-6.8.4
+  /nix/store/f2slhi9bpzbykc4w6khywzxym3b26hzw-plymouth-26.134.222
+  /nix/store/6fs1r5g9nhkfrnzspm87hv1hjj5nyp92-plymouth-initrd-plugins
+  /nix/store/ak41hyi7v0qxmijxmxpvnrg3ah337fjp-plymouth-initrd-themes
+  /nix/store/7z05s3rzplk2bkms4s9362320mdzgdsd-polkit-kde-agent-1-6.8.4
+  /nix/store/laks71l9mszfps9b2zlh4h5p79ngvpmi-polkit-qt-1-0.201.1
+  /nix/store/a2n1gzql5m29z130ir6savnb8swpc5vj-poppler-qt6-26.11.0
+  /nix/store/2pcb7zqn2ss8zmsy7i0vyxnz0xn3xb11-powerdevil-6.8.4
+  /nix/store/nvmx4qzzxn074xavvw9r5vcpx0f4nw7f-prison-6.32.0
+  /nix/store/2z1mvmdywlgwckryngb1l7b44bnrc3pv-pulseaudio-qt-1.9.0
+  /nix/store/rsqxxh3hk67xyknqwflwv04gy11ihnhk-purpose-6.32.0
+  /nix/store/6y2gb1jnn9xb4x83rbqwqz4zgpna9wns-qca-2.3.12
+  /nix/store/brhgv4lk1mdpn4x52jy1q46gqf66jcmz-qqc2-breeze-style-6.8.4
+  /nix/store/pd5d5npsbb2pd9cni60rwmng7v6nj62i-qqc2-desktop-style-6.32.0
+  /nix/store/jhjsry1biwa6yfdykdlw0rnbj5p2lain-qrca-26.08.3
+  /nix/store/9061hmwv1xlk8bgbwp1rc6mj565nl7wc-qt5compat-6.12.1
+  /nix/store/44dmyz96ha7sdj8rvphjvaky701h087p-qtbase-6.12.1
+  /nix/store/d6zsh7xcqaxy0pwry091py30nz12s0x5-qtbase-6.12.1-only-plugins-qml
+  /nix/store/v0krkidsf7h84z57gjh52v8i1zkrrq7x-qtdeclarative-6.12.1
+  /nix/store/w14a9mw540rwrm8j96m8xvzrxz8yq0fk-qtgraphs-6.12.1
+  /nix/store/f1d2lxs5702af0hg7k51gmfx0zakrgwn-qtimageformats-6.12.1
+  /nix/store/v7c8xdj9qi090lrjb607gmcgsccb52q0-qtkeychain-0.17.0
+  /nix/store/ycl4l1svllb5bps5lrrbs1ih2yz00yfy-qtlocation-6.12.1
+  /nix/store/49mnpkdb0ms3rxsfwrjz5irmrh2f5biw-qtmultimedia-6.12.1
+  /nix/store/bwadw4gpq2mh6cqjhnz47am25aabrjnq-qtpositioning-6.12.1
+  /nix/store/gvp3bc8h9r56sgwygy7q9bnacw45k99a-qtquick3d-6.12.1
+  /nix/store/5gvlgwx9qs11scclzak2xv07q8l5x6vk-qtquicktimeline-6.12.1
+  /nix/store/5b0nqm7w249lgwz612m3m3jqfm0703dc-qtsensors-6.12.1
+  /nix/store/4ayk8bvpi3jghw7ad3kk6mjxff1yvh8g-qtserialport-6.12.1
+  /nix/store/601lc4z0wp551xwsb468rr3xhw7a6mrj-qtshadertools-6.12.1
+  /nix/store/3krf23ifpmy0l3bsj1rdq3k3kbz0dcfr-qtspeech-6.12.1
+  /nix/store/h5wl95pmyj2jah2ml7sbcma6cyappnjk-qtsvg-6.12.1
+  /nix/store/zd6sy8iyni386yjv3afrrpgnm1fq2w7s-qttools-6.12.1
+  /nix/store/c5bn4nijmpfdrciswqxgqvb13b86pq63-qtvirtualkeyboard-6.12.1
+  /nix/store/f3j0s1xikjnbc01cx44v0xf6gi2bmckj-qtwayland-6.12.1
+  /nix/store/7nk28d42p4jacc7p60r2ayrd7hx7pfvk-qtwebchannel-6.12.1
+  /nix/store/ifwf7xngc0w7vshc3bqvd5zljfj3wrfa-qtwebengine-6.140.0
+  /nix/store/9lbniacdqgamb154azxjpw5xyvq1f77i-qtwebsockets-6.12.1
+  /nix/store/h45w9cbwr2iyqpa8zq3scnqns17sa8b3-qtwebview-6.12.1
+  /nix/store/giffxwasfrr478izq84jkazrz83i1z3j-sddm-unwrapped-0.21.0
+  /nix/store/b3yalhdfd9i6820z9c2f3b67xbgrrkai-sddm-wrapped
+  /nix/store/3cws0q530jlxdahzyrqwny472i63i9w9-sdl2-compat-2.32.74
+  /nix/store/8zb7pjmgrmi9p9y4h0wn0qcwah91d4la-sdl3-3.4.20-lib
+  /nix/store/kwr11y0x8fs37z6vypgab16pbcr2vp9q-sdl3-3.4.20-lib
+  /nix/store/mf69m3pgr5pp8xjvmambz7455xk4m3sb-sdl3-ttf-3.2.2
+  /nix/store/0la84bzki7l96mab8z1rfd1cjv4nck2p-security-wrapper-ksgrd_network_helper-x86_64-unknown-linux-musl
+  /nix/store/jnf19wvm75mqfiqmjg32mdjdiasdzij3-security-wrapper-ksystemstats_intel_helper-x86_64-unknown-linux-musl
+  /nix/store/17pkx5v67d1w7p1ippw7rzkslx8mcsgv-security-wrapper-kwin_wayland-x86_64-unknown-linux-musl
+  /nix/store/1p0965qxhqlq9nhahj0sj4bm9dg2g25g-security-wrapper-vmware-user-suid-wrapper-x86_64-unknown-linux-musl
+  /nix/store/5iz13nfckrfpr9gmyfgw2v1jpgmmazxx-signond-8.61-unstable-2023-11-24
+  /nix/store/f6k0ghqwzr79r3xn8xsvxzn7k02fr30h-smartmontools-7.5
+  /nix/store/fmdg5wyyg6h0prm6kxvxblzh5wngyhw2-solid-6.32.0
+  /nix/store/hm0r707vc4qnmn2k71zbsg65x3qz71lf-sonnet-6.32.0
+  /nix/store/7spnpy74xkqqap9mqqprl4ahpqqww3r4-spectacle-6.8.4
+  /nix/store/f2b0rnb2scb7fng6nv8msj4xajgnnpqk-speech-dispatcher-0.12.1
+  /nix/store/qwrif4fipy7pcx0mrw3dy9rzn47hsq1k-stoken-0.93
+  /nix/store/yvxj1d5dw9vf8fb7p2bnji0vq8lk4kz3-syndication-6.32.0
+  /nix/store/17w17zp5na5a5s3fvl9qh2y4a8gd2dv4-syntax-highlighting-6.32.0
+  /nix/store/0m8k8s5siy73x6cynf5m24zibl3f2ji4-systemd-generator-environment.json
+  /nix/store/pmi0zznr5j6q2hj26ws5q2lm78nxvvm9-systemsettings-6.8.4
+  /nix/store/f87xfbf9h5k0j5mf2ffxbycfbrrgccp6-threadweaver-6.32.0
+  /nix/store/z6c9saxj6r9gdqbjb9k2aar9lc70d47m-union-6.8.4
+  /nix/store/xa3g7vl3m6k9nxk26a57smfzdxllidl7-vpnc-scripts-unstable-2026-06-29
+  /nix/store/ad6vsvyri7n5iw0jyvvi6lp433ijm602-xdg-desktop-portal-1.22.1
+  /nix/store/83qcf0iy2zi1sxh771rlw76rk825s6yx-xdg-desktop-portal-gtk-1.15.3
+  /nix/store/vz6mkddvg9dp9s9yr03a5prjqll6a03l-xdg-desktop-portal-kde-6.8.4
+  /nix/store/cf3xv1bkdk6mnidhz8kxfx77srns8qab-xdg-open
+  /nix/store/1855fizj4sc5anw24mfb3zl0jj7k68fr-xdg-utils-1.2.1
+  /nix/store/953gh7v93d7vhs52smi3v9v7445g1z21-xwayland-24.1.15
+  /nix/store/w70jgl4c3jd1zqq4lafmyria053p8ccb-zenity-4.2.2
+  /nix/store/c1m3385i8g13i41j404wzms1fr38w27z-zfs-user-2.4.5
+building '/nix/store/wi5w0kr68ijkrb8ym6lziq4q3w2zdhi1-version.drv'...
+copying path '/nix/store/6wr9z6yz9mxkffd7gl1ihrnn36xx755y-gzip-1.15-info' from 'https://cache.nixos.org'...
+copying path '/nix/store/4rrldzxjs2g11l24rd26qvcg4qzbh8lr-iproute2-7.3.0-man' from 'https://cache.nixos.org'...
+copying path '/nix/store/qnjfgmiz6qzmc5l8h4xkh8bv57sd36r0-geoclue-2.8.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/b532kbnryf5cnyzrvbwvrzw0qp14vq5y-git-2.56.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/1nsvmzmr412f6c9gz75qzcs46pdriab7-htop-3.5.3-man' from 'https://cache.nixos.org'...
+copying path '/nix/store/dpksvnp63nchzd1h5lhd4y746ig7iy4c-htop-3.5.3' from 'https://cache.nixos.org'...
+copying path '/nix/store/rjkbshg4y849hs6s1j3qpnvgzcxd2scs-hicolor-icon-theme-0.18' from 'https://cache.nixos.org'...
+copying path '/nix/store/lxhhdj5dfxrmh9p0qpx3299fvnxrwrzi-iproute2-7.3.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/6095x20rr5dvfsg2jp5f8ww4iwxs116z-iputils-20250605-man' from 'https://cache.nixos.org'...
+copying path '/nix/store/hsliqzq1lb3q2m1c9gshnk6nnggcsby5-iptables-1.8.13' from 'https://cache.nixos.org'...
+copying path '/nix/store/79rcbfj3pnpmqjzhf2di99bpkqijsk32-iputils-20250605' from 'https://cache.nixos.org'...
+copying path '/nix/store/040k614x6lgf4r6rlij5cqj6vdbvm750-iceauth-1.0.11' from 'https://cache.nixos.org'...
+copying path '/nix/store/p03cgdwqrsn0x3hwrwgd150p16kjcyai-hdparm-9.65' from 'https://cache.nixos.org'...
+copying path '/nix/store/40xvfslv64qhvfzhvz1spamjfj17g95j-iptables-1.8.13-man' from 'https://cache.nixos.org'...
+copying path '/nix/store/ay54kjvlrpy20da0zy9cj5rmf68h3smv-hostname-hostname-debian-3.25' from 'https://cache.nixos.org'...
+copying path '/nix/store/i39r28l8fd9nv51yhddfcr0rc6bk5jdx-ipw2200-firmware-3.1-zstd' from 'https://cache.nixos.org'...
+building '/nix/store/dnn4i89737sf6637jgnrp0d7hmn3l0nv-etc-lvm-lvm.conf.drv'...
+copying path '/nix/store/b0mdad4pzqwqcwy6lpfadv0k9l9hbbsj-orca-51.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/f2slhi9bpzbykc4w6khywzxym3b26hzw-plymouth-26.134.222' from 'https://cache.nixos.org'...
+copying path '/nix/store/ms1nqcq4ir7n0fzdr4mv6j1nm1716rhf-nixos-option-26.11' from 'https://cache.nixos.org'...
+copying path '/nix/store/pg1m8x0q0q0hrw2drsmzl8yhlb4s4crv-nixos-rebuild-ng-26.11' from 'https://cache.nixos.org'...
+copying path '/nix/store/kcxjq2xv71xw0f7kdzyq9g8nldyggj26-os-prober-1.85' from 'https://cache.nixos.org'...
+copying path '/nix/store/44dmyz96ha7sdj8rvphjvaky701h087p-qtbase-6.12.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/f6k0ghqwzr79r3xn8xsvxzn7k02fr30h-smartmontools-7.5' from 'https://cache.nixos.org'...
+copying path '/nix/store/1855fizj4sc5anw24mfb3zl0jj7k68fr-xdg-utils-1.2.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/xpl9ldpj8hi6sndfmghv32syj232zh1c-flatpak-1.18.6' from 'https://cache.nixos.org'...
+copying path '/nix/store/qwrif4fipy7pcx0mrw3dy9rzn47hsq1k-stoken-0.93' from 'https://cache.nixos.org'...
+copying path '/nix/store/5f0j26yl807rxpvhqmih9frsvsmn86kb-networkmanager-1.58.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/6qqiqkxw78hzlaayn6001wi9js818wl1-firefox-unwrapped-162.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/a6m821w2mm46bpv0xx8dn9kd7wblnlwk-libdbusmenu-gtk3-16.04.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/iawpsw11hqg0mq3dq3j91na7vlnk9mzs-libcanberra-0.30' from 'https://cache.nixos.org'...
+copying path '/nix/store/7csgmcz17518w5kqg8y0c14cxl9rdxkp-gtkmm-3.24.11' from 'https://cache.nixos.org'...
+copying path '/nix/store/mpxs0zh2srlxvfr4ry1b7d8lfbrip4b5-libdecor-0.2.5' from 'https://cache.nixos.org'...
+building '/nix/store/x23sbcjgqkzxdfrcd4467ra7qv0cffzm-etc-systemd-sleep.conf.drv'...
+copying path '/nix/store/4ywc2m6ndy2ma240b0yfn427qvj12scl-hicolor-icon-theme-0.18-dev' from 'https://cache.nixos.org'...
+copying path '/nix/store/xa3g7vl3m6k9nxk26a57smfzdxllidl7-vpnc-scripts-unstable-2026-06-29' from 'https://cache.nixos.org'...
+copying path '/nix/store/c1m3385i8g13i41j404wzms1fr38w27z-zfs-user-2.4.5' from 'https://cache.nixos.org'...
+copying path '/nix/store/cf3xv1bkdk6mnidhz8kxfx77srns8qab-xdg-open' from 'https://cache.nixos.org'...
+building '/nix/store/ybix65p2nisy5wpvjgrqv5jz5439clcs-etc-systemd-pstore.conf.drv'...
+copying path '/nix/store/98qnm3fhj2b8589iiz3x1wqk4qpix7vs-hyperv-daemons-bin-6.18.67' from 'https://cache.nixos.org'...
+copying path '/nix/store/79zq4zy6ld2ava5bl6bg0v08xbbhcix3-openvpn-2.6.23' from 'https://cache.nixos.org'...
+copying path '/nix/store/fl29wjf4pl4r3aq9j9b1rm0598cxwkwz-ibus-1.5.34' from 'https://cache.nixos.org'...
+copying path '/nix/store/qlln2764v3291pl66kz6sb002hg4n4g6-adwaita-icon-theme-51.0' from 'https://cache.nixos.org'...
+building '/nix/store/vmmgpa20yw6m8x4vy4a1d1i3v87q5x9h-etc-systemd-oomd.conf.drv'...
+copying path '/nix/store/x15d0xq5w93fqxsqyvvx2h912zal1waa-mesa-demos-9.0.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/m1wgkii6df0ajwas3h0dbjhfff6x3khi-open-vm-tools-13.1.0' from 'https://cache.nixos.org'...
+building '/nix/store/pvw1fa3ii1nyrx3k5v729aamv7vq5s90-etc-systemd-logind.conf.drv'...
+copying path '/nix/store/vkq004765m47igh4fwqwvnc86rwh609v-gparted-1.8.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/953gh7v93d7vhs52smi3v9v7445g1z21-xwayland-24.1.15' from 'https://cache.nixos.org'...
+building '/nix/store/0yjzqvzn3ijg6h1cbm6likby6bbwcsan-etc-systemd-journald.conf.drv'...
+building '/nix/store/y5ydnxvy38sajcv7v94rs7x455qsnapq-etc-systemd-coredump.conf.drv'...
+copying path '/nix/store/rhwbcf84mjsa1w5d5mf0dbsnd98h0kjb-mbrola-3.3-unstable-2024-01-29' from 'https://cache.nixos.org'...
+copying path '/nix/store/5nxl92g98yspawggswx2j16j750j4qhn-openconnect-9.21' from 'https://cache.nixos.org'...
+copying path '/nix/store/43yw8892kxcnx1y0s4a3vk5i18bwfvbw-geoclue-2.8.2' from 'https://cache.nixos.org'...
+building '/nix/store/fp8bz8hd1h8vyx1hwb7yx5gl20lxbwvi-etc-sysctl.d-60-nixos.conf.drv'...
+building '/nix/store/cq5hf1g37kcpxnq79iy27998xf2kbrxy-etc-ssh-ssh_known_hosts.drv'...
+copying path '/nix/store/y9vxdl3jwr8rdv6jdb06hcr3qsv9c887-gnome-desktop-51.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/xsiqza18azd97zqb5f7shsjaryc71cqs-gpsd-3.28' from 'https://cache.nixos.org'...
+building '/nix/store/dnf9z6fw8hcvgl1gly3acnl8a27n3ppk-etc-ssh-ssh_config.drv'...
+building '/nix/store/d428fwalsbcvn18n4izfv41c9ixxs9xm-etc-shells.drv'...
+building '/nix/store/wfjg4iykd5nr7xj05mragx1za9bw3ydy-etc-resolvconf.conf.drv'...
+building '/nix/store/kk7aj44cn9497bnvl14z5if9psbhy4c9-etc-polkit-1-rules.d-10-nixos.rules.drv'...
+building '/nix/store/5pqkqy85db3g5v4by829zqmz3i16akn4-etc-os-release.drv'...
+copying path '/nix/store/ar963sg1l8p698lxi71kmdv36k8q4hf5-hyperv-daemons-6.18.67-bin' from 'https://cache.nixos.org'...
+building '/nix/store/75c6wjj9yg9zhwvx2ym8d38z29500781-etc-nsswitch.conf.drv'...
+building '/nix/store/p5a5060pgq19ahz2p8a340s3nhrg39q4-etc-nscd.conf.drv'...
+building '/nix/store/fx8kbzy1bbkzmzwwh3avp55bvgk184bd-etc-netgroup.drv'...
+building '/nix/store/mhb5j83njnxh5hz1j4py7iw2p9338ghr-etc-nanorc.drv'...
+building '/nix/store/qbv3jxdilvlws6830vpyz7iwyy1vyxn2-etc-modprobe.d-nixos.conf.drv'...
+copying path '/nix/store/0m8k8s5siy73x6cynf5m24zibl3f2ji4-systemd-generator-environment.json' from 'https://cache.nixos.org'...
+building '/nix/store/z8w3k3yinayqm0gn8wlkvqqz7ccqna9j-etc-mdadm.conf.drv'...
+building '/nix/store/gx7z9n566ms5l3jnih985awahy326x43-etc-man_db.conf.drv'...
+building '/nix/store/bm61da9jyvx0pv8xqf65w5qyrvwhbw20-nixos-build-vms.drv'...
+copying path '/nix/store/0sym4zy0zdmlhv3dqwpzcx8p9sa9c6gf-hyperv-daemons-6.18.67-lib' from 'https://cache.nixos.org'...
+nixos-build-vms> Running phase: patchPhase
+nixos-build-vms> Running phase: updateAutotoolsGnuConfigScriptsPhase
+nixos-build-vms> Running phase: configurePhase
+nixos-build-vms> no configure script, doing nothing
+nixos-build-vms> Running phase: buildPhase
+nixos-build-vms> Running phase: checkPhase
+copying path '/nix/store/6fs1r5g9nhkfrnzspm87hv1hjj5nyp92-plymouth-initrd-plugins' from 'https://cache.nixos.org'...
+nixos-build-vms> Running phase: installPhase
+nixos-build-vms> no Makefile or custom installPhase, doing nothing
+nixos-build-vms> Running phase: fixupPhase
+copying path '/nix/store/ak41hyi7v0qxmijxmxpvnrg3ah337fjp-plymouth-initrd-themes' from 'https://cache.nixos.org'...
+copying path '/nix/store/v4x2zaqp726pr35ryyp099q0nspw08wb-openjdk-minimal-jre-21.0.13.1+2' from 'https://cache.nixos.org'...
+nixos-build-vms> shrinking RPATHs of ELF executables and libraries in /nix/store/dv16q44kyprwdv3ry6n7vil0pp27li61-nixos-build-vms
+nixos-build-vms> checking for references to /nix/var/nix/builds/nix-6-3630580371/ in /nix/store/dv16q44kyprwdv3ry6n7vil0pp27li61-nixos-build-vms...
+nixos-build-vms> gzipping man pages under /nix/store/dv16q44kyprwdv3ry6n7vil0pp27li61-nixos-build-vms/share/man/
+copying path '/nix/store/ad6vsvyri7n5iw0jyvvi6lp433ijm602-xdg-desktop-portal-1.22.1' from 'https://cache.nixos.org'...
+nixos-build-vms> patching script interpreter paths in /nix/store/dv16q44kyprwdv3ry6n7vil0pp27li61-nixos-build-vms
+building '/nix/store/0454svd66r7vgi5yh9pl35vb45q5g16w-nix.conf.drv'...
+nix.conf> Validating generated nix.conf
+copying path '/nix/store/6zhh35lb4xjkrx3wqpylcdy39cwib9wl-espeak-ng-1.52.0.1-unstable-2025-09-09' from 'https://cache.nixos.org'...
+copying path '/nix/store/83qcf0iy2zi1sxh771rlw76rk825s6yx-xdg-desktop-portal-gtk-1.15.3' from 'https://cache.nixos.org'...
+building '/nix/store/5hhq9lbwkdnhm21shpp89qkvqf4aiqmi-mounts.sh.drv'...
+copying path '/nix/store/1p0965qxhqlq9nhahj0sj4bm9dg2g25g-security-wrapper-vmware-user-suid-wrapper-x86_64-unknown-linux-musl' from 'https://cache.nixos.org'...
+building '/nix/store/872zx5zlfxdk51igns9540rrdprk2534-logrotate.conf.drv'...
+building '/nix/store/0160dqz04g3pihpxpd2zpgwc8wbq4782-login.defs.drv'...
+building '/nix/store/rl2r6ajz8157vcbm4qrc6w5shcf081s7-locale.conf.drv'...
+building '/nix/store/8gqnngdgx7kvw9sb7m9nq0f22pz058qh-issue.drv'...
+copying path '/nix/store/i95bi4d4jkkl2rxx22b4rc9zprb45ivf-libadwaita-1.10.0' from 'https://cache.nixos.org'...
+building '/nix/store/hrg9zzrdfkqmy0d0bxc9kblffnxq9wif-fwupd.conf.drv'...
+building '/nix/store/zrg2fzd3ry7xpi94vgxra6b8v8jy963i-fallback-cursor-theme.drv'...
+building '/nix/store/md26ykwfxaad5vc39d0375qibhnqzagm-etc-zprofile.drv'...
+building '/nix/store/cg0fcgxhqvcgwwi067g9q67k0pri2axc-etc-zinputrc.drv'...
+building '/nix/store/1mfyw9bvgjpdz4dr2xq216igs53bbf36-etc-wpa_supplicant-nixos.conf.drv'...
+building '/nix/store/yh4cp19nldsnhgcvfg8s4gxmkyyqp77a-etc-systemd-user.conf.drv'...
+building '/nix/store/n6s3pb82ngnl7p4yx3pvd45c9998wsb8-etc-systemd-user-preset-00-nixos.preset.drv'...
+building '/nix/store/h0pijqq4dav2xa8xb2s3iz9cf6kcp3vi-etc-systemd-timesyncd.conf.drv'...
+building '/nix/store/aywl2fpzcx23yskxwyb31slsas4y700n-etc-systemd-system-preset-00-nixos.preset.drv'...
+building '/nix/store/sbam4chzbcydzx164v1q6yrlx951n5gn-udisks2.conf.drv'...
+building '/nix/store/1sblp5k7v2sab1l21mvvkf7rc2ynd4ji-polkitd.conf.drv'...
+building '/nix/store/n8vhj0f7n4kglbqvmz5di41ddvpd4z9v-plymouthd.conf.drv'...
+building '/nix/store/lixhzm5wpjnjzyr0ccvb1i99ljddwp7p-nixos.conf.drv'...
+building '/nix/store/jxg7s6nxhqip2syv076xp164kn4ycikf-nixos-version.drv'...
+nixos-version> Running phase: patchPhase
+nixos-version> Running phase: updateAutotoolsGnuConfigScriptsPhase
+nixos-version> Running phase: configurePhase
+nixos-version> no configure script, doing nothing
+nixos-version> Running phase: buildPhase
+nixos-version> Running phase: checkPhase
+nixos-version> Running phase: installPhase
+nixos-version> no Makefile or custom installPhase, doing nothing
+nixos-version> Running phase: fixupPhase
+nixos-version> shrinking RPATHs of ELF executables and libraries in /nix/store/a81530la8y5f5nwbi7mn65yfb0k99vl9-nixos-version
+nixos-version> checking for references to /nix/var/nix/builds/nix-6-3630580400/ in /nix/store/a81530la8y5f5nwbi7mn65yfb0k99vl9-nixos-version...
+nixos-version> gzipping man pages under /nix/store/a81530la8y5f5nwbi7mn65yfb0k99vl9-nixos-version/share/man/
+copying path '/nix/store/w70jgl4c3jd1zqq4lafmyria053p8ccb-zenity-4.2.2' from 'https://cache.nixos.org'...
+nixos-version> patching script interpreter paths in /nix/store/a81530la8y5f5nwbi7mn65yfb0k99vl9-nixos-version
+building '/nix/store/16pfhijih7xcy90q2c02qa45xnsbiqxg-nixos-enter.drv'...
+nixos-enter> Running phase: patchPhase
+nixos-enter> Running phase: updateAutotoolsGnuConfigScriptsPhase
+nixos-enter> Running phase: configurePhase
+nixos-enter> no configure script, doing nothing
+nixos-enter> Running phase: buildPhase
+nixos-enter> Running phase: checkPhase
+nixos-enter> Running phase: installPhase
+nixos-enter> no Makefile or custom installPhase, doing nothing
+nixos-enter> Running phase: fixupPhase
+nixos-enter> shrinking RPATHs of ELF executables and libraries in /nix/store/51hwg2kxc3iy6mzbwvig0g0cr4m0fd57-nixos-enter
+nixos-enter> checking for references to /nix/var/nix/builds/nix-6-3630580402/ in /nix/store/51hwg2kxc3iy6mzbwvig0g0cr4m0fd57-nixos-enter...
+nixos-enter> gzipping man pages under /nix/store/51hwg2kxc3iy6mzbwvig0g0cr4m0fd57-nixos-enter/share/man/
+nixos-enter> patching script interpreter paths in /nix/store/51hwg2kxc3iy6mzbwvig0g0cr4m0fd57-nixos-enter
+building '/nix/store/vpwlf9k9ii87zgch5wc6d4skdw7zmwfw-unit-ModemManager.service.drv'...
+building '/nix/store/n95hdwsa0jcicrpm7as37krdlkhg4q83-unit-NetworkManager-wait-online.service.drv'...
+building '/nix/store/ysrvmiv8ydry1y27yn0n9klf4k690qli-etc-gitconfig.drv'...
+building '/nix/store/xz2829jmnc4y6x38jg9d522ikz14hbn6-etc-ipsec.secrets.drv'...
+building '/nix/store/0dvnrvm1672jlpyy9ihbswi3frr3ld4p-etc-hostname.drv'...
+building '/nix/store/irhs94b7d0k79nrcykw42x148vy3pklz-etc-host.conf.drv'...
+building '/nix/store/k5bg6364cs8cv7b8j1inscn9q6n30r1m-etc-lsb-release.drv'...
+building '/nix/store/mxbwl8djvajsh96w73dr47gf923lihlg-unit-local-fs.target.drv'...
+building '/nix/store/rykx3jqvq0h0pqwhhdni30wj6bqcqqkb-unit-pipewire.service-disabled.drv'...
+building '/nix/store/v7xwmnkx59hnk5akv01zi2w2psnrcmd9-unit-plymouth-kexec.service.drv'...
+building '/nix/store/q40lbqpb3w6wkcy68dw1kwybc3nmak36-unit-plymouth-halt.service.drv'...
+building '/nix/store/1b1i26kl8v34g76sh0k2ldxbp6lbkqby-unit-pipewire.socket.drv'...
+building '/nix/store/29lcg68b5iy1gq3fyzlkav3hpivr1qgp-unit-pipewire.socket-disabled.drv'...
+building '/nix/store/21s70a2mjlb93zvdvcbjc3rwims5nvxr-unit-pipewire-pulse.socket.drv'...
+building '/nix/store/88gxcq62f5gkgi0s9jxcw32aafr6dijm-unit-pipewire-pulse.socket-disabled.drv'...
+building '/nix/store/afhd7dxwzvz66yzldb1mnj15vc0gmx9g-unit-pipewire-pulse.service.drv'...
+copying path '/nix/store/8zb7pjmgrmi9p9y4h0wn0qcwah91d4la-sdl3-3.4.20-lib' from 'https://cache.nixos.org'...
+copying path '/nix/store/kwr11y0x8fs37z6vypgab16pbcr2vp9q-sdl3-3.4.20-lib' from 'https://cache.nixos.org'...
+building '/nix/store/fjs14lddh7v5ggawfx2nli11cqr1z1v6-unit-pipewire-pulse.service-disabled.drv'...
+building '/nix/store/lha1whnpfxji9jfq5z4b71i2xxzphxai-unit-nscd.service.drv'...
+building '/nix/store/z91ifnrd6l111j123gvbcbsi5j7a7knb-unit-nixos-fake-graphical-session.target.drv'...
+building '/nix/store/5kgcysy2cx1l396jhir11scprmlkixbg-unit-nix-optimise.service.drv'...
+building '/nix/store/xmizq1849842bbb2bkwz1kxvyb4q98a4-unit-nix-daemon.socket.drv'...
+building '/nix/store/8zbzdwdpws70blff3kv0xspxghabp61r-unit-networking-scripted.target.drv'...
+building '/nix/store/48pkznqaj6z5k9ih0w6a2yfn6r1m1bdh-unit-network.target.drv'...
+building '/nix/store/0vn6lglpmraqncdb5zr9k1h4i8apvvk5-unit-multi-user.target.drv'...
+building '/nix/store/r9x9ziy38s0z1r5r13flhpikvahl99z2-unit-modprobe-.service.drv'...
+building '/nix/store/6dixjhmhm7kknpiajfvz6w07a16gy0h1-unit-logrotate.timer.drv'...
+building '/nix/store/bw08cwivymzi5s76sv56dj4ag78r3srr-unit-logrotate.service.drv'...
+building '/nix/store/2mjfisb0vhgrbbrzpyi6yhwx048ka61h-unit-logrotate-checkconf.service.drv'...
+copying path '/nix/store/9nw3yx0pwwsc2mawz9qsfg8mw6gn5iix-appstream-qt-1.2.3' from 'https://cache.nixos.org'...
+copying path '/nix/store/b6v63mhgy3ahz1ra9qvzpccf5lyiyd87-accounts-qt-1.17' from 'https://cache.nixos.org'...
+copying path '/nix/store/pf55c5424f47ij1nmmps97iqlndlz27v-breeze-icons-6.32.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/r28ylybmc9h46vjmick3l5mgn1a96y93-attica-6.32.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/xnapn0w1c4sv4qrslpcjl0i5im7kyaqn-kcodecs-6.32.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/dpgimwrcy2j2zcr24l6qw5y05ppgpzqw-karchive-6.32.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/kxvg77zpv85frywxshh3jdlr306xfgs2-kdnssd-6.32.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/h7phlqay53zrr7i42c1lmmw7v6lmnxam-kcolorpicker-0.3.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/sj3v4ds2bb6qk30d6y7s49793fskvmqm-kdegraphics-mobipocket-26.08.3' from 'https://cache.nixos.org'...
+copying path '/nix/store/nrz286x3igqnkyzrbhdlvc0kssf3mdi8-kdsoap-2.2.0' from 'https://cache.nixos.org'...
+building '/nix/store/ziinahcynhs3rcia3akn6cs3rrxcnl6a-unit-plymouth-poweroff.service.drv'...
+building '/nix/store/abgvlxlak4f8i0jr14qxw6cnjm3qxz5c-unit-systemd-remount-fs.service.drv'...
+building '/nix/store/1jfbh3v245vld2bv77n9hjfzq8jpx87p-unit-systemd-random-seed.service.drv'...
+copying path '/nix/store/h5wl95pmyj2jah2ml7sbcma6cyappnjk-qtsvg-6.12.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/f1d2lxs5702af0hg7k51gmfx0zakrgwn-qtimageformats-6.12.1' from 'https://cache.nixos.org'...
+building '/nix/store/7y2av850mwg2xm8n25w0mvlkmi7mg5f3-unit-systemd-pstore.service.drv'...
+copying path '/nix/store/f8i5yfx0ag3r98wqmirij0p8kns269aa-kidletime-6.32.0' from 'https://cache.nixos.org'...
+building '/nix/store/k7kgjkr1mw6jhxpn3ny1skblir18zrna-unit-systemd-pcrlogin-.service.drv'...
+building '/nix/store/jqb18g6d8ywqdlwnsa04k5zwppjp5bfp-unit-systemd-pcrextend.socket.drv'...
+building '/nix/store/zsscbr36pbd9rsi2qsrq6qg0yb1gz54z-unit-systemd-oomd.service.drv'...
+copying path '/nix/store/f2b0rnb2scb7fng6nv8msj4xajgnnpqk-speech-dispatcher-0.12.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/zhqdz3y9plzbfv6q2xvn2qlr79cscj4b-kwidgetsaddons-6.32.0' from 'https://cache.nixos.org'...
+building '/nix/store/yq73xwrqdf65kjqanyy45z7nadd98iws-unit-systemd-nspawn-.service.drv'...
+copying path '/nix/store/d6zsh7xcqaxy0pwry091py30nz12s0x5-qtbase-6.12.1-only-plugins-qml' from 'https://cache.nixos.org'...
+copying path '/nix/store/gw5j5ngb75r5c2sw701mzv857xxn588n-kitemviews-6.32.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/n7yja6gki89cq9sx8isy86sa9z9syvkb-kglobalaccel-6.32.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/a9nnmprs5pqz6js2qgv4zmxzn1k9zkcl-packagekit-qt-1.1.4' from 'https://cache.nixos.org'...
+building '/nix/store/9a908nia0jf0njbh3a1bl9wjhkgqchm5-unit-systemd-mkswap-.service.drv'...
+copying path '/nix/store/laks71l9mszfps9b2zlh4h5p79ngvpmi-polkit-qt-1-0.201.1' from 'https://cache.nixos.org'...
+building '/nix/store/q3kkjvbc5yi48isxjymh7kg4k5aic7i8-unit-systemd-logind.service.drv'...
+copying path '/nix/store/mf69m3pgr5pp8xjvmambz7455xk4m3sb-sdl3-ttf-3.2.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/4iyy3h46x5a7mpmd4nh614xfvg2amidp-kimageformats-6.32.0' from 'https://cache.nixos.org'...
+building '/nix/store/bx4am3aaijkahpmmfaydi2cqpk6c9g6k-unit-systemd-localed.service.drv'...
+copying path '/nix/store/wawpwzs8qpp4fal7cigwjsad2j7fjh8b-libkdcraw-26.08.3' from 'https://cache.nixos.org'...
+copying path '/nix/store/v0krkidsf7h84z57gjh52v8i1zkrrq7x-qtdeclarative-6.12.1' from 'https://cache.nixos.org'...
+building '/nix/store/vja3wqp6qmyd5z5nw2j2ahsr43f295zj-unit-systemd-journald-audit.socket.drv'...

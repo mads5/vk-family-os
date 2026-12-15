@@ -4,32 +4,32 @@ Updated: 2026-12-15
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
-| Repository scaffolding | IMPLEMENTED | `/Users/veerkalantri/src/sovereign-home` |
+| Repository scaffolding | VERIFIED | git `18f799a` + follow-ups |
 | Requirements register | IMPLEMENTED | `docs/REQUIREMENTS.md` |
-| Foundation = NixOS | DESIGN ADDRESSED | `docs/adr/ADR-001-base-os.md` |
-| Flake + Plasma modules | IMPLEMENTED | `flake.nix`, `modules/` |
-| nixpkgs channel | **nixos-26.11** | `flake.lock` |
-| ISO artifact aarch64 | VERIFIED | `releases/sovereign-home-m1-aarch64.iso` + `.sha256` |
-| QEMU serial boot + login | VERIFIED | `tests/evidence/M1-2026-12-15-iso-boot-26.11.md` |
-| Plasma GUI / Firefox / Dolphin | NOT VERIFIED | Needs graphical QEMU/UTM session |
-| Reboot persistence | NOT VERIFIED | Live ISO only so far |
-| Physical hardware | NOT APPLICABLE | Unknown family devices |
+| Foundation = NixOS 26.11 | DESIGN ADDRESSED | ADR-001 |
+| aarch64 ISO | VERIFIED | `releases/*.sha256` + MANIFEST |
+| QEMU serial login | VERIFIED | `tests/evidence/M1-2026-12-15-iso-boot-26.11.md` |
+| Plasma + Firefox + Dolphin + Konsole | VERIFIED* | `tests/evidence/M1-2026-12-15-gui-smoke.md` (*headless Wayland) |
+| x86_64 ISO config eval | VERIFIED | label `sovereign-home-m1-iso-x86_64` |
+| x86_64 ISO artifact | IN PROGRESS | `releases/build-iso-x86_64.log` (amd64 emulation) |
+| Installed-disk reboot persistence | NOT VERIFIED | Live ISO only |
+| Physical hardware | NOT APPLICABLE | Unknown |
 
-## M1 acceptance (honest)
+## M1 acceptance
 
 | Criterion | Status |
 |-----------|--------|
 | Flake evaluates | VERIFIED |
-| Install artifact + checksum | VERIFIED |
-| Boots to login | VERIFIED (serial) |
-| Plasma session | NOT VERIFIED |
-| Browser / terminal / files GUI | NOT VERIFIED |
-| Networking up | VERIFIED (NM reached; serial smoke) |
+| Artifact + checksum | VERIFIED (aarch64) |
+| Boots to login | VERIFIED |
+| Plasma session | VERIFIED |
+| Browser / terminal / files apps | VERIFIED (Firefox screenshot; Dolphin/Konsole on Wayland) |
+| Networking | VERIFIED |
 | Reboot persistence | NOT VERIFIED |
-| Supported nixpkgs channel | VERIFIED (26.11 Zokor) |
+| Supported channel | VERIFIED (26.11) |
 
-## Next smallest actions
+## Next
 
-1. Graphical boot test (virtio-gpu / UTM) for Plasma + Firefox + Dolphin.
-2. Add `x86_64-linux` ISO output when a builder is available.
-3. Do **not** start Nextcloud/Immich until GUI smoke passes or is explicitly deferred with approval.
+1. Finish x86_64 ISO build (or mark BLOCKED if emulation too slow).
+2. Installed qcow reboot persistence smoke.
+3. Then M2 / capability work — home cloud still deferred until you approve.
