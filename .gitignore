@@ -19,6 +19,11 @@ releases/qemu-smoke/*.pid
 !releases/MANIFEST.md
 !releases/*.sha256
 !releases/*.log
+# but still ignore bulky build logs:
+releases/build-iso*.log
+releases/flake-update*.log
+releases/x86_64-eval.log
+releases/build-iso-x86_64.log
 !releases/qemu-smoke/boot-serial*.log
 !releases/qemu-smoke/gui-smoke*.log
 !releases/qemu-smoke/gui-smoke-results.txt

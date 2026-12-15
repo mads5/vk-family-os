@@ -1,9 +1,0 @@
-warning: Git tree '/work' is dirty
-unpacking 'github:NixOS/nixpkgs/58ac2f0e900fb9d4929b18f4e4c5864aeabeb978' into the Git cache...
-warning: updating lock file "/work/flake.lock":
-• Updated input 'nixpkgs':
-    'github:NixOS/nixpkgs/b6018f87da91d19d0ab4cf979885689b469cdd41?narHash=sha256-twXPFqFsrrY5r28Zh7Homgcp2gUMBgQ6WDS98Q/3xFI%3D' (2026-06-30)
-  → 'github:NixOS/nixpkgs/58ac2f0e900fb9d4929b18f4e4c5864aeabeb978?narHash=sha256-cYyke1a3amlesLdu33moyhg7741pkxk5mSHfta6kYyo%3D' (2026-12-14)
-warning: Git tree '/work' is dirty
-copying path '/nix/store/pq1cfy9q5cwsa1k02jmvab13cqsv8pr1-source' from 'https://cache.nixos.org'...
-"sovereign-home-m1-iso"

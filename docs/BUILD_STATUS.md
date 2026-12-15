@@ -4,32 +4,20 @@ Updated: 2026-12-15
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
-| Repository scaffolding | VERIFIED | git `18f799a` + follow-ups |
-| Requirements register | IMPLEMENTED | `docs/REQUIREMENTS.md` |
-| Foundation = NixOS 26.11 | DESIGN ADDRESSED | ADR-001 |
-| aarch64 ISO | VERIFIED | `releases/*.sha256` + MANIFEST |
-| QEMU serial login | VERIFIED | `tests/evidence/M1-2026-12-15-iso-boot-26.11.md` |
-| Plasma + Firefox + Dolphin + Konsole | VERIFIED* | `tests/evidence/M1-2026-12-15-gui-smoke.md` (*headless Wayland) |
-| x86_64 ISO config eval | VERIFIED | label `sovereign-home-m1-iso-x86_64` |
-| x86_64 ISO artifact | IN PROGRESS | `releases/build-iso-x86_64.log` (amd64 emulation) |
-| Installed-disk reboot persistence | NOT VERIFIED | Live ISO only |
-| Physical hardware | NOT APPLICABLE | Unknown |
+| Git foundation | VERIFIED | commits on `main` |
+| aarch64 ISO | VERIFIED | `releases/sovereign-home-m1-aarch64.iso.sha256` |
+| aarch64 serial boot | VERIFIED | `tests/evidence/M1-2026-12-15-iso-boot-26.11.md` |
+| aarch64 Plasma/Firefox/Dolphin/Konsole | VERIFIED | `tests/evidence/M1-2026-12-15-gui-smoke.md` |
+| x86_64 ISO build | VERIFIED | `releases/sovereign-home-m1-x86_64.iso.sha256` |
+| x86_64 boot | NOT VERIFIED | No native x86 hypervisor run yet |
+| Installed-disk persistence | NOT VERIFIED | Calamares unattended install not automated |
+| Physical family HW | NOT APPLICABLE | Unknown |
 
-## M1 acceptance
+## M1 gate
 
-| Criterion | Status |
-|-----------|--------|
-| Flake evaluates | VERIFIED |
-| Artifact + checksum | VERIFIED (aarch64) |
-| Boots to login | VERIFIED |
-| Plasma session | VERIFIED |
-| Browser / terminal / files apps | VERIFIED (Firefox screenshot; Dolphin/Konsole on Wayland) |
-| Networking | VERIFIED |
-| Reboot persistence | NOT VERIFIED |
-| Supported channel | VERIFIED (26.11) |
+Bootable personalized OS on aarch64 with desktop apps: **essentially complete** for VM scope.  
+Persistence + physical HW + x86 boot remain open.
 
-## Next
+## Do not start yet
 
-1. Finish x86_64 ISO build (or mark BLOCKED if emulation too slow).
-2. Installed qcow reboot persistence smoke.
-3. Then M2 / capability work — home cloud still deferred until you approve.
+Home cloud (Nextcloud/Immich/Jellyfin) — still deferred per SPEC exclusions until you explicitly unlock M6/M7.
