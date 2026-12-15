@@ -71,14 +71,18 @@ in
 
       sudo sovereign-install /mnt
 
-    Architecture defaults:
+    Architecture defaults (Personal):
       x86_64  → #vm-dev-x86_64
       aarch64 → #vm-dev
+
+    Other editions:
+      Server:  SOVEREIGN_FLAKE_ATTR=vm-server sudo -E sovereign-install /mnt
+      Family:  SOVEREIGN_FLAKE_ATTR=vm-family sudo -E sovereign-install /mnt
 
     Override: SOVEREIGN_FLAKE_ATTR=... sudo -E sovereign-install /mnt
 
     Calamares graphical install → Sovereign persistence is NOT YET VERIFIED.
-    See docs/DEPLOYMENT_GAP_AUDIT.md and specs/SPEC-M11A-installable-os.md.
+    See docs/CALAMARES.md, docs/DEPLOYMENT_GAP_AUDIT.md, specs/SPEC-M11A-installable-os.md.
   '';
 
   environment.systemPackages = [ installHelper ];

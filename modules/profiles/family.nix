@@ -4,7 +4,17 @@
   imports = [
     ../experience/family-workspaces.nix
     ../experience/family-help.nix
+    ../experience/first-boot.nix
+    ../services/tailscale-access.nix
   ];
+
+  sovereign.firstBoot = {
+    enable = true;
+    edition = "family";
+    profile = "family";
+  };
+
+  sovereign.tailscale.enable = true;
 
   environment.etc."sovereign-home/profile-family".text = ''
     sovereign-home-profile=family

@@ -47,3 +47,4 @@ secrets/
 __pycache__/
 *.py[cod]
 tests/evidence/local/
+releases/qemu-smoke/flake-stage-m13/

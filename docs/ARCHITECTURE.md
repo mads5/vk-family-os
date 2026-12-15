@@ -34,9 +34,15 @@ Experiments: Kernel Lab (M5) in isolated VMs.
 
 Lightweight JSON manifests + `sovereign-cap` CLI (`modules/capabilities/`). Integration level 0 = direct desktop/exec launch. No provider framework until real shared requirements appear. Manifests cannot embed shell.
 
-## Home services (M6–M7)
+## Home services (M6–M7 / M13)
 
-Podman on disposable **`vm-lab`** (ADR-006). Data under `/var/lib/sovereign-home/lab/`; fail-closed via systemd conditions. Health: `sovereign-svc-health`. No Kubernetes. Personal desktop profiles do not import lab infra. M7 registers providers in the capability registry when they exist.
+Podman on disposable **`vm-lab`** (ADR-006) and persistent **`vm-server`** (ADR-008). Lab data: `/var/lib/sovereign-home/lab/`; server data: `/var/lib/sovereign-home/server/`. Fail-closed via systemd `.ready` markers. Health: `sovereign-svc-health`. No Kubernetes. Personal desktop profiles do not import lab/server infra.
+
+## First boot / access (M12 / M14 / M16)
+
+- `sovereign.firstBoot` — durable machine identity JSON.
+- `sovereign.tailscale` — Tailscale client; auth out-of-band.
+- `sovereign.remoteDesktop` — xrdp (default) or KRdp-attended; firewall closed by default.
 
 ## Local AI (M8)
 

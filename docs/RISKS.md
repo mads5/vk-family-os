@@ -14,3 +14,7 @@
 | R10 | Continuous review blocks shipping | Med | Med | Bounded pre-mortem; implement after controls | Active |
 | R11 | Proprietary firmware silently expands | Med | Med | OPEN_SOURCE.md exceptions + approval | Active |
 | R12 | OrbStack Fedora insufficient RAM for full Plasma ISO build | Med | Med | Start with qemu image / leaner config; raise VM RAM if needed | Open |
+| R13 | Calamares install ≠ Sovereign flake persistence | High | High | Document NOT TESTED; prefer sovereign-install until GUI proven | Active |
+| R14 | Tailscale auth unfinished → no independent-device access | High | High | Module ready; HUMAN_ACTIONS enrollment required | Active |
+| R15 | Physical HW unverified from VM evidence | High | High | PHYSICAL_VALIDATION checklist; no fake PRIMARY support | Active |
+| R16 | RDP exposed publicly | High | Low | openFirewall default false; prefer Tailscale only | Mitigating |

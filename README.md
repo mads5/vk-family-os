@@ -11,9 +11,9 @@ Temporary name: `sovereign-home`. Branding deferred.
 | **Foundation** | [NixOS](docs/adr/ADR-001-base-os.md) flake monorepo (`nixos-26.11`) |
 | **Desktop** | [KDE Plasma](docs/adr/ADR-002-desktop.md) on Wayland |
 | **Kernel** | Upstream NixOS kernel — **zero** production patches ([ADR-003](docs/adr/ADR-003-kernel.md)) |
-| **Services** | Podman lab host for Nextcloud / Immich / Jellyfin |
+| **Services** | Podman on Lab + **Server edition** (`vm-server`) for Nextcloud / Immich / Jellyfin |
 | **AI** | Local Ollama lab (runtime up; model inference still coming) |
-| **Status** | M0–M10 eval · M11A aarch64 scripted E3 VERIFIED · Calamares/x86 UEFI/physical open |
+| **Status** | M11A aarch64 E3 VERIFIED · M11–M16 implemented with honest blockers (physical/Tailscale/phone) |
 
 ---
 
@@ -47,46 +47,36 @@ Verified in declared VM / lab environments. Honest evidence lives in [`docs/BUIL
 | **M8** Local AI | Ollama service up (no model pull yet) | Runtime |
 | **M9** Explore / dev | Astronomy, science, developer, knowledge, learning seeds | Eval |
 | **M10** Family-ready | Non-technical desktop profile + recovery docs | Eval / docs |
-| **M11A** | `sovereign-install` on ISO · UEFI clean-disk E3 (aarch64) · `#vm-dev-x86_64` eval | Scripted persist VERIFIED; Calamares NOT TESTED |
+| **M11A** | `sovereign-install` · UEFI clean-disk E3 (aarch64) | Scripted persist VERIFIED; Calamares NOT TESTED |
+| **M11B** | Hardware matrix + physical procedure | Matrix IMPLEMENTED; physical BLOCKED |
+| **M11C** | Checksums + MANIFEST + install docs | `releases/MANIFEST.md` |
+| **M12** | First-boot machine identity | Module + eval |
+| **M13** | `vm-server` persistent server edition | Config + eval (+ install smoke) |
+| **M14** | Tailscale private access module | Client IMPLEMENTED; auth BLOCKED |
+| **M15** | Mobile/desktop client guides | Docs; phone E2E BLOCKED |
+| **M16** | Remote desktop (xrdp / KRdp) | `#vm-dev-rdp` eval; interactive NOT VERIFIED |
 
 ### Editions (composable profiles)
 
-| Edition | Role |
-|---------|------|
-| **Personal** | Owner desktop — Plasma + explore/dev profiles |
-| **Family** | Simplified non-technical desktop |
-| **Server** | Home services host (lab today → persistent server in M13) |
+| Edition | Flake | Role |
+|---------|-------|------|
+| **Personal** | `#vm-dev` / `#vm-dev-x86_64` | Owner Plasma + explore/dev + optional RDP |
+| **Family** | `#vm-family` | Simplified non-technical desktop |
+| **Server** | `#vm-server` | Headless Nextcloud/Immich/Jellyfin + Tailscale |
 
 ---
 
-## Coming soon (V2 roadmap)
+## Install & operate (start here)
 
-The next wave turns the lab prototype into an **installable, multi-device personal OS**. Ordered work from the V2 epic:
+- Install: [`docs/INSTALL.md`](docs/INSTALL.md) · Calamares gap: [`docs/CALAMARES.md`](docs/CALAMARES.md)
+- First boot: [`docs/FIRST_BOOT.md`](docs/FIRST_BOOT.md)
+- Server: [`docs/SERVER.md`](docs/SERVER.md)
+- Tailscale / multi-device: [`docs/CONNECTIVITY.md`](docs/CONNECTIVITY.md) · Mobile: [`docs/MOBILE.md`](docs/MOBILE.md)
+- Remote desktop: [`docs/REMOTE_DESKTOP.md`](docs/REMOTE_DESKTOP.md)
+- Hardware / physical: [`docs/HARDWARE.md`](docs/HARDWARE.md) · [`docs/PHYSICAL_VALIDATION.md`](docs/PHYSICAL_VALIDATION.md)
+- Human-only leftovers: [`docs/HUMAN_ACTIONS.md`](docs/HUMAN_ACTIONS.md)
 
-### Install & ship
-
-| ID | Goal |
-|----|------|
-| **M11A** *(closing)* | Scripted E3 aarch64 VERIFIED; remaining: Calamares GUI evidence, optional x86_64 UEFI TCG smoke |
-| **M11B** | Physical laptop/PC pilot + honest hardware matrix |
-| **M11C** | Downloadable release artifacts, checksums, USB install docs (macOS / Windows / Linux) |
-
-### First boot & identity
-
-| ID | Goal |
-|----|------|
-| **M12** | First-boot flow, unique machine identity, profile selection, installed-system update & rollback |
-
-### Home server & access from any device
-
-| ID | Goal |
-|----|------|
-| **M13** | Persistent Sovereign Home Server (not a renamed lab VM) — storage, reboot survival, Nextcloud / Immich / Jellyfin |
-| **M14** | Tailscale enrollment, private endpoints, HTTPS, device revoke; independent client on another network |
-| **M15** | Real phone / tablet client workflows for family services |
-| **M16** | Optional remote desktop (attended vs unattended — decision pending) |
-
-### Depth & production
+### Depth & production (later)
 
 | ID | Goal |
 |----|------|
@@ -108,14 +98,18 @@ Requires **aarch64** or **x86_64** Linux with Nix + flakes enabled.
 ```bash
 # Evaluate / build system closures
 nix build .#vm-dev-toplevel          # Personal (aarch64)
-nix build .#vm-dev-x86_64            # Personal install target (x86_64) — M11A
+nix build .#vm-dev-x86_64            # Personal install target (x86_64)
+nix build .#vm-server-toplevel       # Server edition (M13)
+nix build .#vm-dev-rdp-toplevel      # Personal + xrdp (M16)
 
 # Live ISOs (when images are available on the builder)
 nix build .#vm-dev-iso               # aarch64 graphical live
 nix build .#vm-dev-iso-x86_64        # x86_64 graphical live
+nix build .#vm-server-iso            # Server live/recovery media
 ```
 
 Other configs: `vm-family`, `vm-lab`, `vm-oslab`, `vm-klab`, `vm-ai` (+ matching `*-iso` where defined).
+Install helper on live media: `sudo sovereign-install /mnt` (see `docs/INSTALL.md`).
 
 Status and verified commands: [`docs/ENVIRONMENT.md`](docs/ENVIRONMENT.md) · [`docs/BUILD_STATUS.md`](docs/BUILD_STATUS.md).
 

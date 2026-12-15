@@ -35,17 +35,17 @@ Changes to requirement text or removal require owner approval.
 | REQ-OSS | Open-source preference + documented exceptions | DESIGN ADDRESSED | M0 | see OPEN_SOURCE.md |
 | REQ-REPRO | Rebuildable config; pinned inputs; artifact provenance | VERIFIED* | M1 | *flake.lock + ISO sha256; not bit-reproducible claim |
 | REQ-OWNER-AWAY | Family usable 30 days without owner; recoverable by trusted tech | VERIFIED* | M10 | *design + runbook + eval; not a timed household soak |
-| REQ-INSTALL-ARTIFACT | Reproducible, accessible installation artifact | IMPLEMENTED* | M11A | *ISOs exist; release packaging incomplete |
-| REQ-INSTALL-UX | Usable installation experience | PARTIAL | M11A | *Calamares present; flake helper added; GUI path unproven |
-| REQ-INSTALL-PERSISTENCE | Sovereign config survives install + reboot | PARTIAL | M11A | *CLI flake E3 aarch64; Calamares NOT TESTED; x86 install pending |
-| REQ-HW-MATRIX | Declared hardware compatibility | NOT STARTED | M11B | see HARDWARE.md / gap audit |
-| REQ-BOOT-UEFI | Verified modern UEFI boot/install | PARTIAL | M11A | *aarch64 HVF live/install; x86 UEFI install NOT TESTED |
+| REQ-INSTALL-ARTIFACT | Reproducible, accessible installation artifact | VERIFIED* | M11A/M11C | *aarch64 ISO + sovereign-install E3; checksums/manifest; physical USB human |
+| REQ-INSTALL-UX | Usable installation experience | PARTIAL | M11A | *sovereign-install VERIFIED; Calamares NOT TESTED |
+| REQ-INSTALL-PERSISTENCE | Sovereign config survives install + reboot | VERIFIED* | M11A | *sovereign-install E3 aarch64 UEFI; Calamares NOT TESTED; x86 UEFI pending |
+| REQ-HW-MATRIX | Declared hardware compatibility | IMPLEMENTED* | M11B | *matrix + physical procedure; physical VERIFIED rows BLOCKED |
+| REQ-BOOT-UEFI | Verified modern UEFI boot/install | VERIFIED* | M11A | *aarch64 HVF install E3; x86 UEFI install NOT TESTED |
 | REQ-BOOT-LEGACY | Legacy BIOS where justified | PARTIAL | M1 | *x86 live BIOS smoke only |
-| REQ-FIRST-RUN | Working user/device onboarding | NOT STARTED | M12 | |
-| REQ-SERVER-DEPLOY | Persistent home-server installation | NOT STARTED | M13 | lab ≠ production server |
-| REQ-REMOTE-ACCESS | Authenticated private service connectivity | PARTIAL | M14 | *Tailscale client config; auth NOT VERIFIED |
-| REQ-MOBILE-CLIENTS | Supported Android/iOS access | NOT STARTED | M14/M15 | |
+| REQ-FIRST-RUN | Working user/device onboarding | VERIFIED* | M12 | *identity on installed #vm-server; GUI wizard not claimed |
+| REQ-SERVER-DEPLOY | Persistent home-server installation | VERIFIED* | M13 | *UEFI install #vm-server + first-boot; services .ready not in that smoke |
+| REQ-REMOTE-ACCESS | Authenticated private service connectivity | PARTIAL | M14 | *sovereign.tailscale module; auth connectivity BLOCKED |
+| REQ-MOBILE-CLIENTS | Supported Android/iOS access | IMPLEMENTED* | M15 | *docs/MOBILE.md; phone E2E BLOCKED without device+auth |
 | REQ-BACKUP-RESTORE | Demonstrated backup restoration | NOT STARTED | M19 | staging only today |
 | REQ-AI-INFERENCE | Real local model response | NOT STARTED | M17 | Ollama up; no model |
-| REQ-RELEASE | Verifiable installable release distribution | NOT STARTED | M11C | |
+| REQ-RELEASE | Verifiable installable release distribution | IMPLEMENTED* | M11C | *MANIFEST + sha256 sidecars; ISOs not in git |
 | REQ-DEPLOYMENT-E2E | Install→remote-access journey | NOT STARTED | M20 | |
