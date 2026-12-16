@@ -1,6 +1,6 @@
 # Build Status
 
-Updated: 2026-12-16 (M21 desktop apps)
+Updated: 2026-12-16 (M23 open-build updates)
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
@@ -37,8 +37,22 @@ Updated: 2026-12-16 (M21 desktop apps)
 | Component | Status | Evidence |
 |-----------|--------|----------|
 | SPEC-M21 Flatpak + Discover + LibreOffice + VSCodium + household essentials | VERIFIED (eval) | `tests/evidence/M21-desktop-apps-eval.md` |
-| OpenClaw on AI lab (docs only) | DESIGN ADDRESSED | `docs/AI.md`, `modules/profiles/ai.nix` |
 | Discover GUI / Flathub install E2E | NOT TESTED | needs GUI + network |
+
+## M22 desktop AI (permanent)
+
+| Component | Status | Evidence |
+|-----------|--------|----------|
+| SPEC-M22 Ollama on personal + family desktops | VERIFIED (eval) | `tests/evidence/M22-ai-desktop-eval.md` |
+| OpenClaw desktop docs (not packaged) | DESIGN ADDRESSED | `docs/AI.md`, `modules/profiles/ai.nix` |
+| ADR-007 amended (desktop default) | DESIGN ADDRESSED | `docs/adr/ADR-007-local-ai-runtime.md` |
+
+## M23 open-build updates
+
+| Component | Status | Evidence |
+|-----------|--------|----------|
+| SPEC-M23 channel = GitHub `main` + update helper + ship script + CI | IMPLEMENTED | `docs/UPDATES.md`, `scripts/ship-open-build.sh`, `.github/workflows/open-build.yml` |
+| Live rebuild smoke from `github:mads5/vk-family-os` | NOT TESTED | needs network rebuild on a machine |
 
 ## M11–M16 (V2 deployment)
 

@@ -10,7 +10,7 @@ REQ-APP-STORE, REQ-OFFICE, REQ-IDE, REQ-DESKTOP, REQ-FAMILY-UX, REQ-OWNER-UX, RE
 
 ## User outcome
 
-Family and owner desktops ship LibreOffice and VSCodium out of the box, and can install more apps via Plasma Discover (Flatpak/Flathub). OpenClaw remains documented only on the isolated AI lab (`vm-ai`), not on personal/family.
+Family and owner desktops ship LibreOffice and VSCodium out of the box, and can install more apps via Plasma Discover (Flatpak/Flathub). *(OpenClaw / desktop AI lab-only negatives superseded by SPEC-M22.)*
 
 ## Scope
 

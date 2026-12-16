@@ -6,6 +6,8 @@
     ../experience/family-help.nix
     ../experience/first-boot.nix
     ../services/tailscale-access.nix
+    ../services/open-build-updates.nix
+    ./ai.nix
   ];
 
   sovereign.firstBoot = {
@@ -13,6 +15,13 @@
     edition = "family";
     profile = "family";
   };
+
+  # Permanent local AI on every family desktop (SPEC-M22 / ADR-007 amended).
+  sovereign.ai.enable = true;
+
+  # Update helper for trusted tech; auto-upgrade stays off (REQ-OWNER-AWAY).
+  sovereign.updates.enable = true;
+  sovereign.updates.defaultAttr = "vm-family";
 
   sovereign.tailscale.enable = true;
 

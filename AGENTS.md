@@ -1,7 +1,7 @@
 # VK — Agent Instructions
 
 Personalized family Linux OS platform. Upstream foundation + owned configuration.
-**Display name:** VK (Private family OS). **Repo / flake codename:** `sovereign-home`.
+**Display name:** VK OS (private family OS). **Repo / flake codename:** `sovereign-home` (implementation engine: NixOS — not the product name).
 
 ## Product
 

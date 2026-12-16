@@ -7,7 +7,9 @@
     ../capabilities/registry.nix
     ../services/tailscale-access.nix
     ../services/remote-desktop.nix
+    ../services/open-build-updates.nix
     ./explore.nix
+    ./ai.nix
   ];
 
   sovereign.firstBoot = {
@@ -15,6 +17,13 @@
     edition = "personal";
     profile = "personal";
   };
+
+  # Permanent local AI on every personal desktop (SPEC-M22 / ADR-007 amended).
+  sovereign.ai.enable = true;
+
+  # Open-build updates from github:mads5/vk-family-os main (SPEC-M23).
+  sovereign.updates.enable = true;
+  sovereign.updates.defaultAttr = "vm-dev";
 
   # Desktop Tailscale optional — owner enrolls out-of-band (M14).
   sovereign.tailscale.enable = true;

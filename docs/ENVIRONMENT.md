@@ -13,7 +13,8 @@ Last inspected: 2026-12-15
 | Target workstation | Provisional VM `vm-dev` | aarch64-linux | First boot target. |
 | Family devices | UNKNOWN | UNKNOWN | Physical compatibility UNVERIFIED. |
 | Home server | NOT PROVISIONED | — | M6+ |
-| AI compute node | LAB ONLY | `vm-ai` / AI ISO (QEMU) | M8 — no dedicated HW yet |
+| Local AI (desktop) | EVERY DESKTOP | Ollama on personal/family (+ OrbStack `vk`) | M22 — persistent |
+| AI compute node (optional) | OPTIONAL | `vm-ai` / AI ISO (QEMU) | M8 — heavier/isolated experiments |
 
 ## Tooling on development host
 
@@ -40,5 +41,6 @@ Last inspected: 2026-12-15
 | Graphical desktop boot | Done — see GUI smoke evidence |
 | Installed-disk persistence smoke | Done — CLI nixos-install into qcow2 |
 | Create OrbStack NixOS guest from ISO | Not supported by `orb create`; use QEMU/UTM |
+| OrbStack machine `vk` + VK OS guest apps | Done — `scripts/orb-vk-install.sh` (LXC overlay; product name VK OS) |
 | Restart OrbStack this session | Done by owner in host Terminal (`orb status` → Running; Docker Server OK) |
 | Cursor agent → docker.sock | BLOCKED — permission denied from agent sandbox even when host OrbStack is Running |

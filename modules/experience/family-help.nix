@@ -27,12 +27,16 @@ let
 
     To install more apps (including games): open Discover.
 
+    Updates (trusted technician only — not automatic):
+      sudo vk-os-update
+      (channel: GitHub mads5/vk-family-os main — see docs/UPDATES.md)
+
     If something breaks after an update:
       1. Restart the computer.
-      2. At the boot menu, choose an older "NixOS" generation.
+      2. At the boot menu, choose an older VK OS generation.
       3. Ask a trusted technician (see docs/FAMILY.md + docs/RECOVERY.md).
 
-    This machine does not need the home cloud, Tailscale, or AI to work.
+    This machine does not need the home cloud or Tailscale to work.
     Do not store the only copy of important photos here until backups are verified.
 
     Synthetic / lab systems only until production restore is VERIFIED.

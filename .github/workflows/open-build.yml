@@ -1,0 +1,24 @@
+# Open-build channel health (SPEC-M23) — keeps main trustworthy for updates.
+name: open-build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  flake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DeterminateSystems/nix-installer-action@v16
+      - name: Flake show
+        run: nix --extra-experimental-features "nix-command flakes" flake show
+      - name: Eval open-build desktop gates
+        run: |
+          set -euo pipefail
+          nix --extra-experimental-features "nix-command flakes" eval .#nixosConfigurations.vm-dev.config.services.ollama.enable
+          nix --extra-experimental-features "nix-command flakes" eval .#nixosConfigurations.vm-family.config.services.ollama.enable
+          nix --extra-experimental-features "nix-command flakes" eval .#nixosConfigurations.vm-dev.config.sovereign.updates.enable
+          nix --extra-experimental-features "nix-command flakes" eval .#nixosConfigurations.vm-family.config.sovereign.updates.enable

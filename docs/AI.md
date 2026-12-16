@@ -1,38 +1,38 @@
-# Local AI lab (M8)
+# Local AI (M8 → M22 desktop)
 
-Private local LLM runtime for experiments. **Not** required for the personal desktop (REQ-INDEPENDENCE). Runtime: **Ollama** (ADR-007).
+Private local LLM runtime for every VK OS desktop. Runtime: **Ollama** (ADR-007, amended SPEC-M22).
 
 ## Rules
 
-- Use `nixosConfigurations.vm-ai` / AI live ISO only until a promote SPEC exists.
-- Do **not** import `modules/profiles/ai.nix` into `personal` or `family` by default.
-- No API keys or family data in git; synthetic prompts only in lab.
-- Model weights are often open-weight ≠ OSI open-source — classify before family use (`docs/OPEN_SOURCE.md`).
+- **Personal and family** profiles enable `sovereign.ai` by default (persistent — not disposable).
+- Optional dedicated host: `nixosConfigurations.vm-ai` / AI live ISO for heavier isolated experiments.
+- No API keys or family data in git; synthetic prompts only in automated tests.
+- Model weights are often open-weight ≠ OSI open-source — classify before relying on them (`docs/OPEN_SOURCE.md`).
+- Stopping Ollama must not break Plasma / ordinary desktop use (REQ-INDEPENDENCE).
 
-## Workflow
+## Workflow (any desktop)
 
-1. Evaluate / boot AI lab (`vm-ai` or `./scripts/build-ai-iso.sh` + `./scripts/qemu-ai-smoke.sh`).
-2. Confirm Ollama: `systemctl status ollama`, `curl -s http://127.0.0.1:11434/api/tags`.
-3. **Manually** pull a small model when desired, e.g. `ollama pull tinyllama` (not part of automated smoke).
-4. Try synthetic prompts; discard lab disk when done.
-5. Promote only via deliberate profile change + SPEC + evidence.
+1. Confirm Ollama: `systemctl status ollama`, `curl -s http://127.0.0.1:11434/api/tags`.
+2. **Manually** pull a small model when desired, e.g. `ollama pull tinyllama` (not part of automated smoke).
+3. Try prompts; models persist under the Ollama service account home.
+4. Optional: install OpenClaw from upstream on this same desktop (see below).
 
-Models live in the Ollama service account home (NixOS module default). Optional notes staging: `/var/lib/sovereign-home/ai/notes`.
+On-disk help: `/etc/sovereign-home/ai-README.txt`.
 
-## OpenClaw (lab only — REQ-OPENCLAW-LAB)
+## OpenClaw (optional — REQ-OPENCLAW-DESKTOP)
 
-OpenClaw is an optional **personal AI agent** experiment. It is **not** packaged into VK desktop editions and must **not** be installed on personal/family machines by default.
+OpenClaw is an optional **personal AI agent**. It is **not** packaged into the NixOS image yet (no first-class nixpkgs module).
 
-- Stay on disposable **`vm-ai`** (or an isolated Lab VM).
-- Follow **upstream** install docs (e.g. https://openclaw.ai / project README). Prefer Lab discover→isolate (`docs/LAB.md`).
-- Do **not** commit API keys, chat tokens, or family data. Synthetic prompts only.
-- OpenClaw is **not** in nixpkgs as a first-class VK module today — owner-run install on the lab host; wipe the lab disk when finished.
-- Promoting OpenClaw onto a desktop profile requires a new SPEC + ADR reconsideration of ADR-007.
+- Install on **any** VK desktop (personal, family, or OrbStack `vk`) using upstream docs (e.g. https://openclaw.ai / project README).
+- Do **not** commit API keys, chat tokens, or family data.
+- Prefer synthetic prompts for experiments until you trust the setup.
 
-## Commands
+## Dedicated `vm-ai` (optional)
+
+Still available for disposable or heavy lab disks. Not required for desktop AI after M22.
 
 ```bash
-# Eval
+# Eval dedicated AI node
 docker run --rm -v "$PWD:/work" -v sovereign-nix:/nix -w /work nixos/nix \
   nix --extra-experimental-features "nix-command flakes" build .#vm-ai-toplevel --option sandbox false
 
@@ -43,4 +43,4 @@ docker run --rm -v "$PWD:/work" -v sovereign-nix:/nix -w /work nixos/nix \
 
 ## Recovery
 
-Stop/disable `ollama`. Wipe `/var/lib/sovereign-home/ai/` on disposable lab disks. Desktop remains usable without AI.
+Stop/disable `ollama` if needed. Desktop remains usable. Clear models under the Ollama service home when you want a clean slate.

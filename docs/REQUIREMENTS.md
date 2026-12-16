@@ -9,14 +9,15 @@ Changes to requirement text or removal require owner approval.
 | REQ-OS-BOOT | Personalized bootable Linux OS with reproducible install artifact | VERIFIED* | M1 | *aarch64 QEMU HVF + x86_64 QEMU TCG; physical HW unverified |
 | REQ-DESKTOP | Native Linux desktop experience | VERIFIED* | M1–M2 | *Plasma Wayland session in headless QEMU |
 | REQ-PROFILES | Composable user/device profiles | IMPLEMENTED | M1–M2 | `personal` + `family` (`vm-family`); others deferred |
-| REQ-UPDATES | Controlled updates + recovery/rollback path | VERIFIED* | M1/M10 | *generations + family configurationLimit; runbook; eval smoke |
+| REQ-UPDATES | Controlled updates + recovery/rollback path | VERIFIED* | M1/M10/M23 | *generations + family configurationLimit; open-build channel = GitHub main (SPEC-M23) |
+| REQ-OPEN-BUILD-UPDATES | Improvements on main available as updates to open builds | IMPLEMENTED | M23 | *docs/UPDATES.md + vk-os-update + ship-open-build.sh + CI; must push main |
 | REQ-KERNEL-PROD | Upstream-supported production kernel, zero mystery patches | DESIGN ADDRESSED | M1 | ADR-003 |
 | REQ-KERNEL-LAB | Isolated kernel engineering lab | IMPLEMENTED* | M5 | *vm-klab live ISO runtime VERIFIED; production patches **0** |
 | REQ-NEXTCLOUD | Nextcloud private family cloud | IMPLEMENTED* | M7 | *lab Podman on disk-backed lab; gated; runtime VERIFIED |
 | REQ-IMMICH | Immich family photos/videos; never sole copy | IMPLEMENTED* | M7 | *official compose images; synthetic only; runtime VERIFIED |
 | REQ-JELLYFIN | Jellyfin private media | IMPLEMENTED* | M7 | *lab Podman; gated; runtime VERIFIED |
 | REQ-TAILSCALE | Tailscale private networking | IMPLEMENTED* | M6 | *client on `vm-lab`; auth out-of-band (no secrets in git) |
-| REQ-AI-LOCAL | Local LLMs / private assistants | IMPLEMENTED* | M8 | *Ollama on `vm-ai` lab; not on personal desktop; runtime VERIFIED (no model pull) |
+| REQ-AI-LOCAL | Local LLMs / private assistants | IMPLEMENTED* | M8/M22 | *Ollama on personal + family desktops (SPEC-M22); optional `vm-ai`; runtime path from M8; no model pull in smoke |
 | REQ-SPACE | Astronomy/space exploration tools | VERIFIED* | M9 | *stellarium on personal/explore; eval smoke |
 | REQ-SCIENCE | Scientific apps/simulations | VERIFIED* | M9 | *gnuplot + units lean helpers; not full sim stack |
 | REQ-DEV | Software development + side projects | VERIFIED* | M9 | *developer profile on personal/explore; eval smoke |
@@ -52,7 +53,8 @@ Changes to requirement text or removal require owner approval.
 | REQ-APP-STORE | Family-facing Linux app store (Plasma Discover + Flatpak/Flathub) | VERIFIED* | M21 | *eval; Discover GUI / Flatpak install not automated |
 | REQ-OFFICE | Office suite for documents/spreadsheets/presentations | VERIFIED* | M21 | *libreoffice-fresh; eval closure |
 | REQ-IDE | Code editor / IDE for owner and family desktop | VERIFIED* | M21 | *vscodium; eval closure |
-| REQ-OPENCLAW-LAB | Optional OpenClaw personal agent on AI lab only | DESIGN ADDRESSED | M21 | *documented on vm-ai; not on personal/family |
+| REQ-OPENCLAW-LAB | Optional OpenClaw personal agent on AI lab only | SUPERSEDED | M21 | *replaced by REQ-OPENCLAW-DESKTOP (SPEC-M22) — ID retained, do not delete |
+| REQ-OPENCLAW-DESKTOP | Optional OpenClaw agent installable on every desktop | DESIGN ADDRESSED | M22 | *documented for personal/family/OrbStack; not packaged in image yet |
 | REQ-MAIL | Email client for family/owner desktop | VERIFIED* | M21 | *thunderbird; eval |
 | REQ-CHAT | Chat / messaging client | VERIFIED* | M21 | *element-desktop; eval |
 | REQ-VIDEO-PLAYER | Video playback | VERIFIED* | M21 | *vlc; eval |

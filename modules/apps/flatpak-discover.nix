@@ -41,6 +41,6 @@
     Do not enable PackageKit for Discover on NixOS.
     System rebuilds remain via the flake; Flatpak apps are complementary.
 
-    OpenClaw and local LLM experiments belong on the AI lab (vm-ai), not here.
+    Local AI (Ollama) is enabled on desktop profiles (SPEC-M22). OpenClaw is optional upstream install — see docs/AI.md.
   '';
 }

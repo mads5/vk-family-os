@@ -2,10 +2,10 @@
   <img src="branding/assets/logo-mark-256.png" alt="VK" width="128" height="128" />
 </p>
 
-<h1 align="center">VK</h1>
+<h1 align="center">VK OS</h1>
 
 <p align="center">
-  <strong>VK Family OS</strong> — private personalized Linux for the home<br/>
+  <strong>Private family OS</strong> — personalized Linux for the home<br/>
   Install it. Boot it. Use it. Connect to it. Recover it.
 </p>
 
@@ -26,7 +26,7 @@
 
 ## Why VK
 
-Most “home cloud” projects stop at containers. **VK** is the **operating system underneath**: a rebuildable NixOS product you can install on a machine, personalize for your family, and grow into a private stack — with honest evidence at every step.
+Most “home cloud” projects stop at containers. **VK OS** is the **operating system underneath**: a rebuildable private Linux OS you can install on a machine, personalize for your family, and grow into a private stack — with honest evidence at every step.
 
 | Principle | What it means |
 |-----------|----------------|
@@ -51,7 +51,7 @@ Most “home cloud” projects stop at containers. **VK** is the **operating sys
 
 | Layer | Choice |
 |-------|--------|
-| Foundation | [NixOS](docs/adr/ADR-001-base-os.md) flake monorepo |
+| Foundation | VK OS product on a [NixOS](docs/adr/ADR-001-base-os.md) engine (flake monorepo) |
 | Desktop | [KDE Plasma](docs/adr/ADR-002-desktop.md) on Wayland |
 | Apps | Office, IDE, mail, chat, VLC, maps, passwords, printing; [Discover + Flatpak](docs/adr/ADR-009-flatpak-discover.md) for more (games not preinstalled) |
 | Branding | Plymouth splash · SDDM login · Plasma wallpaper ([`branding/`](branding/)) |
@@ -91,6 +91,8 @@ releases/sovereign-home-m1-x86_64.iso    # most PCs
 ```
 
 Checksums: [`releases/MANIFEST.md`](releases/MANIFEST.md).
+
+**Updates:** improvements pushed to GitHub `main` are the open-build channel — see [`docs/UPDATES.md`](docs/UPDATES.md) (`sudo vk-os-update` on installed systems).
 
 **Option B — build on a Linux machine with Nix**
 

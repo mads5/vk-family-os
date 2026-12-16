@@ -238,9 +238,7 @@ EOF
   wallpaperImage = "${vkWallpaper}/share/wallpapers/VK/contents/images/3840x2160.png";
 in
 {
-  # Display name for os-release / About (repo codename remains sovereign-home).
-  system.nixos.distroId = lib.mkOverride 500 "vk";
-  system.nixos.distroName = lib.mkOverride 500 "VK";
+  imports = [ ./branding-identity.nix ];
 
   boot.plymouth = {
     enable = true;
@@ -266,19 +264,13 @@ in
 
   environment.pathsToLink = [ "/share/wallpapers" ];
 
-  environment.etc."sovereign-home/BRAND.txt".text = ''
-    Display name: VK
-    Tagline: Private family OS
-    Repo / flake codename: sovereign-home
-    Surfaces: Plymouth splash, SDDM login, Plasma wallpaper
-  '';
-
-  environment.etc."xdg/kcm-about-distrorc".text = ''
+  # Desktop About panel — same identity as branding-identity, plus logo asset.
+  environment.etc."xdg/kcm-about-distrorc".text = lib.mkForce ''
     [General]
-    Name=VK
+    Name=VK OS
     Version=${config.system.nixos.release}
     LogoPath=${brandAssets}/logo-mark-256.png
-    Website=
+    Website=https://github.com/mads5/vk-family-os
     Variant=Private family OS
   '';
 

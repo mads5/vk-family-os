@@ -27,7 +27,7 @@ M2 experience helpers live under `modules/experience/` (workspace dirs + desktop
 
 ## Desktop apps (M21)
 
-Plasma desktops enable **Flatpak + Flathub** and **Discover** as the family app store (ADR-009). Core productivity and household apps (LibreOffice, VSCodium, Thunderbird, VLC, Element, KeePassXC, maps, camera, printing, …) are preinstalled from nixpkgs; **games are not**. OpenClaw stays on the AI lab only (`docs/AI.md`).
+Plasma desktops enable **Flatpak + Flathub** and **Discover** as the family app store (ADR-009). Core productivity and household apps (LibreOffice, VSCodium, Thunderbird, VLC, Element, KeePassXC, maps, camera, printing, …) are preinstalled from nixpkgs; **games are not**. Local AI (Ollama) is on every desktop (SPEC-M22); OpenClaw is optional upstream install (`docs/AI.md`).
 
 ## Kernel
 
@@ -50,7 +50,7 @@ Podman on disposable **`vm-lab`** (ADR-006) and persistent **`vm-server`** (ADR-
 
 ## Local AI (M8)
 
-Ollama via NixOS `services.ollama` on disposable **`vm-ai`** (ADR-007). Localhost only. Personal/family profiles do not import `profiles/ai.nix`. Model pulls are manual; weights often open-weight ≠ OSI (see `docs/AI.md`).
+Ollama via NixOS `services.ollama` on **every desktop** (`personal` + `family`; ADR-007 amended SPEC-M22). Localhost only. Optional dedicated **`vm-ai`** for heavier experiments. Model pulls are manual; weights often open-weight ≠ OSI (see `docs/AI.md`). OpenClaw is optional upstream install on desktop (not packaged yet).
 
 ## Family-ready (M10)
 

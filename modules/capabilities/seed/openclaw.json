@@ -1,0 +1,10 @@
+{
+  "id": "openclaw",
+  "name": "OpenClaw (optional agent)",
+  "provider": "openclaw",
+  "integrationLevel": 0,
+  "launch": { "kind": "exec", "argv": ["xdg-open", "https://openclaw.ai"] },
+  "availability": { "kind": "file", "path": "/etc/sovereign-home/ai-README.txt" },
+  "dataOwner": "household",
+  "lifecycle": "desktop-optional"
+}

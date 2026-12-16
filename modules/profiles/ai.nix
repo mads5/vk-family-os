@@ -10,24 +10,24 @@ let
 in
 {
   options.sovereign.ai = {
-    enable = lib.mkEnableOption "Sovereign Home M8 local AI lab (Ollama); not for personal/family by default";
+    enable = lib.mkEnableOption "VK OS local AI (Ollama) on this machine";
 
     dataRoot = lib.mkOption {
       type = lib.types.str;
       default = "/var/lib/sovereign-home/ai";
-      description = "Lab AI data root (models/cache). Synthetic / owner-chosen weights only.";
+      description = "AI data root (notes staging). Ollama models use the service account home by default.";
     };
   };
 
   config = lib.mkIf cfg.enable {
-    # Optional owner staging area (docs); Ollama service uses its module home/models
+    # Optional staging area (docs); Ollama service uses its module home/models
     # so the dynamic ollama user can write (root-owned custom paths fail at serve).
     systemd.tmpfiles.rules = [
       "d ${dataRoot} 0755 root root -"
       "d ${dataRoot}/notes 0755 root root -"
     ];
 
-    # Upstream NixOS Ollama (ADR-007). Localhost only — Tailscale/SSH later if needed.
+    # Upstream NixOS Ollama (ADR-007 / SPEC-M22). Localhost only.
     services.ollama = {
       enable = true;
       host = "127.0.0.1";
@@ -44,18 +44,26 @@ in
     programs.zsh.enable = true;
 
     environment.etc."sovereign-home/ai-README.txt".text = ''
-      Local AI lab (M8) — Ollama on 127.0.0.1:11434
-      Models: service default under Ollama home (manual pull; not in automated smoke)
-      Notes staging: ${dataRoot}/notes (synthetic only)
-      Desktop independence: personal/family profiles must NOT import this module.
-      See docs/AI.md and ADR-007. Synthetic prompts only; no family data.
+      VK OS — Local AI (persistent desktop)
+      =====================================
 
-      OpenClaw (optional, lab only — REQ-OPENCLAW-LAB)
-      ------------------------------------------------
-      Not packaged in this OS image. Install only on this disposable AI lab host
-      using upstream docs (openclaw.ai / project README). No API keys in git.
-      Prefer docs/LAB.md discover→isolate. Wipe this lab disk when finished.
-      Do NOT install OpenClaw on personal or family desktops without a new SPEC.
+      Ollama listens on 127.0.0.1:11434
+      Check:  systemctl status ollama
+              curl -s http://127.0.0.1:11434/api/tags
+      Models: pull manually, e.g.  ollama pull tinyllama
+              (not downloaded automatically)
+
+      Notes staging: ${dataRoot}/notes (synthetic / owner-chosen only)
+      Docs: docs/AI.md and ADR-007 (amended SPEC-M22).
+
+      Independence: if Ollama is stopped, the desktop still works.
+
+      OpenClaw (optional personal agent — REQ-OPENCLAW-DESKTOP)
+      ---------------------------------------------------------
+      Not packaged in this OS image yet. Install from upstream on this
+      desktop when you want it (https://openclaw.ai / project README).
+      No API keys in git. Prefer synthetic prompts for experiments.
+      See docs/AI.md.
     '';
   };
 }
