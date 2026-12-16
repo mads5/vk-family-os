@@ -1,0 +1,10 @@
+{
+  "id": "thunderbird",
+  "name": "Thunderbird",
+  "provider": "mozilla",
+  "integrationLevel": 0,
+  "launch": { "kind": "desktop", "desktopId": "thunderbird.desktop" },
+  "availability": { "kind": "desktop", "desktopId": "thunderbird.desktop" },
+  "dataOwner": "user",
+  "lifecycle": "system"
+}

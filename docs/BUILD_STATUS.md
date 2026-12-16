@@ -1,6 +1,6 @@
 # Build Status
 
-Updated: 2026-12-16 (VK branding)
+Updated: 2026-12-16 (M21 desktop apps)
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
@@ -31,6 +31,14 @@ Updated: 2026-12-16 (VK branding)
 | Component | Status | Evidence |
 |-----------|--------|----------|
 | VK display name + Plymouth/SDDM/wallpaper module | VERIFIED (eval) | `tests/evidence/VK-branding-eval.md` |
+
+## M21 desktop apps
+
+| Component | Status | Evidence |
+|-----------|--------|----------|
+| SPEC-M21 Flatpak + Discover + LibreOffice + VSCodium + household essentials | VERIFIED (eval) | `tests/evidence/M21-desktop-apps-eval.md` |
+| OpenClaw on AI lab (docs only) | DESIGN ADDRESSED | `docs/AI.md`, `modules/profiles/ai.nix` |
+| Discover GUI / Flathub install E2E | NOT TESTED | needs GUI + network |
 
 ## M11–M16 (V2 deployment)
 

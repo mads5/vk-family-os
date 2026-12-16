@@ -1,0 +1,10 @@
+{
+  "id": "discover",
+  "name": "Discover",
+  "provider": "kde",
+  "integrationLevel": 0,
+  "launch": { "kind": "desktop", "desktopId": "org.kde.discover.desktop" },
+  "availability": { "kind": "desktop", "desktopId": "org.kde.discover.desktop" },
+  "dataOwner": "system",
+  "lifecycle": "system"
+}

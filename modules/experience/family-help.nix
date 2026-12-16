@@ -8,11 +8,24 @@ let
       Files, Photos, Media, Documents, Learning, Help
 
     Common apps:
-      Firefox  — web
-      Dolphin  — files
-      Gwenview — photos
-      Elisa    — music / media
-      Okular   — PDFs / documents
+      Firefox      — web
+      Thunderbird  — email / calendar / contacts
+      LibreOffice  — documents / spreadsheets / presentations
+      VLC          — videos
+      Element      — chat (Matrix)
+      Jitsi Meet   — video calls
+      KeePassXC    — passwords
+      Organic Maps — maps (offline-friendly)
+      Kamoso       — webcam
+      VSCodium     — code editor
+      Discover     — install more apps (Flatpak / Flathub)
+      Dolphin      — files
+      Gwenview     — photos
+      Elisa        — music
+      Okular       — PDFs
+      Printers     — System Settings / Print Settings
+
+    To install more apps (including games): open Discover.
 
     If something breaks after an update:
       1. Restart the computer.

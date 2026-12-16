@@ -53,6 +53,7 @@ Most “home cloud” projects stop at containers. **VK** is the **operating sys
 |-------|--------|
 | Foundation | [NixOS](docs/adr/ADR-001-base-os.md) flake monorepo |
 | Desktop | [KDE Plasma](docs/adr/ADR-002-desktop.md) on Wayland |
+| Apps | Office, IDE, mail, chat, VLC, maps, passwords, printing; [Discover + Flatpak](docs/adr/ADR-009-flatpak-discover.md) for more (games not preinstalled) |
 | Branding | Plymouth splash · SDDM login · Plasma wallpaper ([`branding/`](branding/)) |
 | Kernel | Upstream NixOS kernel — **0** production patches ([ADR-003](docs/adr/ADR-003-kernel.md)) |
 | Home services | Podman: Nextcloud · Immich · Jellyfin (Server / Lab editions) |

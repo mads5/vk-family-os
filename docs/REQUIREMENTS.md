@@ -49,3 +49,16 @@ Changes to requirement text or removal require owner approval.
 | REQ-AI-INFERENCE | Real local model response | NOT STARTED | M17 | Ollama up; no model |
 | REQ-RELEASE | Verifiable installable release distribution | IMPLEMENTED* | M11C | *MANIFEST + sha256 sidecars; ISOs not in git |
 | REQ-DEPLOYMENT-E2E | Install→remote-access journey | NOT STARTED | M20 | |
+| REQ-APP-STORE | Family-facing Linux app store (Plasma Discover + Flatpak/Flathub) | VERIFIED* | M21 | *eval; Discover GUI / Flatpak install not automated |
+| REQ-OFFICE | Office suite for documents/spreadsheets/presentations | VERIFIED* | M21 | *libreoffice-fresh; eval closure |
+| REQ-IDE | Code editor / IDE for owner and family desktop | VERIFIED* | M21 | *vscodium; eval closure |
+| REQ-OPENCLAW-LAB | Optional OpenClaw personal agent on AI lab only | DESIGN ADDRESSED | M21 | *documented on vm-ai; not on personal/family |
+| REQ-MAIL | Email client for family/owner desktop | VERIFIED* | M21 | *thunderbird; eval |
+| REQ-CHAT | Chat / messaging client | VERIFIED* | M21 | *element-desktop; eval |
+| REQ-VIDEO-PLAYER | Video playback | VERIFIED* | M21 | *vlc; eval |
+| REQ-VIDEO-CALLS | Video calling | VERIFIED* | M21 | *Jitsi Firefox launcher + Element calls; eval |
+| REQ-PASSWORDS | Local password manager | VERIFIED* | M21 | *keepassxc; eval |
+| REQ-MAPS | Maps / navigation | VERIFIED* | M21 | *organicmaps (OMaps); eval |
+| REQ-CAMERA | Webcam / camera app | VERIFIED* | M21 | *kamoso; eval |
+| REQ-PRINTING | Printing stack | VERIFIED* | M21 | *CUPS + gutenprint; eval |
+| REQ-PIM | Calendar / contacts | VERIFIED* | M21 | *thunderbird + merkuro; eval |

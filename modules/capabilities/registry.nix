@@ -24,4 +24,11 @@ in
   environment.etc."sovereign-home/capabilities/stellarium.json".source = seedDir + "/stellarium.json";
   environment.etc."sovereign-home/capabilities/ghostwriter.json".source = seedDir + "/ghostwriter.json";
   environment.etc."sovereign-home/capabilities/anki.json".source = seedDir + "/anki.json";
+  environment.etc."sovereign-home/capabilities/libreoffice.json".source = seedDir + "/libreoffice.json";
+  environment.etc."sovereign-home/capabilities/vscodium.json".source = seedDir + "/vscodium.json";
+  environment.etc."sovereign-home/capabilities/discover.json".source = seedDir + "/discover.json";
+  environment.etc."sovereign-home/capabilities/thunderbird.json".source = seedDir + "/thunderbird.json";
+  environment.etc."sovereign-home/capabilities/vlc.json".source = seedDir + "/vlc.json";
+  environment.etc."sovereign-home/capabilities/element.json".source = seedDir + "/element.json";
+  environment.etc."sovereign-home/capabilities/keepassxc.json".source = seedDir + "/keepassxc.json";
 }

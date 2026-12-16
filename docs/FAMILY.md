@@ -8,10 +8,21 @@ Simple Plasma experience for non-technical family members on `vm-family`. Indepe
 |------|------------|
 | Home | `~/SovereignHome/` (Files, Photos, Media, Documents, Learning, Help) |
 | Browser | Firefox |
+| Email / calendar / contacts | Thunderbird (+ Merkuro) |
+| Office | LibreOffice |
+| Video | VLC |
+| Music | Elisa |
+| Chat | Element |
+| Video calls | Jitsi Meet |
+| Passwords | KeePassXC |
+| Maps | Organic Maps |
+| Webcam | Kamoso |
+| Printing | CUPS + Print Settings |
+| Editor / IDE | VSCodium |
+| App store | Plasma Discover (Flatpak / Flathub); games not preinstalled |
 | Files | Dolphin |
 | Photos | Gwenview |
-| Media | Elisa |
-| Documents | Okular |
+| Documents | Okular (+ LibreOffice for editing) |
 | Offline help | `~/SovereignHome/Help/FAMILY-HELP.txt` (also under `/etc/sovereign-home/`) |
 
 No Lab / Kernel / Infrastructure folders. No wheel (admin) for the `family` user.

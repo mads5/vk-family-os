@@ -1,6 +1,10 @@
 { pkgs, ... }:
 {
-  imports = [ ./branding.nix ];
+  imports = [
+    ./branding.nix
+    ./apps/flatpak-discover.nix
+    ./apps/household-essentials.nix
+  ];
 
   services.xserver.enable = true;
   services.displayManager.sddm.enable = true;
@@ -15,13 +19,15 @@
     pulse.enable = true;
   };
 
+  # REQ-OFFICE / REQ-IDE — preinstalled via nixpkgs (ADR-009). Discover covers the rest.
   environment.systemPackages = with pkgs; [
     firefox
+    libreoffice-fresh
+    vscodium
     kdePackages.konsole
     kdePackages.dolphin
     kdePackages.spectacle
   ];
 
-  # Printing optional later; keep M1 lean
-  services.printing.enable = false;
+  # Printing enabled via apps/household-essentials.nix (REQ-PRINTING).
 }

@@ -49,6 +49,13 @@ in
       Notes staging: ${dataRoot}/notes (synthetic only)
       Desktop independence: personal/family profiles must NOT import this module.
       See docs/AI.md and ADR-007. Synthetic prompts only; no family data.
+
+      OpenClaw (optional, lab only — REQ-OPENCLAW-LAB)
+      ------------------------------------------------
+      Not packaged in this OS image. Install only on this disposable AI lab host
+      using upstream docs (openclaw.ai / project README). No API keys in git.
+      Prefer docs/LAB.md discover→isolate. Wipe this lab disk when finished.
+      Do NOT install OpenClaw on personal or family desktops without a new SPEC.
     '';
   };
 }

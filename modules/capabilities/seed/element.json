@@ -1,0 +1,10 @@
+{
+  "id": "element",
+  "name": "Element",
+  "provider": "element",
+  "integrationLevel": 0,
+  "launch": { "kind": "desktop", "desktopId": "element-desktop.desktop" },
+  "availability": { "kind": "desktop", "desktopId": "element-desktop.desktop" },
+  "dataOwner": "user",
+  "lifecycle": "system"
+}

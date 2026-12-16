@@ -1,0 +1,10 @@
+{
+  "id": "keepassxc",
+  "name": "KeePassXC",
+  "provider": "keepassxc",
+  "integrationLevel": 0,
+  "launch": { "kind": "desktop", "desktopId": "org.keepassxc.KeePassXC.desktop" },
+  "availability": { "kind": "desktop", "desktopId": "org.keepassxc.KeePassXC.desktop" },
+  "dataOwner": "user",
+  "lifecycle": "system"
+}

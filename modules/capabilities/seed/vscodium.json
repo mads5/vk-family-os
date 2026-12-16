@@ -1,0 +1,10 @@
+{
+  "id": "vscodium",
+  "name": "VSCodium",
+  "provider": "vscodium",
+  "integrationLevel": 0,
+  "launch": { "kind": "desktop", "desktopId": "codium.desktop" },
+  "availability": { "kind": "desktop", "desktopId": "codium.desktop" },
+  "dataOwner": "user",
+  "lifecycle": "system"
+}

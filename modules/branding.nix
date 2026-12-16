@@ -251,10 +251,10 @@ in
   services.displayManager.sddm = {
     theme = "vk";
     # Qt Quick Controls needed by the custom greeter QML.
+    # Qt 6 folds Quick Controls into the base stack (no qt6.qtquickcontrols2 attr).
     extraPackages = [
       vkSddm
       pkgs.kdePackages.qt5compat
-      pkgs.qt6.qtquickcontrols2
     ];
   };
 

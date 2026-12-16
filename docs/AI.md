@@ -19,6 +19,16 @@ Private local LLM runtime for experiments. **Not** required for the personal des
 
 Models live in the Ollama service account home (NixOS module default). Optional notes staging: `/var/lib/sovereign-home/ai/notes`.
 
+## OpenClaw (lab only — REQ-OPENCLAW-LAB)
+
+OpenClaw is an optional **personal AI agent** experiment. It is **not** packaged into VK desktop editions and must **not** be installed on personal/family machines by default.
+
+- Stay on disposable **`vm-ai`** (or an isolated Lab VM).
+- Follow **upstream** install docs (e.g. https://openclaw.ai / project README). Prefer Lab discover→isolate (`docs/LAB.md`).
+- Do **not** commit API keys, chat tokens, or family data. Synthetic prompts only.
+- OpenClaw is **not** in nixpkgs as a first-class VK module today — owner-run install on the lab host; wipe the lab disk when finished.
+- Promoting OpenClaw onto a desktop profile requires a new SPEC + ADR reconsideration of ADR-007.
+
 ## Commands
 
 ```bash

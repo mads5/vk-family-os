@@ -25,6 +25,10 @@ Composable NixOS modules under `modules/` and `modules/profiles/`:
 
 M2 experience helpers live under `modules/experience/` (workspace dirs + desktop entries). Prefer XDG/Plasma upstream mechanisms; no custom desktop shell.
 
+## Desktop apps (M21)
+
+Plasma desktops enable **Flatpak + Flathub** and **Discover** as the family app store (ADR-009). Core productivity and household apps (LibreOffice, VSCodium, Thunderbird, VLC, Element, KeePassXC, maps, camera, printing, …) are preinstalled from nixpkgs; **games are not**. OpenClaw stays on the AI lab only (`docs/AI.md`).
+
 ## Kernel
 
 Production: distribution kernel, **zero** patches (`ADR-003`).

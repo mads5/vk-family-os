@@ -74,6 +74,12 @@ in
     kickoffFavorites = [
       "sovereign-family-home.desktop"
       "firefox.desktop"
+      "thunderbird.desktop"
+      "libreoffice-startcenter.desktop"
+      "vlc.desktop"
+      "element-desktop.desktop"
+      "org.keepassxc.KeePassXC.desktop"
+      "org.kde.discover.desktop"
       "org.kde.dolphin.desktop"
       "org.kde.gwenview.desktop"
       "org.kde.elisa.desktop"
