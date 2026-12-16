@@ -1,345 +1,0 @@
-UEFI firmware (version edk2-stable202408-prebuilt.qemu.org built at 16:28:50 on Sep 12 2024)
-ArmTrngLib could not be correctly initialized.
-Error: Image at 001BFDB6000 start failed: 00000001
-Error: Image at 001BFD6D000 start failed: Not Found
-Error: Image at 001BFCBA000 start failed: Unsupported
-Error: Image at 001BFC3F000 start failed: Not Found
-Error: Image at 001BFB65000 start failed: Aborted
-Tpm2SubmitCommand - Tcg2 - Not Found
-Tpm2GetCapabilityPcrs fail!
-Tpm2SubmitCommand - Tcg2 - Not Found
-Image type X64 can't be loaded on AARCH64 UEFI system.
-[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01HBdsDxe: loading Boot0001 "UEFI Misc Device" from PciRoot(0x0)/Pci(0x3,0x0)
-BdsDxe: starting Boot0001 "UEFI Misc Device" from PciRoot(0x0)/Pci(0x3,0x0)
-[0m[30m[40m[2J[01;01H[0m[37m[40m
-Loading graphical boot menu...
-
-Press 't' to use the text boot menu on this console...
-
-[    0.033892] PCI: OF: of_root node is NULL, cannot create PCI host bridge node
-P+q6E616D65\[18t7[32766;32766H[6n8[!p]104\[0m[?7h[1G[0J[0;1;39mBooting initrd of [0m[0;38;2;126;186;228mNixOS 26.11 (Zokor) (Initrd)[0m[0;1;39m.[0m
-]3008;start=d7608383703e4a008c2517537238c500;user=root;hostname=sovereign-live;machineid=4af48cdb9494427da04924a8256962bd;bootid=d6519f24da6244b1aa782cad51db53d8;pid=1;pidfdid=2;comm=systemd;type=boot\[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/modprobe[0m.
-         Expecting device [0;1;39m/dev/disk/by-label/SOVEREIGN_HOME[0m...
-[[0;32m  OK  [0m] Reached target [0;1;39mInitrd Root Device[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSlice Units[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSwaps[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mTimer Units[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mD-Bus System Message Bus Socket[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mJournal Socket (/dev/log)[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mJournal Sockets[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mudev Kernel Socket[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mudev Varlink Socket[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSocket Units[0m.
-         Starting [0;1;39mCreate List of Static Device Nodes[0m...
-         Mounting [0;1;39mKernel Configuration File System[0m...
-         Starting [0;1;39mJournal Service[0m...
-         Starting [0;1;39mLoad Kernel Modules[0m...
-         Starting [0;1;39mColdplug All udev Devices[0m...
-         Starting [0;1;39mVirtual Console Setup[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mCreate List of Static Device Nodes[0m.
-[[0;32m  OK  [0m] Mounted [0;1;39mKernel Configuration File System[0m.
-         Starting [0;1;39mCreate Static Device Nodes in /dev gracefully[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mVirtual Console Setup[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev gracefully[0m.
-         Starting [0;1;39mCreate Static Device Nodes in /dev[0m...
-[[0;32m  OK  [0m] Started [0;1;39mJournal Service[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Modules[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Local File Systems[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mLocal File Systems[0m.
-         Starting [0;1;39mApply Kernel Variables[0m...
-         Starting [0;1;39mCreate System Files and Directories[0m...
-         Starting [0;1;39mRule-based Manager for Device Events and Files[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mApply Kernel Variables[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mCreate System Files and Directories[0m.
-[[0;32m  OK  [0m] Started [0;1;39mRule-based Manager for Device Events and Files[0m.
-[[0;32m  OK  [0m] Found device [0;1;39m/dev/disk/by-label/SOVEREIGN_HOME[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mColdplug All udev Devices[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSystem Initialization[0m.
-         Starting [0;1;39mShow Plymouth Boot Screen[0m...
-[[0;32m  OK  [0m] Started [0;1;39mShow Plymouth Boot Screen[0m.
-[[0;32m  OK  [0m] Started [0;1;39mForward Password Requests to Plymouth Directory Watch[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mPath Units[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mBasic System[0m.
-[[0;32m  OK  [0m] Stopped [0;1;39mVirtual Console Setup[0m.
-         Stopping [0;1;39mVirtual Console Setup[0m...
-         Starting [0;1;39mVirtual Console Setup[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mVirtual Console Setup[0m.
-         Mounting [0;1;39m/sysroot[0m...
-[[0;32m  OK  [0m] Mounted [0;1;39m/sysroot[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mInitrd Root File System[0m.
-         Mounting [0;1;39m/sysroot/iso[0m...
-         Mounting [0;1;39m/sysroot/nix/.rw-store[0m...
-         Mounting [0;1;39m/sysroot/run[0m...
-         Starting [0;1;39mMountpoints Configured in the Real Root[0m...
-[[0;32m  OK  [0m] Mounted [0;1;39m/sysroot/nix/.rw-store[0m.
-         Starting [0;1;39mrw-sysroot-nix-store.service[0m...
-[[0;32m  OK  [0m] Mounted [0;1;39m/sysroot/run[0m.
-[[0;32m  OK  [0m] Mounted [0;1;39m/sysroot/iso[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mrw-sysroot-nix-store.service[0m.
-         Starting [0;1;39mrw-sysroot-nix-store.service[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mMountpoints Configured in the Real Root[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mrw-sysroot-nix-store.service[0m.
-         Mounting [0;1;39m/sysroot/nix/.ro-store[0m...
-[[0;32m  OK  [0m] Mounted [0;1;39m/sysroot/nix/.ro-store[0m.
-         Mounting [0;1;39m/sysroot/nix/store[0m...
-[[0;32m  OK  [0m] Mounted [0;1;39m/sysroot/nix/store[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mInitrd File Systems[0m.
-         Starting [0;1;39mFind NixOS closure[0m...
-         Starting [0;1;39mCreate Volatile Files and Directories in the Real Root[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mCreate Volatile Files and Directories in the Real Root[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mFind NixOS closure[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mInitrd Default Target[0m.
-         Starting [0;1;39mCleaning Up and Shutting Down Daemons[0m...
-[[0;32m  OK  [0m] Stopped target [0;1;39mInitrd Default Target[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mBasic System[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mInitrd Root Device[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mPath Units[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mSlice Units[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mSocket Units[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mSystem Initialization[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mSwaps[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mTimer Units[0m.
-[[0;32m  OK  [0m] Closed [0;1;39mD-Bus System Message Bus Socket[0m.
-[[0;32m  OK  [0m] Stopped [0;1;39mFind NixOS closure[0m.
-         Starting [0;1;39mPlymouth switch root service[0m...
-         Starting [0;1;39mrw-sysroot-nix-store.service[0m...
-[[0;32m  OK  [0m] Stopped [0;1;39mApply Kernel Variables[0m.
-[[0;32m  OK  [0m] Stopped [0;1;39mLoad Kernel Modules[0m.
-[[0;32m  OK  [0m] Stopped [0;1;39mCreate Volatile Files and Directories in the Real Root[0m.
-[[0;32m  OK  [0m] Stopped [0;1;39mCreate System Files and Directories[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mLocal File Systems[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39mPreparation for Local File Systems[0m.
-[[0;32m  OK  [0m] Stopped [0;1;39mColdplug All udev Devices[0m.
-         Stopping [0;1;39mRule-based Manager for Device Events and Files[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mrw-sysroot-nix-store.service[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mCleaning Up and Shutting Down Daemons[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mPlymouth switch root service[0m.
-[[0;32m  OK  [0m] Stopped [0;1;39mRule-based Manager for Device Events and Files[0m.
-[[0;32m  OK  [0m] Closed [0;1;39mudev Varlink Socket[0m.
-         Starting [0;1;39mCleanup udev Database[0m...
-[[0;32m  OK  [0m] Stopped [0;1;39mCreate Static Device Nodes in /dev[0m.
-[[0;32m  OK  [0m] Stopped [0;1;39mCreate Static Device Nodes in /dev gracefully[0m.
-[[0;32m  OK  [0m] Stopped [0;1;39mCreate List of Static Device Nodes[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mCleanup udev Database[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSwitch Root[0m.
-         Starting [0;1;39mNixOS Activation[0m...
-[[0m[0;31m*     [0m] A start job is running for NixOS Activation (2s / no limit)
-M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for NixOS Activation (2s / no limit)
-M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for NixOS Activation (3s / no limit)
-M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for NixOS Activation (4s / no limit)
-M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for NixOS Activation (4s / no limit)
-M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for NixOS Activation (5s / no limit)
-M[K[    [0;31m*[0;1;31m*[0m] A start job is running for NixOS Activation (5s / no limit)
-M[K[     [0;31m*[0m] A start job is running for NixOS Activation (6s / no limit)
-M[K[    [0;31m*[0;1;31m*[0m] A start job is running for NixOS Activation (6s / no limit)
-M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for NixOS Activation (7s / no limit)
-M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for NixOS Activation (8s / no limit)
-M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for NixOS Activation (8s / no limit)
-M[K[[0;32m  OK  [0m] Finished [0;1;39mNixOS Activation[0m.
-[K         Starting [0;1;39mSwitch Root[0m...
-P+q6E616D65\[18t7[32766;32766H[6n8[!p]104\[0m[?7h[1G[0J
-[0;1;39mWelcome to [0m[0;38;2;126;186;228mNixOS 26.11 (Zokor)[0m[0;1;39m![0m
-
-]3008;start=a2af252794a74a03bff728d335c58176;user=root;hostname=sovereign-live;machineid=7eef7b76b20c4f59949bd8b7606ec70b;bootid=d6519f24da6244b1aa782cad51db53d8;pid=1;pidfdid=2;comm=systemd;type=boot\[[0;32m  OK  [0m] Stopped [0;1;39minitrd-switch-root.service[0m.
-[[0;32m  OK  [0m] Created slice [0;1;39mSlice /hyperv[0m.
-[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/serial-getty[0m.
-[[0;32m  OK  [0m] Created slice [0;1;39mUser and Session Slice[0m.
-[[0;32m  OK  [0m] Started [0;1;39mForward Password Requests to Wall Directory Watch[0m.
-         Expecting device [0;1;39m/dev/ttyAMA0[0m...
-[[0;32m  OK  [0m] Reached target [0;1;39mLocal Encrypted Volumes[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39minitrd-fs.target[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39minitrd-root-fs.target[0m.
-[[0;32m  OK  [0m] Stopped target [0;1;39minitrd-switch-root.target[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mVirtual Machines and Containers[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mPath Units[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mRemote File Systems[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSlice Units[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSwaps[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mZFS pool import target[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mQuery the User Interactively for a Password[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mProcess Core Dump Socket[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mCredential Encryption/Decryption[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mFactory Reset Management[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mHostname Service Socket[0m.
-         Starting [0;1;39mJournal Log Access Socket[0m...
-[[0;32m  OK  [0m] Listening on [0;1;39mJournal Audit Socket[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mConsole Output Muting Service Socket[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mUserspace Out-Of-Memory (OOM) Killer Socket[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mDisk Repartitioning Service Socket[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mudev Varlink Socket[0m.
-         Mounting [0;1;39mHuge Pages File System[0m...
-         Mounting [0;1;39mPOSIX Message Queue File System[0m...
-         Mounting [0;1;39mKernel Debug File System[0m...
-         Mounting [0;1;39mKernel Trace File System[0m...
-         Starting [0;1;39mCreate List of Static Device Nodes[0m...
-         Mounting [0;1;39mKernel Configuration File System[0m...
-         Mounting [0;1;39mFUSE Control File System[0m...
-[[0;32m  OK  [0m] Stopped [0;1;39mPlymouth switch root service[0m.
-[[0;32m  OK  [0m] Started [0;1;39mForward Password Requests to Plymouth[0m.
-         Starting [0;1;39mJournal Service[0m...
-         Starting [0;1;39mLoad Kernel Modules[0m...
-         Starting [0;1;39mUserspace Out-Of-Memory (OOM) Killer[0m...
-         Starting [0;1;39mRemount Root and Kernel File Systems[0m...
-         Starting [0;1;39mColdplug All udev Devices[0m...
-[[0;32m  OK  [0m] Stopped [0;1;39mVirtual Console Setup[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mJournal Log Access Socket[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mCreate List of Static Device Nodes[0m.
-         Starting [0;1;39mCreate Static Device Nodes in /dev gracefully[0m...
-[0;33mspl: loading out-of-tree module taints kernel.[0m
-[[0;32m  OK  [0m] Mounted [0;1;39mPOSIX Message Queue File System[0m.
-[[0;32m  OK  [0m] Mounted [0;1;39mHuge Pages File System[0m.
-[[0;32m  OK  [0m] Mounted [0;1;39mKernel Debug File System[0m.
-[[0;32m  OK  [0m] Mounted [0;1;39mKernel Trace File System[0m.
-[[0;32m  OK  [0m] Mounted [0;1;39mKernel Configuration File System[0m.
-[[0;32m  OK  [0m] Mounted [0;1;39mFUSE Control File System[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mRemount Root and Kernel File Systems[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mDisk Image Download Service Socket[0m.
-         Starting [0;1;39mLoad/Save OS Random Seed[0m...
-         Starting [0;1;39mNetwork Time Synchronization[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mLoad/Save OS Random Seed[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mFirst Boot Complete[0m.
-[[0;32m  OK  [0m] Started [0;1;39mJournal Service[0m.
-         Starting [0;1;39mFlush Journal to Persistent Storage[0m...
-[[0;32m  OK  [0m] Started [0;1;39mUserspace Out-Of-Memory (OOM) Killer[0m.
-[[0;32m  OK  [0m] Started [0;1;39mNetwork Time Synchronization[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSystem Time Set[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mFlush Journal to Persistent Storage[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev gracefully[0m.
-         Starting [0;1;39mCreate Static Device Nodes in /dev[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Local File Systems[0m.
-         Starting [0;1;39mRule-based Manager for Device Events and Files[0m...
-[0;33mzfs: module license 'CDDL' taints kernel.[0m
-[0;33mDisabling lock debugging due to kernel taint[0m
-[0;33mzfs: module license taints kernel.[0m
-[[0;32m  OK  [0m] Finished [0;1;39mColdplug All udev Devices[0m.
-[[0;32m  OK  [0m] Started [0;1;39mRule-based Manager for Device Events and Files[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Modules[0m.
-         Starting [0;1;39mFirewall[0m...
-         Starting [0;1;39mApply Kernel Variables[0m...
-         Starting [0;1;39mMount ZFS filesystems[0m...
-         Starting [0;1;39mVirtual Console Setup[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mApply Kernel Variables[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mVirtual Console Setup[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mMount ZFS filesystems[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mFirewall[0m.
-         Mounting [0;1;39m/run/wrappers[0m...
-[[0;32m  OK  [0m] Mounted [0;1;39m/run/wrappers[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mLocal File Systems[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mBoot Loader Control Service Socket[0m.
-         Starting [0;1;39mTell Plymouth To Write Out Runtime Data[0m...
-         Starting [0;1;39mRegister Nix Store Paths[0m...
-         Starting [0;1;39mCreate SUID/SGID Wrappers[0m...
-         Starting [0;1;39mSave Transient machine-id to Disk[0m...
-         Starting [0;1;39mCreate System Files and Directories[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mSave Transient machine-id to Disk[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mTell Plymouth To Write Out Runtime Data[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mCreate System Files and Directories[0m.
-         Starting [0;1;39mRebuild Journal Catalog[0m...
-         Starting [0;1;39mRecord System Boot/Shutdown in UTMP[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mRecord System Boot/Shutdown in UTMP[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mRebuild Journal Catalog[0m.
-         Starting [0;1;39mUpdate is Completed[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mUpdate is Completed[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mCreate SUID/SGID Wrappers[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mRegister Nix Store Paths[0m.
-         Starting [0;1;39mInitialize NixOS Channel[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mInitialize NixOS Channel[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSystem Initialization[0m.
-[[0;32m  OK  [0m] Started [0;1;39mDiscard unused filesystem blocks once a week[0m.
-[[0;32m  OK  [0m] Started [0;1;39mRefresh fwupd metadata regularly[0m.
-[[0;32m  OK  [0m] Started [0;1;39mlogrotate.timer[0m.
-[[0;32m  OK  [0m] Started [0;1;39mDaily Cleanup of Temporary Directories[0m.
-[[0;32m  OK  [0m] Started [0;1;39mzpool-trim.timer[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mTimer Units[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mD-Bus System Message Bus Socket[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mNix Daemon Socket[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mAuthorization Manager Agent Helper[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mOpenSSH Server Socket…temd-ssh-generator, AF_UNIX Local)[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mVirtual Machine and C…tainer Registration Service Socket[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mSocket Units[0m.
-         Starting [0;1;39mD-Bus System Message Bus[0m...
-[[0;32m  OK  [0m] Started [0;1;39mD-Bus System Message Bus[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mBasic System[0m.
-         Starting [0;1;39mNetwork Manager Script Dispatcher Service[0m...
-[[0;32m  OK  [0m] Reached target [0;1;39mHyper-V Daemons[0m.
-         Starting [0;1;39mImport lastlog data into lastlog2 database[0m...
-         Starting [0;1;39mLogrotate configuration check[0m...
-         Starting [0;1;39mName Service Cache Daemon (nsncd)[0m...
-         Starting [0;1;39mPost-Boot Actions[0m...
-[[0;32m  OK  [0m] Started [0;1;39mReset console on configuration changes[0m.
-         Starting [0;1;39mresolvconf update[0m...
-         Starting [0;1;39mspice-vdagent daemon[0m...
-         Starting [0;1;39mSSH Host Keys Generation[0m...
-         Starting [0;1;39mWPA Supplicant instance[0m...
-         Starting [0;1;39mZFS file system shares[0m...
-[[0;32m  OK  [0m] Started [0;1;39mZFS Event Daemon (zed)[0m.
-[[0;32m  OK  [0m] Started [0;1;39mName Service Cache Daemon (nsncd)[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mPost-Boot Actions[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mHost and Network Name Lookups[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mUser and Group Name Lookups[0m.
-         Starting [0;1;39mAccounts Service[0m...
-         Starting [0;1;39mUser Login Management[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mZFS file system shares[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mImport lastlog data into lastlog2 database[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mZFS startup target[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mLogrotate configuration check[0m.
-[[0;32m  OK  [0m] Started [0;1;39mspice-vdagent daemon[0m.
-[[0;32m  OK  [0m] Started [0;1;39mUser Login Management[0m.
-         Starting [0;1;39mlinger-users.service[0m...
-[[0;32m  OK  [0m] Stopped target [0;1;39mHost and Network Name Lookups[0m.
-         Stopping [0;1;39mHost and Network Name Lookups[0m...
-[[0;32m  OK  [0m] Stopped target [0;1;39mUser and Group Name Lookups[0m.
-         Stopping [0;1;39mUser and Group Name Lookups[0m...
-         Stopping [0;1;39mName Service Cache Daemon (nsncd)[0m...
-[[0;32m  OK  [0m] Stopped [0;1;39mName Service Cache Daemon (nsncd)[0m.
-         Starting [0;1;39mName Service Cache Daemon (nsncd)[0m...
-[[0;32m  OK  [0m] Started [0;1;39mNetwork Manager Script Dispatcher Service[0m.
-[[0;32m  OK  [0m] Finished [0;1;39mlinger-users.service[0m.
-[[0;32m  OK  [0m] Started [0;1;39mWPA Supplicant instance[0m.
-[[0;32m  OK  [0m] Started [0;1;39mName Service Cache Daemon (nsncd)[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mHost and Network Name Lookups[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mUser and Group Name Lookups[0m.
-         Starting [0;1;39mAuthorization Manager[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mresolvconf update[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Network[0m.
-         Starting [0;1;39mNetwork Manager[0m...
-         Starting [0;1;39mExtra networking commands.[0m...
-         Starting [0;1;39mHostname Service[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mExtra networking commands.[0m.
-[[0;32m  OK  [0m] Started [0;1;39mAuthorization Manager[0m.
-[[0;32m  OK  [0m] Started [0;1;39mAccounts Service[0m.
-[[0;32m  OK  [0m] Started [0;1;39mHostname Service[0m.
-[[0;32m  OK  [0m] Listening on [0;1;39mLoad/Save RF Kill Switch Status /dev/rfkill Watch[0m.
-[[0;32m  OK  [0m] Started [0;1;39mNetwork Manager[0m.
-[[0;32m  OK  [0m] Reached target [0;1;39mNetwork[0m.
-         Starting [0;1;39mPermit User Sessions[0m...
-[[0;32m  OK  [0m] Finished [0;1;39mPermit User Sessions[0m.
-         Starting [0;1;39mHold until boot process finishes up[0m...
-         Starting [0;1;39mTerminate Plymouth Boot Screen[0m...
-[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8]3008;start=e9e90a40950c4c8f832d511b9ad04b91;user=root;hostname=sovereign-live;machineid=7eef7b76b20c4f59949bd8b7606ec70b;bootid=d6519f24da6244b1aa782cad51db53d8;pid=846;pidfdid=847;comm=(agetty);servicename=serial-getty@ttyAMA0.service;invocationid=d5fda78b4f274318832206b88f10332c;type=service\P+q6E616D65\
-
-[1;32m<<< Welcome to NixOS sovereign-home-m1-iso (aarch64) - ttyAMA0 >>>[0m
-The "nixos" and "root" accounts have empty passwords.
-
-To log in over ssh you must set a password for either "nixos" or "root"
-with `passwd` (prefix with `sudo` for "root"), or add your public key to
-/home/nixos/.ssh/authorized_keys or /root/.ssh/authorized_keys.
-
-To set up a wireless connection, run `nmtui`.
-
-Type `sudo systemctl start display-manager' to
-start the graphical user interface.
-
-
-Run 'nixos-help' for the NixOS manual.
-
-sovereign-live login: nixos (automatic login)
-
-]3008;start=bc94cff34c3e4561a557b9c5974a6387;user=root;hostname=sovereign-live;machineid=7eef7b76b20c4f59949bd8b7606ec70b;bootid=d6519f24da6244b1aa782cad51db53d8;pid=846;pidfdid=847;comm=login;targetuser=nixos;sessionid=3;type=session\[?2004h
-[1;32m[]0;nixos@sovereign-live: ~nixos@sovereign-live:~]$[0m 
-[?2004l[?2004h
-[1;32m[]0;nixos@sovereign-live: ~nixos@sovereign-live:~]$[0m mkdir -p ~/.ssh; echo ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIED7oBFMt9+L9DBispR+edB0tdz9zX/vHqqq5iPZPRM2 sovereign-m1-smoke >> ~/.ssh/authorized_keys; chmod 600 ~/.ssh/authorized_keys; sudo systemctl restart sshd
-[?2004l[?2004h
-[1;32m[]0;nixos@sovereign-live: ~nixos@sovereign-live:~]$[0m 

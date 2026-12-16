@@ -1,7 +1,7 @@
-# Sovereign Home — Agent Instructions
+# VK — Agent Instructions
 
 Personalized family Linux OS platform. Upstream foundation + owned configuration.
-Temporary name: `sovereign-home`. Branding deferred.
+**Display name:** VK (Private family OS). **Repo / flake codename:** `sovereign-home`.
 
 ## Product
 

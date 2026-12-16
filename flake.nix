@@ -75,7 +75,8 @@
             {
               sovereign.remoteDesktop.enable = lib.mkForce true;
               sovereign.remoteDesktop.backend = "xrdp";
-              sovereign.remoteDesktop.openFirewall = false;
+              # Lab/smoke target only — product Personal default keeps firewall closed.
+              sovereign.remoteDesktop.openFirewall = true;
             }
           )
         ];

@@ -5,6 +5,9 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+# shellcheck source=lib/lab-pass.sh
+source "$ROOT/scripts/lib/lab-pass.sh"
+lab_pass_load
 ISO="${ISO:-$ROOT/releases/sovereign-home-m1-aarch64.iso}"
 FW="${FW:-/opt/homebrew/share/qemu}"
 WORKDIR="${WORKDIR:-$ROOT/releases/qemu-smoke}"
@@ -235,7 +238,7 @@ if ! wait_ssh owner; then
   sleep 1
   serial_send 'owner\n'
   sleep 1
-  serial_send 'sovereign-dev\n'
+  serial_send "${LAB_PASS}\n"
   sleep 2
   serial_send 'mkdir -p ~/.ssh && chmod 700 ~/.ssh\n'
   sleep 1

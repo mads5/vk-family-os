@@ -1,6 +1,6 @@
 # Build Status
 
-Updated: 2026-12-15 (M11–M16 wave)
+Updated: 2026-12-16 (VK branding)
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
@@ -26,13 +26,20 @@ Updated: 2026-12-15 (M11–M16 wave)
 | SPEC-M9 Explore/dev (eval) | VERIFIED | `tests/evidence/M9-explore-smoke.md` |
 | SPEC-M10 Family-ready (eval) | VERIFIED | `tests/evidence/M10-family-smoke.md` |
 
+## Branding
+
+| Component | Status | Evidence |
+|-----------|--------|----------|
+| VK display name + Plymouth/SDDM/wallpaper module | VERIFIED (eval) | `tests/evidence/VK-branding-eval.md` |
+
 ## M11–M16 (V2 deployment)
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
 | M11A UEFI `sovereign-install` (aarch64) | VERIFIED | `tests/evidence/M11A-uefi-install-smoke.md` |
+| M11A Calamares presence probe | PARTIAL | `tests/evidence/M11A-calamares-probe.md` (bin OK; bridge missing on current aarch64 ISO) |
 | M11A Calamares GUI persist | NOT TESTED | `docs/CALAMARES.md` |
-| M11A x86_64 UEFI install | NOT VERIFIED | script ready; TCG deferred |
+| M11A x86_64 UEFI install | VERIFIED | `tests/evidence/M11A-uefi-x86-install-smoke.md` (TCG UEFI + sovereign-install) |
 | M11B hardware matrix + procedure | IMPLEMENTED | `docs/HARDWARE.md`, `docs/PHYSICAL_VALIDATION.md` |
 | M11B physical pilot | BLOCKED | needs human + authorized disk |
 | M11C release checksums/manifest | IMPLEMENTED | `releases/MANIFEST.md`, `scripts/release-manifest.sh` |
@@ -43,7 +50,7 @@ Updated: 2026-12-15 (M11–M16 wave)
 | M15 client guides | IMPLEMENTED | `docs/MOBILE.md`, `docs/CONNECTIVITY.md` |
 | M15 phone E2E | BLOCKED | needs device + auth |
 | M16 remote desktop module | IMPLEMENTED | `modules/services/remote-desktop.nix`, `#vm-dev-rdp` |
-| M16 interactive RDP session | NOT VERIFIED | needs second client over Tailscale |
+| M16 interactive RDP session | PARTIAL | `tests/evidence/M16-rdp-smoke.md` (xrdp listen OK; freerdp MCS/TLS fail on headless virtio-gpu) |
 
 ## Roadmap
 

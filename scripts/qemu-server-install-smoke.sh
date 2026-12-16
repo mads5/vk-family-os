@@ -2,6 +2,9 @@
 # M13: UEFI clean-disk install of #vm-server, reboot, first-boot identity + marker.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+# shellcheck source=lib/lab-pass.sh
+source "$ROOT/scripts/lib/lab-pass.sh"
+lab_pass_load
 export ARCH="${ARCH:-aarch64}"
 export FLAKE_ATTR_OVERRIDE=vm-server
 export ISO="${ISO:-$ROOT/releases/sovereign-home-m1-aarch64.iso}"
@@ -188,7 +191,7 @@ for i in $(seq 1 120); do
     if grep -a -qE 'sovereign-server login:|owner@sovereign-server' "$LOG" 2>/dev/null; then
       printf '%s' 'owner'$'\n' | socat - "UNIX-CONNECT:$SOCK" || true
       sleep 1
-      printf '%s' 'sovereign-dev'$'\n' | socat - "UNIX-CONNECT:$SOCK" || true
+      printf '%s' "${LAB_PASS}"$'\n' | socat - "UNIX-CONNECT:$SOCK" || true
       sleep 2
       printf '%s' 'mkdir -p ~/.ssh && chmod 700 ~/.ssh'$'\n' | socat - "UNIX-CONNECT:$SOCK" || true
       sleep 1

@@ -5,6 +5,7 @@
     ../../modules/desktop-plasma.nix
     ../../modules/profiles/personal.nix
     ../../modules/installer/flake-bundle.nix
+    ../../modules/installer/calamares-bridge.nix
     ../../users/owner
     # Graphical installer / live media (Plasma)
     (modulesPath + "/installer/cd-dvd/installation-cd-graphical-calamares-plasma6.nix")

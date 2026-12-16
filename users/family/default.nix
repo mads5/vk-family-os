@@ -1,10 +1,10 @@
 { pkgs, ... }:
 {
   # Disposable family lab account — NOT production credentials.
-  # Password: "sovereign-dev" (same lab hash as owner). Rotate before real family use.
+  # Plaintext password: secrets/lab-password or VK_LAB_PASSWORD (same as owner hash).
   users.users.family = {
     isNormalUser = true;
-    description = "Sovereign Home Family (dev)";
+    description = "VK Family (lab)";
     extraGroups = [
       "networkmanager"
       "video"
@@ -12,7 +12,7 @@
     ];
     # No wheel — ordinary family session; owner remains admin on personal machines.
     shell = pkgs.zsh;
-    initialHashedPassword = "$6$XetmSxQcm2GxFppk$euZq4orijRbrT16fhmWMyljUwaW4v7FWYoz4qHUblt.95sU6M4eh5INTp4EEyuoP.RmgK3JjL5o9gylGFQR.E.";
+    initialHashedPassword = "$6$HJd2OmeWwDQMwv7N$AtW0PNSqr8MIUf..vdEdjZuoHeMox0QkhPJ160ZxckRNlk7GeFCX5h9D4NbbQQAA2mR3WP2aHDR82/vGW65Tf/";
   };
 
   programs.zsh.enable = true;

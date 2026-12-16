@@ -1,178 +1,258 @@
-# Sovereign Home
+<p align="center">
+  <img src="branding/assets/logo-mark-256.png" alt="VK" width="128" height="128" />
+</p>
 
-**Install it. Boot it. Use it. Connect to it. Recover it.**
+<h1 align="center">VK</h1>
 
-A personalized, independently deployable **family Linux OS** — not a web portal, not a Compose stack, not a kernel fork.
+<p align="center">
+  <strong>VK Family OS</strong> — private personalized Linux for the home<br/>
+  Install it. Boot it. Use it. Connect to it. Recover it.
+</p>
 
-Temporary name: `sovereign-home`. Branding deferred.
+<p align="center">
+  A personalized, independently deployable <strong>Linux operating system</strong> for your household —<br/>
+  not a web portal, not a Docker Compose stack, not a kernel fork.
+</p>
 
-| | |
-|---|---|
-| **Foundation** | [NixOS](docs/adr/ADR-001-base-os.md) flake monorepo (`nixos-26.11`) |
-| **Desktop** | [KDE Plasma](docs/adr/ADR-002-desktop.md) on Wayland |
-| **Kernel** | Upstream NixOS kernel — **zero** production patches ([ADR-003](docs/adr/ADR-003-kernel.md)) |
-| **Services** | Podman on Lab + **Server edition** (`vm-server`) for Nextcloud / Immich / Jellyfin |
-| **AI** | Local Ollama lab (runtime up; model inference still coming) |
-| **Status** | M11A aarch64 E3 VERIFIED · M11–M16 implemented with honest blockers (physical/Tailscale/phone) |
+<p align="center">
+  <a href="docs/BUILD_STATUS.md"><img src="https://img.shields.io/badge/status-lab_verified-2ea44f" alt="Status" /></a>
+  <a href="docs/adr/ADR-001-base-os.md"><img src="https://img.shields.io/badge/base-NixOS_26.11-5277C3" alt="NixOS" /></a>
+  <a href="docs/adr/ADR-002-desktop.md"><img src="https://img.shields.io/badge/desktop-KDE_Plasma-1D99F3" alt="Plasma" /></a>
+  <a href="docs/adr/ADR-003-kernel.md"><img src="https://img.shields.io/badge/kernel_patches-0-111111" alt="Kernel" /></a>
+  <img src="https://img.shields.io/badge/arches-aarch64_%7C_x86__64-informational" alt="Architectures" />
+</p>
 
 ---
 
-## Why this exists
+## Why VK
 
-Most “home cloud” projects stop at containers. Sovereign Home is the **operating system** underneath: a rebuildable NixOS product you can install on a machine, personalize, and grow into a private family stack — with honest evidence at every step.
+Most “home cloud” projects stop at containers. **VK** is the **operating system underneath**: a rebuildable NixOS product you can install on a machine, personalize for your family, and grow into a private stack — with honest evidence at every step.
+
+| Principle | What it means |
+|-----------|----------------|
+| **Real OS** | Bootable ISO → installed disk → Plasma desktop |
+| **Family-first** | Personal, Family, and Server editions |
+| **Private by design** | Prefer Tailscale; no public RDP by default |
+| **Upstream-first** | NixOS + Plasma; **zero** production kernel patches |
+| **Evidence over hype** | GREEN means VERIFIED with revision, env, and limitations |
 
 **Independence rules** (see [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)):
 
-- Desktop works without the home server
-- Home server works without the desktop
-- Phones/tablets talk to providers directly (when remote access lands)
-- AI or custom UI failure must never block ordinary computing
-- Experiments stay out of production by default
+- Desktop works without the home server  
+- Home server works without the desktop  
+- AI or custom UI failure must never block ordinary computing  
+- Experiments stay out of production by default  
+
+> **Display name:** VK · **Repo / flake codename:** `sovereign-home` (paths and ISO filenames keep that name for now).
 
 ---
 
-## What’s working today
+## What’s inside
 
-Verified in declared VM / lab environments. Honest evidence lives in [`docs/BUILD_STATUS.md`](docs/BUILD_STATUS.md) and [`tests/evidence/`](tests/evidence/). Lab achievements are **not** a shippable install product yet — see the [deployment gap audit](docs/DEPLOYMENT_GAP_AUDIT.md).
+| Layer | Choice |
+|-------|--------|
+| Foundation | [NixOS](docs/adr/ADR-001-base-os.md) flake monorepo |
+| Desktop | [KDE Plasma](docs/adr/ADR-002-desktop.md) on Wayland |
+| Branding | Plymouth splash · SDDM login · Plasma wallpaper ([`branding/`](branding/)) |
+| Kernel | Upstream NixOS kernel — **0** production patches ([ADR-003](docs/adr/ADR-003-kernel.md)) |
+| Home services | Podman: Nextcloud · Immich · Jellyfin (Server / Lab editions) |
+| Remote access | Tailscale module · optional xrdp |
+| Local AI | Ollama lab (service up; model pull still coming) |
 
-| Milestone | What you get | Evidence level |
-|-----------|--------------|----------------|
-| **M1** Bootable OS | Live Plasma ISO (aarch64 + x86_64); installed persistence on aarch64 QEMU | Live boot · installed disk |
-| **M2** Native experience | Personal + family Plasma workspaces, Places, Wayland apps | Live / eval |
-| **M3** Capability registry | Lightweight manifests + `sovereign-cap` CLI | Live ISO |
-| **M4** Open Source Lab | Isolated lab machine for exploring OSS safely | Runtime |
-| **M5** Kernel Lab | Isolated kernel experiments; production patches still **0** | Runtime |
-| **M6** Private infra | Podman lab host, fail-closed storage gates | Lab |
-| **M7** Family services | Nextcloud · Immich · Jellyfin (synthetic data) | Lab HTTP |
-| **M8** Local AI | Ollama service up (no model pull yet) | Runtime |
-| **M9** Explore / dev | Astronomy, science, developer, knowledge, learning seeds | Eval |
-| **M10** Family-ready | Non-technical desktop profile + recovery docs | Eval / docs |
-| **M11A** | `sovereign-install` · UEFI clean-disk E3 (aarch64) | Scripted persist VERIFIED; Calamares NOT TESTED |
-| **M11B** | Hardware matrix + physical procedure | Matrix IMPLEMENTED; physical BLOCKED |
-| **M11C** | Checksums + MANIFEST + install docs | `releases/MANIFEST.md` |
-| **M12** | First-boot machine identity | Module + eval |
-| **M13** | `vm-server` persistent server edition | Config + eval (+ install smoke) |
-| **M14** | Tailscale private access module | Client IMPLEMENTED; auth BLOCKED |
-| **M15** | Mobile/desktop client guides | Docs; phone E2E BLOCKED |
-| **M16** | Remote desktop (xrdp / KRdp) | `#vm-dev-rdp` eval; interactive NOT VERIFIED |
+### Editions
 
-### Editions (composable profiles)
-
-| Edition | Flake | Role |
-|---------|-------|------|
-| **Personal** | `#vm-dev` / `#vm-dev-x86_64` | Owner Plasma + explore/dev + optional RDP |
-| **Family** | `#vm-family` | Simplified non-technical desktop |
-| **Server** | `#vm-server` | Headless Nextcloud/Immich/Jellyfin + Tailscale |
+| Edition | Flake | Who it’s for |
+|---------|-------|----------------|
+| **Personal** | `#vm-dev` / `#vm-dev-x86_64` | Owner desktop + explore/dev tools |
+| **Family** | `#vm-family` | Simple non-technical Plasma desktop |
+| **Server** | `#vm-server` | Headless Nextcloud / Immich / Jellyfin + Tailscale |
 
 ---
 
-## Install & operate (start here)
+## Simple install guide
 
-- Install: [`docs/INSTALL.md`](docs/INSTALL.md) · Calamares gap: [`docs/CALAMARES.md`](docs/CALAMARES.md)
-- First boot: [`docs/FIRST_BOOT.md`](docs/FIRST_BOOT.md)
-- Server: [`docs/SERVER.md`](docs/SERVER.md)
-- Tailscale / multi-device: [`docs/CONNECTIVITY.md`](docs/CONNECTIVITY.md) · Mobile: [`docs/MOBILE.md`](docs/MOBILE.md)
-- Remote desktop: [`docs/REMOTE_DESKTOP.md`](docs/REMOTE_DESKTOP.md)
-- Hardware / physical: [`docs/HARDWARE.md`](docs/HARDWARE.md) · [`docs/PHYSICAL_VALIDATION.md`](docs/PHYSICAL_VALIDATION.md)
-- Human-only leftovers: [`docs/HUMAN_ACTIONS.md`](docs/HUMAN_ACTIONS.md)
+This is the **supported scripted path** (VERIFIED on aarch64 and x86_64 UEFI in QEMU). Use a **disposable disk** the first time — do not wipe family data.
 
-### Depth & production (later)
+### What you need
 
-| ID | Goal |
-|----|------|
-| **M17** | Real local AI — model pull + actual inference response |
-| **M18** | Installed Personal Edition gets Lab, astronomy, and developer entry points |
-| **M19** | Real backups and restore tests (including server-loss) |
-| **M20** | Production release classification |
+- A PC or VM with **UEFI** firmware  
+- **40+ GB** free disk (more for Server + media)  
+- Network for the first install (Nix store downloads)  
+- A VK live ISO (build it, or use a release under `releases/` when you have one)
 
-**Deferred until install + access work:** family document archives, home automation, extra knowledge/learning tools, Paperless-ngx, Home Assistant.
+### 1. Get the live ISO
 
-> We will **not** claim “installable on any laptop” or “accessible from any device” until the matching evidence exists.
+**Option A — you already have an ISO**
 
----
-
-## Quick start (Linux builder)
-
-Requires **aarch64** or **x86_64** Linux with Nix + flakes enabled.
-
-```bash
-# Evaluate / build system closures
-nix build .#vm-dev-toplevel          # Personal (aarch64)
-nix build .#vm-dev-x86_64            # Personal install target (x86_64)
-nix build .#vm-server-toplevel       # Server edition (M13)
-nix build .#vm-dev-rdp-toplevel      # Personal + xrdp (M16)
-
-# Live ISOs (when images are available on the builder)
-nix build .#vm-dev-iso               # aarch64 graphical live
-nix build .#vm-dev-iso-x86_64        # x86_64 graphical live
-nix build .#vm-server-iso            # Server live/recovery media
+```text
+releases/sovereign-home-m1-aarch64.iso   # Apple Silicon / aarch64
+releases/sovereign-home-m1-x86_64.iso    # most PCs
 ```
 
-Other configs: `vm-family`, `vm-lab`, `vm-oslab`, `vm-klab`, `vm-ai` (+ matching `*-iso` where defined).
-Install helper on live media: `sudo sovereign-install /mnt` (see `docs/INSTALL.md`).
+Checksums: [`releases/MANIFEST.md`](releases/MANIFEST.md).
 
-Status and verified commands: [`docs/ENVIRONMENT.md`](docs/ENVIRONMENT.md) · [`docs/BUILD_STATUS.md`](docs/BUILD_STATUS.md).
+**Option B — build on a Linux machine with Nix**
 
-### Lab VM login (disposable only)
+```bash
+git clone https://github.com/mads5/vk-family-os.git
+cd sovereign-home
 
-| | |
-|---|---|
-| User | `owner` |
-| Password | `sovereign-dev` |
+# aarch64 live ISO
+./scripts/build-iso.sh
+# → releases/sovereign-home-m1-aarch64.iso
 
-**Not for family machines.** Rotate before any real deployment.
+# x86_64 live ISO (from Apple Silicon: uses an amd64 Nix container)
+./scripts/build-iso-x86_64.sh
+# → releases/sovereign-home-m1-x86_64.iso
+```
+
+### 2. Boot the live environment
+
+- **VM:** attach the ISO as a CD/DVD, boot in **UEFI** mode.  
+- **USB (physical):** write the ISO to a spare stick, then boot from it.
+
+```bash
+# Destructive — confirm the device first (diskutil list / lsblk)
+# sudo dd if=releases/sovereign-home-m1-x86_64.iso of=/dev/diskN bs=4m status=progress
+```
+
+Physical USB writes need **your** confirmation. Agents must never pick a disk for you.
+
+### 3. Install to a clean disk
+
+On the live system (as `owner` or `nixos` depending on the image):
+
+```bash
+# 1) Partition GPT: ESP (FAT32, label ESP) + root (ext4, label nixos)
+# 2) Mount root → /mnt and ESP → /mnt/boot
+
+sudo sovereign-install /mnt
+```
+
+That installs the **Personal** edition by default (`#vm-dev` or `#vm-dev-x86_64`). For Server:
+
+```bash
+sudo SOVEREIGN_FLAKE_ATTR=vm-server sovereign-install /mnt
+```
+
+### 4. Reboot without the ISO
+
+Remove the USB/ISO, reboot, and log in as **`owner`**.
+
+Lab passwords are **not stored in this repository**. For local VMs/smokes, set `VK_LAB_PASSWORD` or create `secrets/lab-password` (see [`secrets/README.md`](secrets/README.md)). Rotate before any real family machine.
+
+### 5. First boot
+
+On first boot VK writes a machine identity and finishes setup helpers. See [`docs/FIRST_BOOT.md`](docs/FIRST_BOOT.md).
+
+```bash
+cat /etc/sovereign-home/BRAND.txt
+cat /etc/sovereign-home/FIRST-BOOT.txt   # when present
+```
+
+### Calamares (GUI installer)
+
+The live ISO includes Calamares. The path that keeps the full VK flake after a GUI install is **not fully proven** yet — prefer `sovereign-install` for a reliable result. Details: [`docs/CALAMARES.md`](docs/CALAMARES.md).
+
+### Full install docs
+
+- [`docs/INSTALL.md`](docs/INSTALL.md) — editions, USB, scripted install  
+- [`docs/HARDWARE.md`](docs/HARDWARE.md) · [`docs/PHYSICAL_VALIDATION.md`](docs/PHYSICAL_VALIDATION.md) — real hardware  
+- [`docs/HUMAN_ACTIONS.md`](docs/HUMAN_ACTIONS.md) — Tailscale, phone, physical steps that still need a human  
+
+---
+
+## Status (honest)
+
+Verified in declared VM / lab environments. Evidence: [`docs/BUILD_STATUS.md`](docs/BUILD_STATUS.md) · [`tests/evidence/`](tests/evidence/).
+
+| Area | Status |
+|------|--------|
+| Bootable live ISO (aarch64 + x86_64) | VERIFIED |
+| UEFI install + reboot persistence | VERIFIED (QEMU aarch64 + x86_64) |
+| Family / Personal / Server editions | VERIFIED (eval / install smokes) |
+| VK branding (splash / login / wallpaper) | VERIFIED (eval) |
+| Physical install on your laptop | Needs you + spare disk |
+| Tailscale from phones | Needs your Tailscale account |
+| Interactive remote desktop | PARTIAL in lab; use a real GUI client |
+
+We will **not** claim “works on any laptop” or “reachable from any phone” until matching evidence exists.
+
+---
+
+## Developer quick start
+
+Requires **aarch64** or **x86_64** Linux with Nix + flakes (or the Docker helpers under `scripts/`).
+
+```bash
+# System closures
+nix build .#vm-dev-toplevel          # Personal (aarch64)
+nix build .#vm-dev-x86_64            # Personal (x86_64)
+nix build .#vm-family-toplevel       # Family desktop
+nix build .#vm-server-toplevel       # Server
+nix build .#vm-dev-rdp-toplevel      # Personal + xrdp
+
+# Live ISOs
+nix build .#vm-dev-iso
+nix build .#vm-dev-iso-x86_64
+nix build .#vm-server-iso
+```
+
+Other machines: `vm-lab`, `vm-oslab`, `vm-klab`, `vm-ai` (+ matching `*-iso` where defined).
+
+Builder notes: [`docs/ENVIRONMENT.md`](docs/ENVIRONMENT.md).
 
 ---
 
 ## Repository map
 
-```
+```text
 sovereign-home/
+├── branding/              # VK logos & wallpaper
 ├── flake.nix              # NixOS configurations & packages
-├── machines/              # Per-machine module entrypoints (vm-dev, lab, AI, …)
-├── modules/               # Base, Plasma, profiles, capabilities, installer, services
-├── users/                 # Synthetic owner account (lab only)
-├── specs/                 # One active SPEC per task wave
-├── docs/                  # Requirements, ADRs, architecture, status, recovery
-├── scripts/               # Build & QEMU smoke helpers
-└── tests/evidence/        # VERIFIED / PARTIAL evidence records
+├── machines/              # vm-dev, vm-family, vm-server, labs, ISOs
+├── modules/               # base, Plasma, branding, profiles, installer, services
+├── users/                 # lab owner / family accounts (synthetic)
+├── specs/                 # one active SPEC per task wave
+├── docs/                  # requirements, ADRs, install, status, recovery
+├── scripts/               # ISO build & QEMU smoke helpers
+├── releases/              # ISOs + MANIFEST (large binaries; not all in git)
+└── tests/evidence/        # VERIFIED / PARTIAL / BLOCKED records
 ```
 
 ### Documentation
 
 | Doc | Purpose |
 |-----|---------|
-| [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md) | Stable requirement IDs (never silently drop) |
-| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Planes, profiles, independence rules |
-| [`docs/BUILD_STATUS.md`](docs/BUILD_STATUS.md) | Honest evidence statuses |
-| [`docs/DEPLOYMENT_GAP_AUDIT.md`](docs/DEPLOYMENT_GAP_AUDIT.md) | V2 gap map — live vs installed vs physical |
-| [`docs/HARDWARE.md`](docs/HARDWARE.md) | Provisional support categories |
-| [`docs/FAMILY.md`](docs/FAMILY.md) / [`docs/RECOVERY.md`](docs/RECOVERY.md) | Family UX & recovery notes |
+| [`docs/INSTALL.md`](docs/INSTALL.md) | Installation reference |
+| [`docs/FIRST_BOOT.md`](docs/FIRST_BOOT.md) | Post-install identity |
+| [`docs/SERVER.md`](docs/SERVER.md) | Server edition |
+| [`docs/CONNECTIVITY.md`](docs/CONNECTIVITY.md) · [`docs/MOBILE.md`](docs/MOBILE.md) | Tailscale & clients |
+| [`docs/REMOTE_DESKTOP.md`](docs/REMOTE_DESKTOP.md) | xrdp / KRdp |
+| [`docs/FAMILY.md`](docs/FAMILY.md) · [`docs/RECOVERY.md`](docs/RECOVERY.md) | Family UX & recovery |
+| [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md) | Stable requirement IDs |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Planes & independence rules |
+| [`docs/BUILD_STATUS.md`](docs/BUILD_STATUS.md) | Evidence dashboard |
 | [`docs/adr/`](docs/adr/) | Architecture Decision Records |
-
-### Active work
-
-- Spec: [`specs/SPEC-M11A-installable-os.md`](specs/SPEC-M11A-installable-os.md)
-- Installer helper: `modules/installer/flake-bundle.nix` → `sovereign-install` on live ISOs
-- Agent notes: [`AGENTS.md`](AGENTS.md)
+| [`AGENTS.md`](AGENTS.md) | Notes for coding agents |
 
 ---
 
 ## Design principles
 
-1. **Upstream-first** — prefer upstream feature → config → extension → small integration → custom → fork (last)
-2. **Evidence over narrative** — GREEN means VERIFIED with revision, env, test id, result, date, limitations
-3. **Safety before polish** — no secrets in git; synthetic data only; destructive host ops need explicit approval
-4. **Zero production kernel patches** — Kernel Lab is isolated
+1. **Upstream-first** — feature → config → extension → small integration → custom → fork (last)  
+2. **Evidence over narrative** — VERIFIED needs revision, env, test id, result, date, limitations  
+3. **Safety before polish** — no secrets in git; synthetic data only; destructive ops need explicit approval  
+4. **Zero production kernel patches** — Kernel Lab is isolated  
 
 ---
 
 ## What this is *not*
 
-- A substitute web portal or Docker Compose “home cloud”
-- A claimed universal installer (M11A–M11C are the path there)
-- Production-ready remote access or backup restore (M14 / M19)
-- Family hardware inferred from a macOS development host
+- A substitute web portal or Compose “home cloud”  
+- A claimed universal installer for every laptop (physical pilot still open)  
+- Production-ready remote access or backup restore until those are VERIFIED  
+- Something that infers your family hardware from a macOS development host  
 
 ---
 
@@ -182,4 +262,10 @@ Private family product under active construction. Coordinate before physical ins
 
 ---
 
-*Built on NixOS · Plasma · upstream Linux · Podman · honest evidence.*
+<p align="center">
+  <img src="branding/assets/logo-horizontal.png" alt="VK — Private family OS" width="420" />
+</p>
+
+<p align="center">
+  <em>Built on NixOS · Plasma · upstream Linux · Podman · honest evidence.</em>
+</p>

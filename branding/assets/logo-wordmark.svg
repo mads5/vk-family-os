@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="VK — Private family OS">
+  <rect width="640" height="240" fill="#121820"/>
+  <circle cx="96" cy="120" r="64" fill="#1A2332" stroke="#C4A574" stroke-width="3"/>
+  <text x="96" y="134" text-anchor="middle" font-family="ui-sans-serif, system-ui, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#F2EDE4">VK</text>
+  <text x="200" y="118" font-family="ui-sans-serif, system-ui, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#F2EDE4">VK</text>
+  <text x="200" y="158" font-family="ui-sans-serif, system-ui, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#9AA3B2">Private family OS</text>
+</svg>

@@ -3,7 +3,7 @@ description: Sovereign Home OS engineering constraints
 alwaysApply: true
 ---
 
-# Sovereign Home
+# VK (repo codename: sovereign-home)
 
 - Preserve all requirement IDs in `docs/REQUIREMENTS.md`. Defer explicitly; never silent-drop.
 - Produce a real bootable Linux OS; do not substitute a web portal or Compose stack for the product.

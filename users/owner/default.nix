@@ -1,15 +1,20 @@
 { pkgs, ... }:
 {
   # Dev-only disposable VM account. NOT for family deployment.
-  # Password: "sovereign-dev" — change before any non-lab use.
-  # Hash generated for initial bootstrap; rotate via local secrets later.
+  # Plaintext lab password lives only in secrets/lab-password or VK_LAB_PASSWORD (gitignored).
+  # Rotate hash + secrets before any real household use.
   users.users.owner = {
     isNormalUser = true;
-    description = "Sovereign Home Owner (dev)";
-    extraGroups = [ "wheel" "networkmanager" "video" "audio" ];
+    description = "VK Owner (lab)";
+    extraGroups = [
+      "wheel"
+      "networkmanager"
+      "video"
+      "audio"
+    ];
     shell = pkgs.zsh;
-    # openssl passwd -6 sovereign-dev  (lab only — not for family)
-    initialHashedPassword = "$6$XetmSxQcm2GxFppk$euZq4orijRbrT16fhmWMyljUwaW4v7FWYoz4qHUblt.95sU6M4eh5INTp4EEyuoP.RmgK3JjL5o9gylGFQR.E.";
+    # Hash only — generate with: openssl passwd -6
+    initialHashedPassword = "$6$HJd2OmeWwDQMwv7N$AtW0PNSqr8MIUf..vdEdjZuoHeMox0QkhPJ160ZxckRNlk7GeFCX5h9D4NbbQQAA2mR3WP2aHDR82/vGW65Tf/";
   };
 
   security.sudo.wheelNeedsPassword = true;

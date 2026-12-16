@@ -4,6 +4,9 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+# shellcheck source=lib/lab-pass.sh
+source "$ROOT/scripts/lib/lab-pass.sh"
+lab_pass_load
 ARCH="${ARCH:-aarch64}"
 FW="${FW:-/opt/homebrew/share/qemu}"
 WORKDIR="${WORKDIR:-$ROOT/releases/qemu-smoke}"
@@ -12,10 +15,10 @@ MEM="${MEM:-8192}"
 STAGE="$WORKDIR/flake-stage-m11a"
 KEY="$WORKDIR/smoke_ed25519"
 RESULTS="$WORKDIR/m11a-uefi-install-results.txt"
-EVIDENCE="$ROOT/tests/evidence/M11A-uefi-install-smoke.md"
 MARKER_CONTENT="sovereign-home-m11a-uefi-$(date -u +%Y%m%dT%H%M%SZ)"
 KEEP_QEMU="${KEEP_QEMU:-0}"
 ISO_SHA=""
+MON="$WORKDIR/m11a-uefi-${ARCH}.monitor.sock"
 
 mkdir -p "$WORKDIR"
 
@@ -28,6 +31,7 @@ aarch64)
   PIDFILE="$WORKDIR/m11a-uefi-aarch64.pid"
   FLAKE_ATTR="vm-dev"
   QEMU_BIN=/opt/homebrew/bin/qemu-system-aarch64
+  EVIDENCE="$ROOT/tests/evidence/M11A-uefi-install-smoke.md"
   ;;
 x86_64)
   ISO="${ISO:-$ROOT/releases/sovereign-home-m1-x86_64.iso}"
@@ -37,6 +41,7 @@ x86_64)
   PIDFILE="$WORKDIR/m11a-uefi-x86_64.pid"
   FLAKE_ATTR="vm-dev-x86_64"
   QEMU_BIN=/opt/homebrew/bin/qemu-system-x86_64
+  EVIDENCE="$ROOT/tests/evidence/M11A-uefi-x86-install-smoke.md"
   ;;
 *)
   echo "ARCH must be aarch64 or x86_64" >&2
@@ -56,6 +61,19 @@ rm -rf "$STAGE"
 mkdir -p "$STAGE"
 cp -a "$ROOT/flake.nix" "$ROOT/flake.lock" "$STAGE/"
 cp -a "$ROOT/modules" "$ROOT/machines" "$ROOT/users" "$STAGE/"
+
+# Installed images disable PasswordAuthentication — bake smoke pubkey into staged flake.
+cat >"$STAGE/modules/smoke-ssh-key.nix" <<EOF
+{ ... }: {
+  users.users.owner.openssh.authorizedKeys.keys = [ "$PUB" ];
+}
+EOF
+for mach in "$STAGE"/machines/vm-dev "$STAGE"/machines/vm-dev-x86_64 "$STAGE"/machines/vm-server; do
+  if [[ -f "$mach/default.nix" ]] && ! grep -q smoke-ssh-key.nix "$mach/default.nix"; then
+    # Insert import after opening imports = [ 
+    perl -i -0pe 's/(imports\s*=\s*\[)/$1\n    ..\/..\/modules\/smoke-ssh-key.nix/' "$mach/default.nix" || true
+  fi
+done
 
 rm -f "$LOG" "$SOCK" "$RESULTS" "$DISK"
 qemu-img create -f qcow2 "$DISK" 40G >/dev/null
@@ -90,7 +108,29 @@ on_exit() {
 trap on_exit EXIT
 
 serial_send() {
-  printf '%s' "$1" | socat - "UNIX-CONNECT:$SOCK"
+  # Never fail the smoke if the console socket flaps (x86 TCG GRUB especially).
+  # -T2 avoids hanging when the guest ignores serial (common on x86 VGA).
+  if [[ ! -S "$SOCK" ]]; then
+    return 0
+  fi
+  printf '%s' "$1" | socat -T2 - "UNIX-CONNECT:$SOCK" >/dev/null 2>&1 || true
+}
+
+monitor_sendkey() {
+  # QEMU monitor sendkey — works when GRUB ignores serial input.
+  # -T1: drop after 1s idle; bare socat hangs forever on the open monitor socket.
+  local key="$1"
+  if [[ ! -S "$MON" ]]; then
+    return 0
+  fi
+  printf 'sendkey %s\n' "$key" | socat -T1 - "UNIX-CONNECT:$MON" >/dev/null 2>&1 || true
+}
+
+ssh_banner_ready() {
+  # nc -z alone is a false positive (connect before sshd ready / stale listeners).
+  local banner
+  banner="$( (printf '' | nc -w 2 127.0.0.1 "$SSH_PORT" 2>/dev/null || true) | tr -d '\r' | head -c 200 )"
+  [[ "$banner" == *OpenSSH* ]]
 }
 
 start_qemu() {
@@ -107,7 +147,10 @@ start_qemu() {
   fi
 
   if [[ "$ARCH" == "aarch64" ]]; then
-    cp "$FW/edk2-arm-vars.fd" "$WORKDIR/vars-m11a-aarch64.fd"
+    # Preserve EFI vars across live→disk so boot entries survive (refresh only for live).
+    if [[ "$mode" == "live" || ! -f "$WORKDIR/vars-m11a-aarch64.fd" ]]; then
+      cp "$FW/edk2-arm-vars.fd" "$WORKDIR/vars-m11a-aarch64.fd"
+    fi
     cmd=(
       "$QEMU_BIN" -name sovereign-m11a-uefi
       -machine virt,accel=hvf,highmem=on -cpu host -m "$MEM" -smp 4
@@ -124,7 +167,10 @@ start_qemu() {
       "${boot[@]}"
     )
   else
-    cp "$FW/edk2-i386-vars.fd" "$WORKDIR/vars-m11a-x86.fd"
+    if [[ "$mode" == "live" || ! -f "$WORKDIR/vars-m11a-x86.fd" ]]; then
+      cp "$FW/edk2-i386-vars.fd" "$WORKDIR/vars-m11a-x86.fd"
+    fi
+    rm -f "$MON"
     cmd=(
       "$QEMU_BIN" -name sovereign-m11a-uefi-x86
       -machine q35,accel=tcg -cpu max -m "$MEM" -smp 4
@@ -135,9 +181,10 @@ start_qemu() {
       -device virtio-net-pci,netdev=n0
       -netdev user,id=n0,hostfwd=tcp:127.0.0.1:${SSH_PORT}-:22
       -virtfs local,path="$STAGE",mount_tag=hostrepo,security_model=none,id=hostrepo,readonly=on
-      -display none
+      -vga std -display none
       -chardev socket,id=cons,path="$SOCK",server=on,wait=off,logfile="$LOG",logappend=on
-      -serial chardev:cons -monitor none
+      -serial chardev:cons
+      -monitor unix:"$MON",server=on,wait=off
       "${boot[@]}"
     )
   fi
@@ -156,15 +203,45 @@ start_qemu() {
 wait_live_shell() {
   echo "Waiting for live shell (ARCH=$ARCH)..."
   local i
-  for i in $(seq 1 400); do
+  local sent_text_menu=0
+  local sent_boot_enter=0
+  for i in $(seq 1 600); do
     if grep -a -qE 'nixos@sovereign-live|sovereign-live login:' "$LOG" 2>/dev/null; then
       sleep 8
       return 0
     fi
-    # OpenSSH up even if serial quiet (x86 often)
-    if (printf '' | nc -w 1 127.0.0.1 "$SSH_PORT" 2>/dev/null | grep -q OpenSSH); then
+    # x86 UEFI ISO: graphical GRUB ignores serial — use monitor sendkey BEFORE trusting SSH.
+    if [[ "$ARCH" == "x86_64" ]]; then
+      if [[ "$sent_text_menu" -eq 0 ]] && grep -a -q "Press 't' to use the text boot menu" "$LOG" 2>/dev/null; then
+        echo "sendkey t (text boot menu)..." | tee -a "$RESULTS"
+        monitor_sendkey t
+        serial_send 't'
+        sent_text_menu=1
+        sleep 3
+      fi
+      if [[ "$sent_text_menu" -eq 1 && "$sent_boot_enter" -eq 0 ]] && grep -a -qiE 'NixOS.*Installer|Installer' "$LOG" 2>/dev/null; then
+        echo "sendkey ret (boot Installer)..." | tee -a "$RESULTS"
+        monitor_sendkey ret
+        serial_send $'\n'
+        sent_boot_enter=1
+        sleep 3
+      fi
+      if [[ "$sent_text_menu" -eq 1 && $((i % 20)) -eq 0 ]]; then
+        monitor_sendkey ret
+      fi
+      # Do not treat SSH as live until we have attempted GRUB boot (avoids stale port).
+      if [[ "$sent_boot_enter" -eq 0 ]]; then
+        sleep 3
+        continue
+      fi
+    fi
+    # OpenSSH banner required (serial may stay quiet on x86 VGA).
+    if ssh_banner_ready; then
       sleep 5
       return 0
+    fi
+    if (( i % 20 == 0 )); then
+      echo "wait_live i=$i logbytes=$(wc -c <"$LOG" 2>/dev/null || echo 0)" | tee -a "$RESULTS"
     fi
     sleep 3
   done
@@ -181,7 +258,7 @@ wait_disk_shell() {
       sleep 8
       return 0
     fi
-    if (printf '' | nc -w 1 127.0.0.1 "$SSH_PORT" 2>/dev/null | grep -q OpenSSH); then
+    if ssh_banner_ready; then
       sleep 5
       return 0
     fi
@@ -211,12 +288,30 @@ wait_ssh_key() {
 }
 
 inject_ssh_live() {
-  # Prefer passwordless nixos; fall back to serial
-  if ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
-    -o PreferredAuthentications=password -o PubkeyAuthentication=no \
-    -o ConnectTimeout=5 -p "$SSH_PORT" nixos@127.0.0.1 'true' 2>/dev/null; then
-    :
+  # Live ISO ships users/owner; serial is often silent on x86 VGA — prefer expect inject.
+  if command -v expect >/dev/null; then
+    export PUB SSH_PORT LAB_PASS
+    expect <<'EOF' || true
+set timeout 45
+spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+  -o PreferredAuthentications=password -o PubkeyAuthentication=no \
+  -o NumberOfPasswordPrompts=1 -o ConnectTimeout=10 \
+  -p $env(SSH_PORT) owner@127.0.0.1 \
+  "mkdir -p ~/.ssh && chmod 700 ~/.ssh && printf '%s\\n' \"$env(PUB)\" > ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys && echo PW_INJECT_OK"
+expect {
+  -re "(?i)password:" { send "$env(LAB_PASS)\r" }
+  -re "PW_INJECT_OK" {}
+  eof {}
+  timeout {}
+}
+expect {
+  -re "PW_INJECT_OK" {}
+  eof {}
+  timeout {}
+}
+EOF
   fi
+  # Serial fallback (works when console=ttyS0 / aarch64 virt console)
   serial_send $'\n' 2>/dev/null || true
   sleep 1
   serial_send 'mkdir -p ~/.ssh && chmod 700 ~/.ssh'$'\n'
@@ -245,66 +340,89 @@ echo "=== Phase 1: live UEFI + install ===" | tee -a "$RESULTS"
 start_qemu live
 wait_live_shell
 inject_ssh_live
-if ! wait_ssh_key nixos; then
-  # try owner on live (personal ISO)
-  if wait_ssh_key owner; then
-    LIVE_USER=owner
-  else
-    echo "FAIL: cannot SSH to live" | tee -a "$RESULTS"
-    SMOKE_STATUS=1
-    exit 1
-  fi
-else
+# Personal ISO ships owner (lab password); stock NixOS live may still have nixos.
+LIVE_USER=""
+if wait_ssh_key owner; then
+  LIVE_USER=owner
+elif wait_ssh_key nixos; then
   LIVE_USER=nixos
+else
+  echo "FAIL: cannot SSH to live" | tee -a "$RESULTS"
+  SMOKE_STATUS=1
+  exit 1
 fi
 echo "LIVE_USER=$LIVE_USER" | tee -a "$RESULTS"
 
-ssh_as "$LIVE_USER" "bash -s" <<EOS | tee -a "$RESULTS"
+# owner has wheelNeedsPassword=true — use sudo -S with lab password from host env.
+ssh_as "$LIVE_USER" "LAB_PASS=$(printf '%q' "$LAB_PASS") bash -s" <<EOS | tee -a "$RESULTS"
 set -euo pipefail
+SUDO() {
+  if [[ "\$(whoami)" == "owner" ]]; then
+    printf '%s\n' "\$LAB_PASS" | sudo -S -E "\$@"
+  else
+    sudo -E "\$@"
+  fi
+}
 echo "uname=\$(uname -m)"
-sudo mkdir -p /mnt-host
+SUDO mkdir -p /mnt-host
 if ! mountpoint -q /mnt-host; then
-  sudo mount -t 9p -o trans=virtio,version=9p2000.L hostrepo /mnt-host
+  SUDO mount -t 9p -o trans=virtio,version=9p2000.L hostrepo /mnt-host
 fi
 test -f /mnt-host/flake.nix
 test -f /mnt-host/machines/${FLAKE_ATTR}/default.nix || test -f /mnt-host/machines/vm-dev-x86_64/default.nix || test -f /mnt-host/machines/vm-dev/default.nix
 
 # Prefer bundled sovereign-install when present (rebuilt ISO); else nixos-install from 9p.
-sudo wipefs -a /dev/vda || true
-sudo parted --script /dev/vda -- mklabel gpt
-sudo parted --script /dev/vda -- mkpart ESP fat32 1MiB 512MiB
-sudo parted --script /dev/vda -- set 1 esp on
-sudo parted --script /dev/vda -- mkpart primary ext4 512MiB 100%
-sudo mkfs.fat -F32 -n ESP /dev/vda1
-sudo mkfs.ext4 -F -L nixos /dev/vda2
-sudo mkdir -p /mnt
-sudo mount /dev/disk/by-label/nixos /mnt
-sudo mkdir -p /mnt/boot
-sudo mount /dev/disk/by-label/ESP /mnt/boot
+SUDO wipefs -a /dev/vda || true
+SUDO parted --script /dev/vda -- mklabel gpt
+SUDO parted --script /dev/vda -- mkpart ESP fat32 1MiB 512MiB
+SUDO parted --script /dev/vda -- set 1 esp on
+SUDO parted --script /dev/vda -- mkpart primary ext4 512MiB 100%
+SUDO mkfs.fat -F32 -n ESP /dev/vda1
+SUDO mkfs.ext4 -F -L nixos /dev/vda2
+SUDO mkdir -p /mnt
+SUDO mount /dev/disk/by-label/nixos /mnt
+SUDO mkdir -p /mnt/boot
+SUDO mount /dev/disk/by-label/ESP /mnt/boot
 
 if command -v sovereign-install >/dev/null; then
   echo "USING_SOVEREIGN_INSTALL=1"
   export SOVEREIGN_FLAKE_ATTR=${FLAKE_ATTR}
   # Helper expects flake at /etc/sovereign-home/flake — if missing, point via bind
   if [[ ! -f /etc/sovereign-home/flake/flake.nix ]]; then
-    sudo mkdir -p /etc/sovereign-home
-    sudo ln -sfn /mnt-host /etc/sovereign-home/flake
+    SUDO mkdir -p /etc/sovereign-home
+    SUDO ln -sfn /mnt-host /etc/sovereign-home/flake
   fi
-  sudo -E sovereign-install /mnt
+  SUDO -E env SOVEREIGN_FLAKE_ATTR=${FLAKE_ATTR} sovereign-install /mnt
 else
   echo "USING_SOVEREIGN_INSTALL=0"
   echo "NOTE: live ISO lacks flake-bundle; installing via 9p flake (rebuild ISO to ship helper)"
-  sudo nixos-install --flake "/mnt-host#${FLAKE_ATTR}" --root /mnt --no-channel-copy --no-root-passwd -v
+  SUDO nixos-install --flake "/mnt-host#${FLAKE_ATTR}" --root /mnt --no-channel-copy --no-root-passwd -v
 fi
 
-sudo mkdir -p /mnt/home/owner/.ssh
-sudo chmod 700 /mnt/home/owner/.ssh
+SUDO mkdir -p /mnt/home/owner/.ssh
+SUDO chmod 700 /mnt/home/owner/.ssh
 sync
 echo INSTALL_OK
 EOS
 
-# inject pubkey (heredoc cannot expand PUB inside guest script easily after)
-ssh_as "$LIVE_USER" "echo '${PUB}' | sudo tee /mnt/home/owner/.ssh/authorized_keys >/dev/null && sudo chmod 600 /mnt/home/owner/.ssh/authorized_keys && (sudo chown -R 1000:100 /mnt/home/owner || sudo chown -R 1000:1000 /mnt/home/owner)"
+# inject pubkey into installed root (do not pipe key into sudo -S stdin)
+ssh_as "$LIVE_USER" "PUB=$(printf '%q' "$PUB") LAB_PASS=$(printf '%q' "$LAB_PASS") bash -s" <<'EOS'
+set -euo pipefail
+write_key() {
+  mkdir -p /mnt/home/owner/.ssh
+  chmod 700 /mnt/home/owner/.ssh
+  printf '%s\n' "$PUB" > /mnt/home/owner/.ssh/authorized_keys
+  chmod 600 /mnt/home/owner/.ssh/authorized_keys
+  chown -R 1000:100 /mnt/home/owner 2>/dev/null || chown -R 1000:1000 /mnt/home/owner
+  grep -q ssh-ed25519 /mnt/home/owner/.ssh/authorized_keys
+  echo KEY_PLANTED
+}
+if [[ "$(whoami)" == "owner" ]]; then
+  printf '%s\n' "$LAB_PASS" | sudo -S -E bash -c "$(declare -f write_key); write_key"
+else
+  write_key
+fi
+EOS
 
 if ! grep -q INSTALL_OK "$RESULTS"; then
   echo "FAIL: install" | tee -a "$RESULTS"
@@ -312,7 +430,13 @@ if ! grep -q INSTALL_OK "$RESULTS"; then
   exit 1
 fi
 
-ssh_as "$LIVE_USER" 'sudo poweroff' 2>/dev/null || true
+ssh_as "$LIVE_USER" "LAB_PASS=$(printf '%q' "$LAB_PASS") bash -s" <<'EOS' 2>/dev/null || true
+if [[ "$(whoami)" == "owner" ]]; then
+  printf '%s\n' "$LAB_PASS" | sudo -S poweroff
+else
+  sudo poweroff
+fi
+EOS
 sleep 5
 cleanup_qemu || true
 sleep 2
@@ -324,7 +448,7 @@ wait_disk_shell || true
 inject_ssh_live || true
 if ! wait_ssh_key owner; then
   if command -v expect >/dev/null; then
-    export PUB SSH_PORT
+    export PUB SSH_PORT LAB_PASS
     expect <<'EOF'
 set timeout 60
 spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
@@ -332,7 +456,7 @@ spawn ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
   -o ConnectTimeout=15 -p $env(SSH_PORT) owner@127.0.0.1 \
   "mkdir -p ~/.ssh && chmod 700 ~/.ssh && printf '%s\\n' \"$env(PUB)\" > ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys && echo PW_INJECT_OK"
 expect {
-  -re "(?i)password:" { send "sovereign-dev\r" }
+  -re "(?i)password:" { send "$env(LAB_PASS)\r" }
   eof {}
 }
 expect eof

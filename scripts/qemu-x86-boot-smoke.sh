@@ -4,6 +4,9 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+# shellcheck source=lib/lab-pass.sh
+source "$ROOT/scripts/lib/lab-pass.sh"
+lab_pass_load
 ISO="${ISO:-$ROOT/releases/sovereign-home-m1-x86_64.iso}"
 WORKDIR="${WORKDIR:-$ROOT/releases/qemu-smoke}"
 SSH_PORT="${SSH_PORT:-2229}"
@@ -15,8 +18,6 @@ PIDFILE="$WORKDIR/qemu-x86.pid"
 RESULTS="$WORKDIR/x86-boot-smoke-results.txt"
 EVIDENCE="$ROOT/tests/evidence/M1-x86_64-boot-smoke.md"
 KEEP_QEMU="${KEEP_QEMU:-0}"
-# Documented disposable lab password (users/owner) — not for family use.
-LAB_PASS="${LAB_PASS:-sovereign-dev}"
 
 mkdir -p "$WORKDIR"
 rm -f "$LOG" "$SOCK" "$RESULTS" "$WORKDIR/qemu-x86.err"

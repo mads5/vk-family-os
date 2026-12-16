@@ -16,10 +16,10 @@ Owner can build a Sovereign Home **Personal** installation artifact, install it 
 
 - Live ISO personalized: E2 aarch64 HVF; E2 x86_64 TCG BIOS (SSH).
 - Installed persistence: E3 aarch64 QEMU UEFI via **`sovereign-install`** on flake-bundle ISO (`tests/evidence/M11A-uefi-install-smoke.md`, 2026-12-15). Prior CLI `nixos-install --flake` path also E3.
-- Flake-bundle + helper shipped on aarch64 ISO (SHA `d4e9e7c7b825e6b03a55bd608771750b4ebbb0bdbfe3f165b89f855083b2cd97`).
+- x86_64 UEFI install: **VERIFIED** E3 via TCG + monitor sendkey + `sovereign-install` (`tests/evidence/M11A-uefi-x86-install-smoke.md`, 2026-12-15).
+- Flake-bundle + helper shipped on aarch64 ISO (SHA `d4e9e7c7b825e6b03a55bd608771750b4ebbb0bdbfe3f165b89f855083b2cd97`) and x86 ISO (SHA `60ea18e0…`).
 - `#vm-dev-x86_64` toplevel eval: VERIFIED (Docker amd64).
-- Calamares GUI → Sovereign persistence: **NOT TESTED** (see `docs/DEPLOYMENT_GAP_AUDIT.md`).
-- x86_64 UEFI install: **NOT VERIFIED** (script ready; TCG deferred).
+- Calamares presence probe: **PARTIAL** (`tests/evidence/M11A-calamares-probe.md` — bin OK; bridge missing until aarch64 ISO rebuild). GUI persist: **NOT TESTED**.
 
 ## Scope
 

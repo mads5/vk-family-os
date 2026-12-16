@@ -33,7 +33,7 @@ Does **not** require Cursor, cloud, or AI.
 
 1. Physical/console access to the family machine (or QEMU serial/SSH in lab).
 2. If the latest NixOS generation fails: reboot → bootloader → pick a **previous generation**.
-3. Lab disposable root password is documented in `users/owner` / `vm-family` comments (`sovereign-dev`) — **rotate before any real deployment**.
+3. Lab disposable credentials are local-only (`secrets/lab-password` / `VK_LAB_PASSWORD`) — **rotate before any real deployment**.
 4. Re-clone this git repo on a builder host and rebuild `.#vm-family-toplevel` / reinstall if the disk is disposable.
 5. Do not restore experimental lab cloud volumes onto family as the sole copy of photos.
 
