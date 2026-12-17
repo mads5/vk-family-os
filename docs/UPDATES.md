@@ -54,9 +54,17 @@ Rollback: reboot → bootloader → previous generation (`docs/RECOVERY.md`).
 
 ## OrbStack
 
+Do **not** run flake-mode `vk-os-update` against `#vm-dev` inside the guest — that rebuilds a full Plasma edition (many GiB) and is the wrong target for the LXC overlay.
+
+Fast path:
+
 ```bash
-git pull   # on the Mac checkout
+# On the Mac (repo checkout)
+git pull
 ./scripts/orb-vk-install.sh
+
+# Or inside the guest after the Mac tree is updated / mounted:
+sudo vk-os-update          # mode=system → nixos-rebuild switch (/etc/nixos only)
 ```
 
 ## Independence

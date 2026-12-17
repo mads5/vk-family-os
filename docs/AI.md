@@ -19,11 +19,17 @@ Private local LLM runtime for every VK OS desktop. Runtime: **Ollama** (ADR-007,
 
 On-disk help: `/etc/sovereign-home/ai-README.txt`.
 
-## OpenClaw (optional — REQ-OPENCLAW-DESKTOP)
+## OpenClaw (REQ-OPENCLAW-DESKTOP)
 
-OpenClaw is an optional **personal AI agent**. It is **not** packaged into the NixOS image yet (no first-class nixpkgs module).
+OpenClaw is an optional **personal AI agent**. VK ships a launcher (`vk-openclaw` / Desktop **OpenClaw**) that installs the upstream npm package into `~/.local/share/vk-openclaw` on first run (needs network), then starts the dashboard/CLI — not the marketing site.
 
-- Install on **any** VK desktop (personal, family, or OrbStack `vk`) using upstream docs (e.g. https://openclaw.ai / project README).
+```bash
+vk-openclaw            # install if needed + dashboard/TUI
+vk-openclaw onboard    # provider / daemon setup
+vk-openclaw gateway status
+```
+
+- Requires Node 24+ (provided by the module).
 - Do **not** commit API keys, chat tokens, or family data.
 - Prefer synthetic prompts for experiments until you trust the setup.
 

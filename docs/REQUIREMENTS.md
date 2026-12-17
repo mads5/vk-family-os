@@ -54,7 +54,7 @@ Changes to requirement text or removal require owner approval.
 | REQ-OFFICE | Office suite for documents/spreadsheets/presentations | VERIFIED* | M21 | *libreoffice-fresh; eval closure |
 | REQ-IDE | Code editor / IDE for owner and family desktop | VERIFIED* | M21 | *vscodium; eval closure |
 | REQ-OPENCLAW-LAB | Optional OpenClaw personal agent on AI lab only | SUPERSEDED | M21 | *replaced by REQ-OPENCLAW-DESKTOP (SPEC-M22) — ID retained, do not delete |
-| REQ-OPENCLAW-DESKTOP | Optional OpenClaw agent installable on every desktop | DESIGN ADDRESSED | M22 | *documented for personal/family/OrbStack; not packaged in image yet |
+| REQ-OPENCLAW-DESKTOP | Optional OpenClaw agent installable on every desktop | IMPLEMENTED* | M22 | *vk-openclaw npm install to ~/.local/share/vk-openclaw on first run; OrbStack smoke installed 2026.12.13 |
 | REQ-MAIL | Email client for family/owner desktop | VERIFIED* | M21 | *thunderbird; eval |
 | REQ-CHAT | Chat / messaging client | VERIFIED* | M21 | *element-desktop; eval |
 | REQ-VIDEO-PLAYER | Video playback | VERIFIED* | M21 | *vlc; eval |

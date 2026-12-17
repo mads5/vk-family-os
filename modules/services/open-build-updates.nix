@@ -8,6 +8,7 @@ let
   cfg = config.sovereign.updates;
   flakeUrl = cfg.flakeUrl;
   defaultAttr = cfg.defaultAttr;
+  mode = cfg.mode;
   updateScript = pkgs.writeShellApplication {
     name = "vk-os-update";
     runtimeInputs = [
@@ -16,17 +17,19 @@ let
     ];
     text = ''
       set -euo pipefail
+      MODE="''${VK_OS_UPDATE_MODE:-${mode}}"
       ATTR="''${VK_OS_FLAKE_ATTR:-${defaultAttr}}"
       FLAKE="''${VK_OS_FLAKE:-${flakeUrl}}"
       if [[ "''${1:-}" == "-h" || "''${1:-}" == "--help" ]]; then
         cat <<EOF
       vk-os-update — apply VK OS open-build updates (SPEC-M23)
 
+      Mode:          ${mode}  (override VK_OS_UPDATE_MODE=system|flake)
       Default flake: ${flakeUrl}
       Default attr:  ${defaultAttr}
 
-      Override: VK_OS_FLAKE=... VK_OS_FLAKE_ATTR=vm-dev vk-os-update
-      Local clone:  VK_OS_FLAKE=/path/to/vk-family-os vk-os-update
+      system mode — nixos-rebuild switch using /etc/nixos (OrbStack / local overlay; fast)
+      flake mode  — nixos-rebuild switch --flake <url>#<attr> (full edition rebuild)
 
       Family machines: run manually (no auto-upgrade).
       Rollback: reboot → previous generation.
@@ -38,14 +41,39 @@ let
         echo "Run as root: sudo vk-os-update" >&2
         exit 1
       fi
-      echo "Updating from $FLAKE#$ATTR ..."
-      nixos-rebuild switch --flake "$FLAKE#$ATTR"
+      case "$MODE" in
+        system)
+          echo "Updating from /etc/nixos (system mode — not a full github:#vm-dev rebuild) ..."
+          nixos-rebuild switch
+          ;;
+        flake)
+          echo "Updating from $FLAKE#$ATTR ..."
+          echo "Note: this builds a full NixOS edition and can take a long time / many GiB."
+          nixos-rebuild switch --flake "$FLAKE#$ATTR"
+          ;;
+        *)
+          echo "Unknown mode: $MODE (use system or flake)" >&2
+          exit 1
+          ;;
+      esac
     '';
   };
 in
 {
   options.sovereign.updates = {
     enable = lib.mkEnableOption "VK OS open-build update helper (SPEC-M23)";
+
+    mode = lib.mkOption {
+      type = lib.types.enum [
+        "flake"
+        "system"
+      ];
+      default = "flake";
+      description = ''
+        flake: rebuild from github flake attr (full edition).
+        system: rebuild from /etc/nixos only (OrbStack guest overlay — preferred there).
+      '';
+    };
 
     flakeUrl = lib.mkOption {
       type = lib.types.str;
@@ -56,7 +84,7 @@ in
     defaultAttr = lib.mkOption {
       type = lib.types.str;
       default = "vm-dev";
-      description = "Default nixosConfigurations attr for vk-os-update.";
+      description = "Default nixosConfigurations attr for flake mode.";
     };
   };
 
@@ -67,9 +95,12 @@ in
       VK OS — Open-build updates (SPEC-M23)
       =====================================
 
+      Mode:    ${mode}
       Channel: ${flakeUrl} (branch main)
       Helper:  sudo vk-os-update
-      Attr:    ${defaultAttr} (override with VK_OS_FLAKE_ATTR)
+
+      OrbStack / overlay guests use mode=system (fast local /etc/nixos switch).
+      Full ISO/edition machines use mode=flake (#${defaultAttr}).
 
       Family: manual updates only — no silent auto-upgrade.
       Rollback: boot menu → older generation.
